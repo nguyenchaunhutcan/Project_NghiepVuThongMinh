@@ -24,7 +24,7 @@
         <log4j2.version>2.26.1</log4j2.version>
         <tomcat.version>10.1.61</tomcat.version>
         <postgresql.version>42.7.14</postgresql.version>
-        <onnxruntime.version>1.17.1</onnxruntime.version>
+        <onnxruntime.version>1.32.0</onnxruntime.version>
     </properties>
 
     <dependencies>
