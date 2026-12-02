@@ -4,7 +4,7 @@
 <path d="M0 220H1200M0 160H1200M0 100H1200" stroke="#1e293b" stroke-width="1"/>
 <path d="M760 215L810 195L850 210L890 160L925 170L970 110L1010 130L1060 75L1100 95L1160 35" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="48" y="40" width="245" height="29" rx="14" fill="#164e63"/>
-<text x="64" y="60" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="13" font-weight="700">PROJECT NGHIỆP VỤ THÔNG MINH</text>
+<text x="64" y="60" fill="#a5f3fc" font-family="Arial, sans-serif" font-size="13" font-weight="700">MÔN NGHIỆP VỤ THÔNG MINH</text>
 <text x="48" y="123" fill="#f8fafc" font-family="Arial, sans-serif" font-size="35" font-weight="700">Hệ thống dự đoán</text>
 <text x="48" y="170" fill="#f8fafc" font-family="Arial, sans-serif" font-size="35" font-weight="700">xu hướng chứng khoán</text>
 <text x="48" y="219" fill="#94a3b8" font-family="Arial, sans-serif" font-size="17">Dữ liệu thị trường · Machine Learning · Ứng dụng web</text>

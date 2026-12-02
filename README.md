@@ -2,6 +2,7 @@
   <img src="docs/assets/project-banner.svg" alt="Hệ thống dự đoán xu hướng chứng khoán" width="100%" />
 
   <p><strong>Hệ thống dự đoán xu hướng chứng khoán</strong></p>
+  <p>Đồ án môn Nghiệp vụ thông minh</p>
   <p>Phân tích dữ liệu thị trường Việt Nam · Học máy theo thời gian · Ứng dụng web</p>
 
   [![CI](https://github.com/nguyenchaunhutcan/Project_NghiepVuThongMinh/actions/workflows/ci.yml/badge.svg)](https://github.com/nguyenchaunhutcan/Project_NghiepVuThongMinh/actions/workflows/ci.yml)
@@ -19,9 +20,8 @@ Dự án xây dựng hệ thống dự đoán xu hướng chứng khoán từ d�
 chỉ báo kỹ thuật và các nhóm đặc trưng thị trường. Kết quả được trình bày trên giao
 diện web, cùng các công cụ theo dõi tài sản và mô phỏng quyết định đầu tư.
 
-Mã nguồn kế thừa nền tảng VNxCapital/EquiFolio và được tổ chức thành repo riêng cho
-đề tài này. Thông tin nguồn, phạm vi kế thừa và dữ liệu đi kèm được ghi tại
-[Nguồn gốc dự án](docs/PROVENANCE.md).
+Đồ án môn **Nghiệp vụ thông minh** tập trung vào dự đoán và phân tích xu hướng
+thị trường chứng khoán Việt Nam.
 
 ## Chức năng
 
@@ -58,7 +58,7 @@ và không xem kết quả hồi cứu là cam kết dự đoán tương lai.
 │   ├── deployment/           # Gói triển khai mô hình
 │   ├── artifacts/            # ONNX và metadata; bỏ bundle huấn luyện trung gian
 │   └── reports/              # Báo cáo và kết quả nghiên cứu đã lưu
-├── docs/                     # Hướng dẫn, kiến trúc, báo cáo và nguồn gốc
+├── docs/                     # Hướng dẫn, kiến trúc và tài liệu kỹ thuật
 ├── docker/                   # Khởi tạo PostgreSQL
 ├── ops/                      # Công cụ vận hành và sao lưu
 ├── scripts/                  # Tiện ích hỗ trợ
@@ -88,8 +88,8 @@ chạy frontend/backend riêng và xử lý cấu hình tùy chọn.
 
 Đọc [hướng dẫn ML](docs/ML_GUIDE.md) trước khi chạy thí nghiệm.
 Mỗi lần chạy phải lưu cấu hình, mốc dữ liệu, tập đặc trưng và kết quả ngoài mẫu.
-Các bundle nghiên cứu lớn đã được tách khỏi bản repo này; quy tắc lấy lại được ghi
-trong [tài liệu nguồn gốc](docs/PROVENANCE.md).
+Một số thí nghiệm cần bộ dữ liệu hoặc bundle theo phiên bản. Xem phần chuẩn bị
+dữ liệu trong hướng dẫn học máy trước khi chạy.
 
 ## Kiểm thử
 

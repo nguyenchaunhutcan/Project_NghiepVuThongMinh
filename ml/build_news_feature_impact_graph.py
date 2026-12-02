@@ -42,7 +42,7 @@ NEWS_ARCHIVE = ROOT / 'data/external_2006_2026/vnd_news_archive.json.gz'
 CORE_JSON = ROOT / 'reports/boruta_mrmr_20261119/selected_core_features.json'
 MASTER_CSV = ROOT / 'reports/boruta_mrmr_20261119/ranked_features_master.csv'
 OUT_DIR = ROOT / 'reports/news_feature_impact_graph_20261119'
-THESIS_ASSETS_DIR = ROOT.parent / 'docs/bao_cao_nien_luan/assets'
+THESIS_ASSETS_DIR = ROOT.parent / 'docs/ml/feature-selection-assets'
 
 POS_WORDS = [
     'tăng', 'tích cực', 'khởi sắc', 'bứt phá', 'hồi phục', 'phục hồi', 'vượt đỉnh',

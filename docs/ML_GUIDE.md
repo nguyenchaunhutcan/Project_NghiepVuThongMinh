@@ -16,6 +16,8 @@ không gộp các điểm số khác protocol thành một bảng so sánh trự
 | Tác động tin tức | `ml/build_news_feature_impact_graph.py` |
 | Cách train/test kế thừa | [Tài liệu chi tiết](../ml/HUONG_DAN_CHAY_TRAIN_VA_TEST.md) |
 | Đưa ONNX vào web | [Hướng dẫn ONNX](../ml/HUONG_DAN_THAY_MODEL_ONNX_VAO_WEB.md) |
+| Giải thích nhãn, mô hình và kết quả | [Mô hình dự báo VN-Index](../ml/HUONG_DAN_MO_HINH_VNINDEX.md) |
+| Phương pháp và kết quả chọn đặc trưng | [Lựa chọn đặc trưng cho VN-Index](ml/FEATURE_SELECTION.md) |
 
 ## Môi trường
 
@@ -40,11 +42,11 @@ python ml/train_vnindex_single_models_full.py --help
 ```
 
 Đọc các tham số về dataset, groups và folds trước khi chạy. Tệp cấu hình nhóm
-feature và lịch chia fold phải khớp snapshot dữ liệu. Nếu một bundle nghiên cứu
-không có trong repo gọn, lấy lại đúng commit nguồn theo [PROVENANCE](PROVENANCE.md)
-hoặc dựng lại bằng pipeline tương ứng; không tự tạo fold để thay báo cáo gốc.
+feature và lịch chia fold phải khớp snapshot dữ liệu. Có thể lấy lại bundle
+từ phiên bản ghi trong [NOTICE](../NOTICE.md) hoặc dựng lại bằng pipeline tương
+ứng. Giữ nguyên lịch chia fold khi tái lập kết quả.
 
-## Quy tắc báo cáo
+## Ghi nhận kết quả thí nghiệm
 
 - Ghi thời điểm thu thập, phạm vi ngày, số mẫu và tập feature.
 - Phân biệt train, validation, test ngoài mẫu và refit cuối.

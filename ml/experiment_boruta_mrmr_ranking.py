@@ -7,7 +7,7 @@ Implements:
    selection of (selector, K) on purged inner validation (252 sessions) before outer testing.
 3. Master top-down feature ranking (257 features) with Vietnamese financial descriptions,
    signed TreeSHAP Bull/Bear direction, and 4 publication-grade charts exported to both
-   ml/reports/boruta_mrmr_20261119/charts/ and docs/bao_cao_nien_luan/assets/.
+   ml/reports/boruta_mrmr_20261119/charts/ and docs/ml/feature-selection-assets/.
 """
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ FOLDS_PATH = ROOT / 'reports/team_trend_all_history_20261106/folds.json'
 PREV_FS_DIR = ROOT / 'reports/feature_selection_d6_20261118'
 OUT_DIR = ROOT / 'reports/boruta_mrmr_20261119'
 CHARTS_DIR = OUT_DIR / 'charts'
-THESIS_ASSETS_DIR = ROOT.parent / 'docs/bao_cao_nien_luan/assets'
+THESIS_ASSETS_DIR = ROOT.parent / 'docs/ml/feature-selection-assets'
 
 SEED = 42
 MODELS = ['lightgbm', 'xgboost', 'random_forest']

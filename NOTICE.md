@@ -1,6 +1,6 @@
 # Ghi nhận nguồn và quyền sử dụng
 
-Repo này được chuẩn bị cho đề tài **Hệ thống dự đoán xu hướng chứng khoán**.
+Đề tài **Hệ thống dự đoán xu hướng chứng khoán** thuộc môn **Nghiệp vụ thông minh**.
 
 Mã nguồn nền tảng kế thừa từ:
 - https://github.com/Hungcb123/CT250H_NienLuanChuyenNganh

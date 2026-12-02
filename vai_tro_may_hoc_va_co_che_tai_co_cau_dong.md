@@ -25,7 +25,6 @@ n ti
    * 5.2. Kịch bản 2: Thị trường Cổ phiếu bước vào pha Tăng trưởng (Risk-On)
    * 5.3. Kịch bản 3: Tín hiệu Đi ngang / Xung đột (Neutral & Sideway)
 6. [Phân định Ranh giới Trách nhiệm 4 Tầng Hệ thống](#6-phân-định-ranh-giới-trách-nhiệm-4-tầng-hệ-thống)
-7. [Bộ Câu hỏi Trả lời Phản biện trước Hội đồng Chấm Đồ án](#7-bộ-câu-hỏi-trả-lời-phản-biện-trước-hội-đồng-chấm-đồ-án)
 
 ---
 
@@ -272,24 +271,3 @@ $$
 │ • Người dùng duyệt ở ngoài đời $\rightarrow$ Bút toán Sổ cái mới ghi. │
 └────────────────────────────────────────────────────────────────────────┘
 ```
-
----
-
-## 7. Bộ Câu hỏi Trả lời Phản biện trước Hội đồng Chấm Đồ án
-
-Khi Hội đồng giám khảo đặt câu hỏi chất vấn, bạn có thể tự tin trả lời theo các luận điểm sau:
-
-#### Câu hỏi 1: "Tại sao em không dùng mô hình Học máy để dự đoán chính xác giá cổ phiếu ngày mai tăng bao nhiêu đồng?"
-
-> **Trả lời:**
-> *"Thưa Thầy/Cô, việc dự báo giá chính xác ngắn hạn $T+1$ vi phạm giả thuyết thị trường hiệu quả và bị chi phối bởi nhiễu ngẫu nhiên (White Noise). Trong quản lý tài chính cá nhân, nhà đầu tư tích sản không lướt sóng hàng ngày. Em chọn bài toán phân loại trạng thái chu kỳ 1 tháng ($T+20$ phiên) để phản ánh đúng xu hướng vĩ mô trung hạn và chu kỳ tích sản, giúp mô hình đạt độ chính xác khoa học và mang tính ứng dụng thực tiễn cao."*
-
-#### Câu hỏi 2: "Nếu mô hình Học máy dự báo sai thì danh mục của người dùng có bị sụp đổ không?"
-
-> **Trả lời:**
-> *"Dạ không thể sụp đổ được ạ, vì hệ thống của em thiết kế cơ chế **Biên an toàn (Safety Bounds)**: Tỷ trọng do ML đề xuất luôn bị chặn trần/chặn sàn trong biên độ $\pm 15\%$ quanh tỷ trọng mỏ neo SAA do người dùng tự xác lập. Ngoài ra, danh mục luôn duy trì tỷ lệ Tiền gửi tiết kiệm tối thiểu (tài sản phi rủi ro) làm bộ đệm chống sốc, và quyết định cuối cùng vẫn thuộc về người dùng (Human-in-the-Loop) chứ hệ thống không tự ý đặt lệnh."*
-
-#### Câu hỏi 3: "Tại sao không để cho con AI Copilot (LLM) tự tính toán tỷ trọng luôn mà phải dùng thuật toán Java Markowitz riêng?"
-
-> **Trả lời:**
-> *"Trong kỹ thuật phần mềm tài chính, mô hình ngôn ngữ lớn (LLM) tiềm ẩn rủi ro ảo giác (Hallucination) và tính toán số học không tin cậy. Em áp dụng nguyên tắc **Separation of Concerns**: Toàn bộ việc tính toán tiền bạc, tỷ trọng và làm tròn lô chẵn 100 cổ phiếu được thực thi bởi thuật toán toán học xác định (Deterministic Algorithm) trong Java. LLM chỉ đóng vai trò là giao diện giao tiếp tự nhiên để giải thích kế hoạch toán học đó cho người dùng dễ hiểu."*

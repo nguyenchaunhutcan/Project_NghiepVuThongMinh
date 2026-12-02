@@ -1,4 +1,4 @@
-# Hướng dẫn hiểu và bảo vệ mô hình dự báo VN-Index — từ những khái niệm đầu tiên
+# Hướng dẫn mô hình dự báo xu hướng VN-Index
 
 > Tài liệu dành cho người chưa học tài chính hoặc học máy. Hãy đọc theo thứ tự, không cần học thuộc công thức trước khi hiểu câu hỏi mà nó giải quyết.
 >
@@ -10,8 +10,8 @@
 
 - Lượt đầu: đọc mục 1–7 để hiểu dữ liệu, nhãn, lợi suất, logarit và D0–D6.
 - Lượt hai: đọc mục 8–12 để hiểu train, tổ hợp và đánh giá.
-- Khi chuẩn bị báo cáo: đọc mục 13–16 về giới hạn, triển khai, câu hỏi bảo vệ và bản đồ code.
-- Khi quên một từ: tra bảng thuật ngữ ở mục 17.
+- Khi kiểm tra hoặc triển khai mô hình, xem mục 13–15 về giới hạn, ONNX và mã nguồn.
+- Khi quên một từ: tra bảng thuật ngữ ở mục 16.
 
 Mỗi công thức chính được giải thích theo thứ tự: **cần trả lời gì → ký hiệu là gì → đưa số nào vào → tính thử → vì sao dùng → giới hạn**.
 
@@ -959,46 +959,7 @@ print("Mã nhãn:", int(result["prediction"][0]))
 
 Ví dụ độc lập không tái hiện cả chuỗi EMA lịch sử. Khi chạy liên tiếp, lưu output `ema` làm `previous_ema` lần sau và đặt `contiguous=True` khi đúng phiên nối tiếp. Không reset về 1/3 mỗi ngày rồi nói đang dùng trạng thái EMA liên tục.
 
-## 15. Cách trình bày và câu hỏi bảo vệ
-
-### 15.1. Đoạn giới thiệu bằng lời dễ hiểu
-
-> Em dự báo VN-Index sau 20 phiên thuộc một trong ba trạng thái tăng vượt ngưỡng, giảm vượt ngưỡng hoặc nằm trong ngưỡng. Mỗi mẫu là một ngày giao dịch. Đầu vào chỉ gồm thông tin đã có đến thời điểm dự báo; đáp án được tạo khi đã quan sát đủ 20 phiên tiếp theo. Em xây các bộ đặc trưng D0–D6 để đánh giá đóng góp của từng nhóm thông tin. Hệ thống cuối trộn điểm nhiều model, rồi làm mượt và hiệu chỉnh. Benchmark lưu của tổ hợp đạt Mean Macro-F1 60,33% giai đoạn 2022–2026, với các giới hạn về lựa chọn cấu hình và khác biệt bản triển khai được nêu riêng.
-
-### 15.2. Mười câu hỏi và cách trả lời ngắn
-
-**1. Tại sao dùng giá tương lai mà không phải ăn gian?** Giá tương lai dùng làm đáp án lịch sử. Nó không nằm trong X và mẫu chỉ được train khi đáp án đã hoàn tất trước mốc đánh giá.
-
-**2. Lợi suất khác giá thế nào?** Giá là mức tại một thời điểm. Lợi suất là tỷ lệ thay đổi giữa hai thời điểm. Dùng tỷ lệ giúp so các giai đoạn có mức điểm khác nhau.
-
-**3. Vì sao dùng logarit?** Log biến tích các tỷ số giá thành tổng, nên cộng log-return từng phiên được log-return cả kỳ. Không phải cứ log là dự báo tốt hơn.
-
-**4. Sigma có ý nghĩa gì?** Nó là thang biến động 20 phiên ước lượng từ lợi suất quá khứ, dùng đặt ngưỡng nhãn theo bối cảnh. Nó không cho biết hướng thị trường.
-
-**5. D0–D6 có phải bảy nhãn?** Không, đó là các bộ cột X chồng lấn. Nhãn y của phân loại luôn là ba lớp; nhánh hồi quy học số z liên quan cùng tương lai.
-
-**6. Sao không train một model với tất cả cột?** Có thử bộ nhiều cột. Các bộ con giúp kiểm tra nguồn thông tin và có thể giảm nhiễu; tổ hợp có thể bổ sung dự báo nhưng hiệu quả phải đo ngoài Train.
-
-**7. Tổ hợp có phải nối model A vào B?** Không trong cấu hình này. Các model đưa điểm ba lớp rồi trộn theo trọng số, sau đó mới làm mượt/hiệu chỉnh.
-
-**8. Tin tức có dùng AI ngôn ngữ không?** Phần hiện tại dùng tiêu đề+tóm tắt và từ điển từ khóa, tổng hợp điểm theo ngày; không dùng model ngôn ngữ đọc toàn văn.
-
-**9. Macro-F1 60,33% có nghĩa đúng 60,33% số ngày?** Không. Đó là trung bình F1 của ba lớp rồi trung bình theo năm. Tỷ lệ đoán đúng là Accuracy; Pooled Macro-F1 lại có cách gộp khác.
-
-**10. ONNX có chắc giữ nguyên kết quả benchmark?** Không thể khẳng định chỉ từ PASS chạy được. Script có thay thuật toán một nhánh và xấp xỉ bước chuyển điểm nên cần đánh giá tương đương/tái đánh giá.
-
-### 15.3. Tự kiểm tra trước khi học phần nâng cao
-
-1. “20 phiên vừa qua tăng 3%” là đầu vào hay nhãn? **Đầu vào.**
-2. “Sau 20 phiên, lợi suất vượt +σ” xác định gì? **Nhãn Bull của mẫu ban đầu.**
-3. Close_t là gì? **Điểm đóng cửa phiên đang xét.**
-4. Hôm nay có biết Close_(t+20) không? **Chưa.**
-5. Đổi D0 sang D1 thay gì? **Bộ cột đầu vào.**
-6. Tổ hợp trộn gì? **Điểm dự báo của các model.**
-7. Trọng số model lớn hơn ảnh hưởng thế nào? **Ảnh hưởng lớn hơn vào điểm chung.**
-8. Tỷ lệ mã trên MA20 từ 40% lên 55% tăng bao nhiêu? **15 điểm phần trăm, tương đối tăng 37,5%.**
-
-## 16. Bản đồ file: muốn kiểm chứng thì mở đâu?
+## 15. Bản đồ file: muốn kiểm chứng thì mở đâu?
 
 Các đường dẫn dưới đây tính từ thư mục `ml/` chứa tài liệu này.
 
@@ -1023,7 +984,7 @@ Báo cáo Markdown cũ có số liệu/mô tả chưa khớp, như 18.230 bài b
 
 <a id="thuat-ngu"></a>
 
-## 17. Bảng tra thuật ngữ nhanh
+## 16. Bảng tra thuật ngữ nhanh
 
 | Từ | Nghĩa để đọc tài liệu |
 |---|---|

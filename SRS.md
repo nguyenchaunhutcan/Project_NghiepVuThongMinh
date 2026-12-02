@@ -167,15 +167,15 @@ Hệ thống hỗ trợ **3 kịch bản triển khai linh hoạt**:
      * `frontend`: Chạy Nginx Alpine phục vụ static files và cấu hình Reverse Proxy `/api` sang Backend.
      * `backend`: Chạy ứng dụng Spring Boot 3 trên nền tảng Java 21 (Eclipse Temurin).
      * `database`: Chạy PostgreSQL 16 tích hợp sẵn extension `pgvector`.
-3. **Kịch bản 3: All-in-One Embedded JAR (Tùy chọn Hoàn hảo khi Báo cáo / Bảo vệ Đồ án):**
+3. **Kịch bản 3: Đóng gói frontend và backend trong một JAR:**
    * Sao chép toàn bộ thư mục build `dist/*` của Vite vào thư mục `src/main/resources/static/` của dự án Spring Boot.
    * Maven/Gradle đóng gói toàn bộ Frontend và Backend thành **1 file `.jar` duy nhất**.
-   * Khi chấm đồ án, chỉ cần chạy đúng 1 câu lệnh duy nhất:
+   * Khởi chạy bằng lệnh:
      ```bash
      java -jar portfolio-tracker-all-in-one.jar
      ```
 
-     Hệ thống tự động phục vụ cả giao diện người dùng và toàn bộ RESTful API trên cùng cổng `8080`, loại bỏ $100\%$ rủi ro về cài đặt môi trường Node.js hay xung đột port trên máy chấm thi của Hội đồng.
+     Gói JAR phục vụ giao diện và REST API trên cổng `8080`. Node.js chỉ cần ở bước build frontend.
 
 ---
 

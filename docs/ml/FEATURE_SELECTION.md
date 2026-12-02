@@ -1,8 +1,4 @@
-# CHƯƠNG BỔ SUNG. LỰA CHỌN ĐẶC TRƯNG (FEATURE SELECTION) TỪ 257 XUỐNG TẬP RÚT GỌN CHO DỰ BÁO XU HƯỚNG VN-INDEX
-
-> **Ghi chú ghép tài liệu:** Mục này được soạn theo văn phong và ký hiệu thống nhất với báo cáo niên luận chính (`BAO_CAO_NIEN_LUAN_VI.md`). Nhóm thực hiện có thể đặt phần cơ sở lý thuyết và thiết kế vào cuối **Chương 2**, đặt phần kết quả thực nghiệm rút gọn đặc trưng, xếp hạng tầm quan trọng từ trên xuống và đồ thị tác động tin tức vào **Chương 3**, hoặc giữ thành một chương chuyên đề độc lập về `Feature Selection (Boruta, mRMR) -> Feature Ranking -> News Impact Graph`. Hệ thống mã trích dẫn `[FS1]–[FS8]` được tách riêng để không xung đột với danh mục `[T1]–[T9]` hiện có (xem file BibTeX đi kèm tại `docs/bao_cao_nien_luan/feature_selection_refs.bib`).
-
----
+# Lựa chọn đặc trưng cho dự báo xu hướng VN-Index
 
 ## 1. Đặt vấn đề: Nghịch lý chiều cao trên bộ 257 đặc trưng (`D6_ultra`)
 
@@ -12,7 +8,7 @@ Thực nghiệm trên dữ liệu chuỗi thời gian tài chính cho thấy vi�
 
 1. **Đa cộng tuyến (Multicollinearity) và pha loãng độ quan trọng:** Nhiều chỉ báo kỹ thuật và vĩ mô mô tả cùng một hiện tượng (ví dụ các đường biến động `idx_vol20` và `idx_atr14_pct`, hay `stocks_observed_count` và `stocks_return_count`). Khi hai biến có tương quan gần $1{,}0$, thuật toán cây quyết định chia nhỏ mức giảm hàm mất mát (*split gain*) sang cả hai cột, làm suy giảm độ ổn định chọn nhánh; trong khi các mô hình tuyến tính và dựa trên khoảng cách (Logistic Regression, Random Forest với `max_features='sqrt'`) bị loãng không gian tìm kiếm.
 2. **Tỷ lệ tín hiệu trên nhiễu (Signal-to-Noise Ratio) thấp và quá khớp ngoài mẫu:** Dữ liệu chứng khoán mang tính phi dừng (*non-stationary*). Các đặc trưng bổ sung có tương quan ngẫu nhiên với giai đoạn quá khứ dễ bị mô hình ghi nhớ (*overfitting*), khiến điểm Macro-F1 ngoài mẫu suy giảm khi bước sang chế độ thị trường mới [FS7].
-3. **Chi phí tính toán và độ phức tạp triển khai:** Huấn luyện và suy luận trên 514 chiều làm chậm chu kỳ cập nhật (*refit*) và làm tăng khó khăn khi giải trình đóng góp của từng biến trước hội đồng chuyên môn.
+3. **Chi phí tính toán và độ phức tạp triển khai:** Huấn luyện và suy luận trên 514 chiều làm chậm chu kỳ cập nhật (*refit*) và khiến vai trò của từng biến khó phân tích hơn.
 
 Do đó, thay vì dừng ở bước loại bỏ thủ công 10 cột ngắn hạn (`D4` 243 $\rightarrow$ `D5` 233 $\rightarrow$ `D6` 257), hệ thống cần áp dụng các thuật toán **Lựa chọn đặc trưng (Feature Selection)** một cách có hệ thống để chắt lọc từ 257 đặc trưng ban đầu xuống tập con gọn nhẹ ($K \in \{20, 35, 50, 75, 100\}$) với mục tiêu giữ vững hoặc cải thiện hiệu năng dự báo ngoài mẫu.
 
@@ -143,7 +139,7 @@ Bảng chi tiết Mean 5Y Macro-F1 (%) của hai mô hình GBDT chủ lực (`li
 1. Nhóm Filter đánh giá dựa trên phân phối thông tin tương hỗ độc lập mô hình, có độ ổn định xuyên thời gian rất cao (Jaccard **0,846** cho `filter_mi` và **0,787** cho `filter_mrmr` tại $K=50$), tránh bị **selection overfitting** vào cấu trúc chia cây cụ thể của dữ liệu lịch sử như `embedded_lgbm_gain` hay `wrapper_rfe` (Jaccard ~0,66–0,70).
 2. Ngoài ra, bộ lọc `filter_mi` vẫn giữ lại được một số đặc trưng vĩ mô/độ rộng bổ trợ tốt cho phép lấy mẫu cột (`colsample_bytree = 0.8`) của XGBoost và LightGBM, trong khi các bộ cực trị hoặc L1 chỉ giữ một nhóm biến hẹp dẫn đến mất đa dạng cây.
 
-![Đường cong hiệu năng theo số lượng đặc trưng K so với Boruta và Nested Walk-Forward](assets/fig3_macro_f1_vs_k.png)
+![Đường cong hiệu năng theo số lượng đặc trưng K so với Boruta và Nested Walk-Forward](feature-selection-assets/fig3_macro_f1_vs_k.png)
 *Hình 1. Đường cong hiệu năng Mean 5Y Macro-F1 (%) theo số lượng đặc trưng $K \in \{20, 35, 50, 75, 100, 257\}$ đối chiếu với ngưỡng Boruta Auto (~222 đặc trưng) và Nested Walk-Forward Auto.*
 
 ### 4.3. Phân tích đa cộng tuyến và Top đặc trưng cốt lõi được chọn
@@ -165,7 +161,7 @@ Bộ lọc tương quan $|r| > 0{,}90$ trong `hybrid_corr_shap` phát hiện tru
 | `idx_dist_ma50` | `idx_macd_pct` | 4/5 | 0,9602 | 0,00368 vs 0,00723 |
 | `ext_sp500_dist_ma50` | `ext_nasdaq_dist_ma50` | 4/5 | 0,9371 | 0,00558 vs 0,00972 |
 
-![Ma trận tương quan các cặp đặc trưng đa cộng tuyến tiêu biểu](assets/fig4_collinearity_heatmap.png)
+![Ma trận tương quan các cặp đặc trưng đa cộng tuyến tiêu biểu](feature-selection-assets/fig4_collinearity_heatmap.png)
 *Hình 2. Ma trận tương quan $|r|$ giữa nhóm các cặp đặc trưng đa cộng tuyến tiêu biểu vượt ngưỡng $0{,}90$ trong bộ 257 đặc trưng `D6_ultra`.*
 
 Khi thống kê Top 35 đặc trưng đồng thuận cao nhất qua 5 năm (`hybrid_corr_shap`), **100% đều xuất phát từ `D0`–`D4`**, còn **0/24 đặc trưng tự động thêm mới của `D6_ultra` (các biến `vel5_*`, `vel10_*`, `inter_*`) lọt được vào Top 35**.
@@ -185,7 +181,7 @@ Khi thống kê Top 35 đặc trưng đồng thuận cao nhất qua 5 năm (`hyb
 | **2026** | 4.906 | **224** | 18 | 15 | 40 | 118,3s |
 | **Trung bình** | — | **222,2 / 257** | **19,6** | **15,2** | 40 | 123,9s/fold |
 
-![Kết quả thuật toán Boruta trên 257 đặc trưng](assets/fig1_boruta_status.png)
+![Kết quả thuật toán Boruta trên 257 đặc trưng](feature-selection-assets/fig1_boruta_status.png)
 *Hình 3. Phân bố Z-score của Boruta so với ngưỡng biến giả Shadow phân vị thứ 95 ($Z = 0$): các đặc trưng Confirmed dẫn đầu so với nhóm biến Rejected tiêu biểu bị loại.*
 
 #### b) Hiệu năng ngoài mẫu: Boruta thuần túy, Boruta + mRMR và Nested Walk-Forward (2022–2026, 1.179 phiên)
@@ -231,7 +227,7 @@ Khi thống kê Top 35 đặc trưng đồng thuận cao nhất qua 5 năm (`hyb
 
 Đáp ứng yêu cầu giải trình định lượng xem đặc trưng nào đóng vai trò quyết định nhất khi dự báo xu hướng VN-Index, hệ thống tổng hợp điểm chuẩn hóa đồng thuận (*Consensus Composite Score*) từ **3 thước đo bổ trợ trên 5 fold Walk-Forward**: (1) độ ổn định và Z-score của **Boruta**, (2) thứ hạng không trùng lặp trung bình của **mRMR**, và (3) giá trị đóng góp biên phi tuyến **TreeSHAP**. Bảng dưới đây liệt kê **Top 25 đặc trưng xếp từ trên xuống** kèm ý nghĩa tài chính và chiều tác động ròng giữa chế độ Tăng (`Bull`) và Giảm (`Bear`):
 
-![Bảng xếp hạng Top 25 đặc trưng quan trọng nhất từ trên xuống](assets/fig2_top25_ranked_importance.png)
+![Bảng xếp hạng Top 25 đặc trưng quan trọng nhất từ trên xuống](feature-selection-assets/fig2_top25_ranked_importance.png)
 *Hình 4. Xếp hạng Top 25 đặc trưng cốt lõi từ trên xuống theo điểm đồng thuận (Boruta + mRMR + TreeSHAP), chia rõ chiều tác động Bull (+) / Bear (-) lên xác suất xu hướng VN-Index.*
 
 | Hạng | Tên biến (`feature`) | Ý nghĩa tài chính tiếng Việt | Boruta (Z TB) | mRMR Rank TB | TreeSHAP TB | Chiều tác động chính (Bull/Bear) |
@@ -325,7 +321,7 @@ Nhằm trả lời hai câu hỏi thực tiễn: *(a) có thể gói gọn thàn
 | **`v4_B_CatLGBXGB_D6_mRMR_K75`** | Thay 55,57% `D3..D6` bằng `LGBM+XGB+CatBoost` | **60,36%** | **64,51%** | 53,53% | **Accuracy cao nhất 71,27%**; năm 2022 đạt **67,0%** |
 | **`A_filter_mrmr_K75` (Quán quân)** | Thay 47,85% `D4..D6` bằng `mRMR K=75` | **60,85%** | **64,74%** | **55,09%** | **Mean 5Y & Pooled F1 cao nhất toàn hệ thống** |
 
-![So sánh mô hình đơn lẻ trọng số Uniform và UltraEnsemble v4](assets/fig7_single_uniform_and_v4.png)
+![So sánh mô hình đơn lẻ trọng số Uniform và UltraEnsemble v4](feature-selection-assets/fig7_single_uniform_and_v4.png)
 *Hình 5. Kết quả thực nghiệm trọng số Uniform (2022–2026): (A) Tác động của mRMR, Pure EMA-12 và Gate trên từng model đơn; (B) Quỹ đạo từng năm giữa `XGBoost 75`, `Compact 3-model`, `A_filter_mRMR_K75` (`60,85%`) và `UltraEnsemble v4` (`60,36%`).*
 
 Nhìn chung, `A_filter_mrmr_K75` (**60,85%**) giữ vững vị trí quán quân về cân bằng Mean/Pooled F1, `v4_B_CatLGBXGB_D6_mRMR_K75` (**60,36%**, Accuracy **71,27%**) là phương án thay thế diện rộng nhất (loại cả `D3..D6`), trong khi **`XGBoost (d6_mrmr_K75)`** (**51,60%** không luật tay / **56,76%** có Gate) là lựa chọn **1 mô hình đơn lẻ gọn nhẹ nhất**, vượt xa baseline đơn cũ (`43–46%`) từ `+5,14` đến `+10,63 điểm %`.
@@ -334,7 +330,7 @@ Nhìn chung, `A_filter_mrmr_K75` (**60,85%**) giữ vững vị trí quán quân
 
 ## 7. Đồ thị tác động Tin tức $\rightarrow$ Đặc trưng cốt lõi $\rightarrow$ Xu hướng VN-Index
 
-Sau khi chọn và xếp hạng Top đặc trưng cốt lõi ở Mục 5, nghiên cứu trả lời câu hỏi tiếp theo từ hội đồng: **nhóm tin tức nào đang tác động thực sự đến các đặc trưng cốt lõi đó và qua đó chi phối chế độ VN-Index?** Hệ thống xây dựng đồ thị tác động có hướng 3 tầng (`ml/build_news_feature_impact_graph.py`, báo cáo đầy đủ tại `ml/reports/news_feature_impact_graph_20261119/REPORT.md`).
+Sau khi chọn và xếp hạng Top đặc trưng cốt lõi ở Mục 5, nghiên cứu trả lời câu hỏi tiếp theo: **nhóm tin tức nào đang tác động thực sự đến các đặc trưng cốt lõi đó và qua đó chi phối chế độ VN-Index?** Hệ thống xây dựng đồ thị tác động có hướng 3 tầng (`ml/build_news_feature_impact_graph.py`, báo cáo đầy đủ tại `ml/reports/news_feature_impact_graph_20261119/REPORT.md`).
 
 ### 7.1. Kho dữ liệu 15.665 bài báo tài chính và quy tắc chống rò rỉ
 
@@ -358,11 +354,11 @@ Sau khi chọn và xếp hạng Top đặc trưng cốt lõi ở Mục 5, nghiê
 
 Bằng kiểm định phối hợp Event Study ($\Delta_5 Z$), nhân quả Granger đa trễ $L \in \{1, 3, 5\}$ [FS8] và tương quan Spearman, đồ thị phát hiện tổng cộng **41 liên kết `Chủ đề Tin tức -> Đặc trưng cốt lõi` đạt ý nghĩa thống kê** ($p_{\min} < 0{,}05$ và $|\Delta_5 Z| \ge 0{,}10\sigma$; hiển thị Top 23 cạnh mạnh nhất trên đồ thị).
 
-![Đồ thị tác động 3 tầng Tin tức - Đặc trưng cốt lõi - Xu hướng VN-Index](assets/fig5_news_feature_impact_graph.png)
+![Đồ thị tác động 3 tầng Tin tức - Đặc trưng cốt lõi - Xu hướng VN-Index](feature-selection-assets/fig5_news_feature_impact_graph.png)
 *Hình 5. Đồ thị mạng 3 tầng `Chủ đề Tin tức (trái) -> Đặc trưng cốt lõi Top 25 (giữa) -> Xu hướng VN-Index Bull/Bear (phải)`, trong đó nét liền là đường dẫn có $p < 0{,}01$ và độ dày tỷ lệ với cường độ phản ứng $\Delta_5 Z$.*
 *Hình 6. Đồ thị mạng 3 tầng `Chủ đề Tin tức (trái) -> Đặc trưng cốt lõi Top 25 (giữa) -> Xu hướng VN-Index Bull/Bear (phải)`, trong đó nét liền là đường dẫn có $p < 0{,}01$ và độ dày tỷ lệ với cường độ phản ứng $\Delta_5 Z$.*
 
-![Heatmap phản ứng Event Study và nhân quả Granger](assets/fig6_news_event_heatmap.png)
+![Heatmap phản ứng Event Study và nhân quả Granger](feature-selection-assets/fig6_news_event_heatmap.png)
 *Hình 6. Bản đồ nhiệt phản ứng chuẩn hóa Event Study $\Delta_5 Z$ qua 5 phiên sau cú sốc tin tức (dấu `*`: $p<0{,}05$; dấu `**`: $p<0{,}01$; dấu `G`: Granger Causality $p<0{,}05$).*
 *Hình 7. Bản đồ nhiệt phản ứng chuẩn hóa Event Study $\Delta_5 Z$ qua 5 phiên sau cú sốc tin tức (dấu `*`: $p<0{,}05$; dấu `**`: $p<0{,}01$; dấu `G`: Granger Causality $p<0{,}05$).*
 

@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## Môn Nghiệp vụ thông minh
+
+- Thống nhất tên đề tài và học phần ở README, banner và mục lục tài liệu.
+- Dọn mẫu viết, bản thảo và tài liệu luyện trình bày của học phần trước.
+- Chuyển phần chọn lọc đặc trưng và giải thích mô hình thành tài liệu kỹ thuật.
+
 ## 2026-12-02 — Khởi tạo repo đề tài
 
 - Kế thừa snapshot mã nguồn VNxCapital/EquiFolio, ghi rõ commit và nguồn gốc.
