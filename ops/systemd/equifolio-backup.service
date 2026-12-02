@@ -1,0 +1,12 @@
+[Unit]
+Description=Equifolio backup
+After=docker.service network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/python3 %h/CT250H_NienLuanChuyenNganh/ops/equifolio_ops.py backup
+UMask=0077
+NoNewPrivileges=true
+TimeoutStartSec=10min
+Nice=10

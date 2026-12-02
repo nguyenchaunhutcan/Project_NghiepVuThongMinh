@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "checks": [
+    "four flat summary columns; charts without rounded outer border; requested copy removed",
+    "watchlist still persists across reload",
+    "VN30 filtering, search, stock selection, candlesticks, line chart and forecast section work",
+    "gold uses matching flat metrics/chart and switching gold types works",
+    "390px mobile: index, stocks and gold without horizontal overflow"
+  ],
+  "errors": []
+}

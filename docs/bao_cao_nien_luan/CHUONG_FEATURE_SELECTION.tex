@@ -1,0 +1,353 @@
+% ==============================================================================
+% CHUONG BO SUNG: LUA CHON DAC TRUNG (FEATURE SELECTION)
+% Tuong thich truc tiep voi preamble cua BAO_CAO_NIEN_LUAN_VI.tex
+% Luu y: Neu can dung amsmath/amssymb cho moi truong toan phuc tap, hay dam bao
+% preamble co \usepackage{amsmath,amssymb} (o day chi dung toan co ban LaTeX).
+% ==============================================================================
+
+\chapter*{CHƯƠNG BỔ SUNG. LỰA CHỌN ĐẶC TRƯNG TỪ 257 XUỐNG TẬP RÚT GỌN}
+\addcontentsline{toc}{chapter}{CHƯƠNG BỔ SUNG. LỰA CHỌN ĐẶC TRƯNG TỪ 257 XUỐNG TẬP RÚT GỌN}
+
+\section*{1. Đặt vấn đề trên không gian 257 đặc trưng (\texttt{D6\_ultra})}
+\addcontentsline{toc}{section}{1. Đặt vấn đề trên không gian 257 đặc trưng}
+
+Trong quá trình mở rộng tập đầu vào từ bộ cơ sở \texttt{D0} (32 đặc trưng) lên \texttt{D6\_ultra} (257 đặc trưng thô, bao gồm chỉ báo kỹ thuật đa khung, độ rộng 119 cổ phiếu HOSE, cấu trúc khớp lệnh/thỏa thuận, cú sốc biến động, dữ liệu vĩ mô quốc tế, định giá thị trường và sắc thái tin tức), số chiều thực tế đưa vào mô hình sau bước nối cờ thiếu dữ liệu (\texttt{MissingIndicator}) tăng gấp đôi lên 514 chiều trên khoảng 3.909--4.906 phiên huấn luyện tùy fold.
+
+Việc giữ nguyên toàn bộ 257 đặc trưng thô gây ra ba hạn chế chính: (1) hiện tượng \textbf{đa cộng tuyến} khi nhiều chỉ báo phản ánh cùng một biến động thị trường, làm phân mảnh điểm chia nhánh trên cây quyết định và làm nhiễu không gian của mô hình tuyến tính/rừng cây; (2) tỷ lệ tín hiệu trên nhiễu (SNR) thấp đặc trưng của chuỗi thời gian tài chính dễ dẫn tới quá khớp ngoài mẫu [FS7]; và (3) chi phí huấn luyện, lưu trữ và giải trình mô hình tăng cao. Do đó, các thuật toán lựa chọn đặc trưng (Feature Selection) được áp dụng một cách hệ thống nhằm chắt lọc từ 257 đặc trưng xuống tập con gọn nhẹ ($K \in \{20, 35, 50, 75, 100\}$).
+
+\section*{2. Cơ sở lý thuyết và các phương pháp Feature Selection}
+\addcontentsline{toc}{section}{2. Cơ sở lý thuyết và các phương pháp Feature Selection}
+
+Theo hệ thống phân loại kinh điển của Guyon và Elisseeff (2003) [FS1], Chandrashekar và Sahin (2014) [FS4] và Li et al. (2017) [FS5], kết hợp với hướng tiếp cận XAI và quy trình lai trong dự báo tài chính [FS6, FS7], đề tài khảo sát 4 nhóm phương pháp sau:
+
+\subsection*{2.1. Nhóm Lọc (Filter Methods)}
+\addcontentsline{toc}{subsection}{2.1. Nhóm Lọc (Filter Methods)}
+Nhóm Lọc đánh giá từng đặc trưng độc lập với thuật toán học máy thông qua thước đo thống kê hoặc lý thuyết thông tin [FS1, FS4]:
+\begin{itemize}
+  \item \textbf{Thông tin tương hỗ (Mutual Information -- MI):} Đo phụ thuộc phi tuyến tổng quát giữa đặc trưng $X_j$ và nhãn mục tiêu $Y \in \{0, 1, 2\}$:
+  $$I(X_j; Y) = \sum_{y \in \{0,1,2\}} \int p(x_j, y)\log\frac{p(x_j, y)}{p(x_j)p(y)}\,dx_j$$
+  \item \textbf{mRMR (Minimum Redundancy -- Maximum Relevance, Peng et al., 2005 [FS2]):} Khắc phục việc MI thuần túy chọn nhiều biến trùng lặp bằng tiêu chí tham lam tối đa hóa mức liên quan chuẩn hóa trừ đi độ tương quan trung bình với tập $S$ đã chọn:
+  $$\max_{X_j \in \mathcal{F}\setminus S}\left[\widetilde{I}(X_j; Y) - \frac{1}{|S|}\sum_{X_k \in S}|r(X_j, X_k)|\right]$$
+\end{itemize}
+
+\subsection*{2.2. Nhóm Nhúng (Embedded Methods)}
+\addcontentsline{toc}{subsection}{2.2. Nhóm Nhúng (Embedded Methods)}
+Nhóm Nhúng tích hợp việc chọn biến trực tiếp vào quá trình tối ưu mô hình [FS1, FS5]:
+\begin{itemize}
+  \item \textbf{Chuẩn hóa thưa $L_1$ (LASSO Logistic Regression):} Áp dụng phạt $\ell_1$ lên vector trọng số phân loại đa lớp để ép hệ số của biến nhiễu về đúng $0$, xếp hạng theo $\sum_{c=1}^{3}|w_{c,j}|$.
+  \item \textbf{LightGBM Split Gain:} Tổng hợp mức giảm hàm mất mát trên toàn bộ các nút chia nhánh sử dụng đặc trưng $X_j$.
+\end{itemize}
+
+\subsection*{2.3. Nhóm Bao bọc (Wrapper Methods) và thuật toán Boruta}
+\addcontentsline{toc}{subsection}{2.3. Nhóm Bao bọc (Wrapper Methods) và Boruta}
+Nhóm Bao bọc dùng trực tiếp hiệu năng hoặc cơ chế đối chứng từ mô hình đích để đánh giá tập đặc trưng [FS1, FS4]:
+\begin{itemize}
+  \item \textbf{Recursive Feature Elimination (RFE):} Huấn luyện mô hình trên tập biến hiện tại, loại bỏ đệ quy các đặc trưng yếu nhất theo từng bước cho đến khi đạt kích thước $K$.
+  \item \textbf{Thuật toán Boruta (Kursa và Rudnicki, 2010 [FS3]):} Giải quyết bài toán \emph{All-Relevant Feature Selection} bằng cách nhân bản và xáo trộn ngẫu nhiên từng cột $X_j$ để tạo biến giả (\emph{shadow features}) $X_j^{\mathrm{shadow}}$, ghép thành 514 cột và huấn luyện rừng cây cân bằng lớp (\texttt{RandomForestClassifier}, 300 cây, \texttt{max\_depth=8}) qua $T_{\max}=40$ vòng lặp. Biến thật có $Z_j$ vượt ngưỡng phân vị $\tau_{0{,}95} = \mathrm{Percentile}_{95}(Z^{\mathrm{shadow}})$ được kiểm định nhị thức hai phía có hiệu chỉnh Benjamini--Hochberg FDR ($\alpha = 0{,}01$) để gán nhãn \textbf{Confirmed}, \textbf{Tentative} hoặc \textbf{Rejected}.
+  \item \textbf{Quy trình lai hai tầng \texttt{Boruta + mRMR} [FS2, FS3]:} Dùng Boruta loại bỏ toàn bộ nhiễu thuần túy (\emph{Rejected}), sau đó chạy \texttt{mRMR} trên riêng tập \emph{Confirmed} để khử đa cộng tuyến và thu gọn về $K \in \{35, 50\}$ (\emph{Minimal-Optimal}).
+\end{itemize}
+
+\subsection*{2.4. Nhóm XAI và Quy trình Lai 2 tầng (TreeSHAP \& Hybrid)}
+\addcontentsline{toc}{subsection}{2.4. Nhóm XAI và Quy trình Lai 2 tầng}
+\begin{itemize}
+  \item \textbf{TreeSHAP (Lundberg và Lee, 2017 [FS6]):} Phân bổ công bằng đóng góp biên theo lý thuyết trò chơi Shapley qua công thức tầm quan trọng toàn cục $\phi_j^{\mathrm{global}} = \frac{1}{3N}\sum_{i=1}^{N}\sum_{c=1}^{3}|\phi_{i,c,j}|$.
+  \item \textbf{Hybrid (\texttt{hybrid\_corr\_shap}, định hướng từ Htun et al., 2023 [FS7]):} Sắp xếp các đặc trưng theo $\phi_j^{\mathrm{global}}$ giảm dần, sau đó loại bỏ các đặc trưng có tương quan $|r| > 0{,}90$ với một biến đã được chọn có SHAP cao hơn.
+\end{itemize}
+
+\subsection*{2.5. Kỷ luật Walk-Forward và Nested Walk-Forward chống rò rỉ dữ liệu}
+\addcontentsline{toc}{subsection}{2.5. Kỷ luật Walk-Forward và Nested Walk-Forward chống rò rỉ dữ liệu}
+Để tránh thiên lệch chọn lựa (\emph{selection leakage}), tại mỗi fold đánh giá (2022--2026), toàn bộ bước điền thiếu trung vị, chuẩn hóa Z-score, ma trận tương quan và các thuật toán Feature Selection (bao gồm Boruta và mRMR) chỉ được huấn luyện trên tập mẫu đã trưởng thành nhãn (\texttt{Date} $< t_{\mathrm{test\_start}}$ và \texttt{label\_end\_date} $< t_{\mathrm{test\_start}}$). Ngoài ra, giao thức \textbf{Nested Walk-Forward} (\texttt{nested\_wf\_auto}) tách thêm 252 phiên \emph{inner-validation} ngay trước mỗi mốc test (vẫn tuân thủ điều kiện \emph{purged}) để tự động chọn cặp $(\mathrm{selector}, K)$ hoàn toàn không chạm nhãn tập outer-test.
+
+\subsection*{2.6. Cơ sở định lượng Đồ thị tác động Tin tức -- Đặc trưng -- VN-Index}
+\addcontentsline{toc}{subsection}{2.6. Cơ sở định lượng Đồ thị tác động Tin tức -- Đặc trưng}
+Chuỗi truyền dẫn \texttt{Chủ đề Tin tức $\rightarrow$ Đặc trưng cốt lõi $\rightarrow$ Xu hướng VN-Index} được kiểm định qua hai tầng:
+\begin{itemize}
+  \item \textbf{Tầng 1 (Tin tức $\rightarrow$ Đặc trưng):} Phối hợp \textbf{Event Study ($\Delta_5 Z$)} đo biến thiên chuẩn hóa $Z(X_{t+5}) - Z(X_t)$ sau các ngày có cú sốc tin tức (kèm $t$-test độc lập), \textbf{kiểm định nhân quả Granger} (Granger, 1969 [FS8]) đa độ trễ $L \in \{1, 3, 5\}$ phiên bằng thống kê $F$ giữa mô hình tự hồi quy rút gọn và mô hình đầy đủ bổ sung trễ tín hiệu tin tức $N_{t-l}$, và tương quan hạng Spearman.
+  \item \textbf{Tầng 2 (Đặc trưng $\rightarrow$ VN-Index):} Dùng giá trị TreeSHAP toàn cục $\phi_j^{\mathrm{global}}$ và chênh lệch kỳ vọng giữa pha Tăng (\emph{Bull}) và Giảm (\emph{Bear}) ($\bar{\phi}_{j,\mathrm{Bull}} - \bar{\phi}_{j,\mathrm{Bear}}$) để định hướng tác động lên xác suất xu hướng VN-Index.
+\end{itemize}
+
+\section*{3. Kết quả thực nghiệm trên các mô hình đơn lẻ (257 xuống 50 đặc trưng)}
+\addcontentsline{toc}{section}{3. Kết quả thực nghiệm trên các mô hình đơn lẻ}
+
+Thực nghiệm chạy trên bộ dữ liệu 5.187 phiên VN-Index (03/01/2006--28/10/2026), đánh giá trên đúng 5 fold đóng băng 2022--2026 (1.179 phiên test), tổng cộng 840 lượt chạy qua 4 mô hình và 7 kỹ thuật (\texttt{ml/experiment\_feature\_selection\_d6.py}). Độ ổn định qua 5 năm được đo bằng chỉ số tương đồng Jaccard trung bình trên 10 cặp fold.
+
+\begingroup\small\setstretch{1.0}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|p{2.3cm}|p{3.0cm}|r|r|r|r|r|r|}\hline
+\textbf{Mô hình} & \textbf{Cấu hình} & \textbf{$K$} & \textbf{Giảm} & \textbf{Mean F1} & \textbf{Pooled F1} & \textbf{Bear Rec.} & \textbf{Fit (s)} \\ \hline
+\endfirsthead
+\textbf{Mô hình} & \textbf{Cấu hình} & \textbf{$K$} & \textbf{Giảm} & \textbf{Mean F1} & \textbf{Pooled F1} & \textbf{Bear Rec.} & \textbf{Fit (s)} \\ \hline\endhead
+LightGBM & Baseline Full & 257 & 0,0\% & 43,15\% & 46,52\% & 29,19\% & 8,89 \\ \hline
+LightGBM & \textbf{\texttt{filter\_mi}} & \textbf{50} & \textbf{-80,5\%} & \textbf{47,81\%} & \textbf{54,48\%} & \textbf{30,81\%} & \textbf{1,45} \\ \hline
+LightGBM & \texttt{filter\_mrmr} & 50 & -80,5\% & 47,34\% & 52,11\% & 29,26\% & 1,50 \\ \hline
+XGBoost & Baseline Full & 257 & 0,0\% & 46,93\% & 52,39\% & 32,36\% & 10,27 \\ \hline
+XGBoost & \textbf{\texttt{filter\_mi}} & \textbf{100} & \textbf{-61,1\%} & \textbf{49,13\%} & 53,87\% & \textbf{37,62\%} & 3,11 \\ \hline
+XGBoost & \textbf{\texttt{filter\_mi}} & \textbf{50} & \textbf{-80,5\%} & 48,15\% & \textbf{56,54\%} & 37,30\% & \textbf{1,82} \\ \hline
+XGBoost & \texttt{filter\_mrmr} & 50 & -80,5\% & 47,68\% & 54,58\% & 38,59\% & 1,63 \\ \hline
+Random Forest & Baseline Full & 257 & 0,0\% & 35,27\% & 38,44\% & 1,20\% & 3,09 \\ \hline
+Random Forest & \textbf{\texttt{embedded\_l1}} & \textbf{20} & \textbf{-92,2\%} & \textbf{42,30\%} & \textbf{47,10\%} & \textbf{28,40\%} & \textbf{1,54} \\ \hline
+Random Forest & \texttt{filter\_mrmr} & 50 & -80,5\% & 40,03\% & 44,63\% & 19,72\% & 1,90 \\ \hline
+Logistic Reg. & Baseline Full & 257 & 0,0\% & 29,62\% & 31,33\% & 14,35\% & 1,81 \\ \hline
+Logistic Reg. & \textbf{\texttt{xai\_treeshap}} & \textbf{35} & \textbf{-86,4\%} & \textbf{33,45\%} & \textbf{38,18\%} & \textbf{44,48\%} & \textbf{0,20} \\ \hline
+Logistic Reg. & \texttt{filter\_mi} & 50 & -80,5\% & 31,37\% & 34,71\% & 13,80\% & 0,22 \\ \hline
+\end{longtable}\endgroup
+
+Bảng so sánh 7 kỹ thuật trên hai mô hình GBDT chủ lực qua các ngưỡng $K$ (Mean 5Y Macro-F1 \% và chỉ số ổn định Jaccard tại $K=50$):
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|p{1.65cm}|p{2.75cm}|r|r|r|r|r|r|r|}\hline
+\textbf{Mô hình} & \textbf{Kỹ thuật} & \textbf{K=20} & \textbf{K=35} & \textbf{K=50} & \textbf{K=75} & \textbf{K=100} & \textbf{K=257} & \textbf{Jac.(50)} \\ \hline
+\endfirsthead
+\textbf{Mô hình} & \textbf{Kỹ thuật} & \textbf{K=20} & \textbf{K=35} & \textbf{K=50} & \textbf{K=75} & \textbf{K=100} & \textbf{K=257} & \textbf{Jac.(50)} \\ \hline\endhead
+LightGBM & \texttt{filter\_mi} & 41,61 & 45,44 & \textbf{47,81} & 42,67 & 41,06 & 43,15 & \textbf{0,846} \\ \hline
+LightGBM & \texttt{filter\_mrmr} & 39,50 & 43,65 & \textbf{47,34} & 45,80 & 42,77 & 43,15 & \textbf{0,787} \\ \hline
+LightGBM & \texttt{embedded\_l1} & 34,08 & 41,12 & 39,37 & 42,10 & 39,70 & 43,15 & 0,691 \\ \hline
+LightGBM & \texttt{embedded\_lgbm\_gain} & 41,61 & 39,38 & 42,54 & 39,94 & 43,01 & 43,15 & 0,696 \\ \hline
+LightGBM & \texttt{wrapper\_rfe} & 39,73 & 39,86 & 42,77 & 41,32 & 41,74 & 43,15 & 0,695 \\ \hline
+LightGBM & \texttt{xai\_treeshap} & 41,00 & 41,44 & 40,39 & 41,71 & 41,22 & 43,15 & 0,666 \\ \hline
+LightGBM & \texttt{hybrid\_corr\_shap} & 41,06 & 42,40 & 38,97 & 38,83 & 38,56 & 43,15 & 0,664 \\ \hline
+XGBoost & \texttt{filter\_mi} & 42,49 & 46,44 & \textbf{48,15} & \textbf{48,78} & \textbf{49,13} & 46,93 & \textbf{0,846} \\ \hline
+XGBoost & \texttt{filter\_mrmr} & 38,78 & 44,38 & \textbf{47,68} & 46,63 & \textbf{48,40} & 46,93 & \textbf{0,787} \\ \hline
+XGBoost & \texttt{embedded\_lgbm\_gain} & 41,21 & 42,96 & 45,50 & 47,02 & 47,45 & 46,93 & 0,696 \\ \hline
+XGBoost & \texttt{wrapper\_rfe} & 41,28 & 44,18 & 43,40 & 46,00 & 46,65 & 46,93 & 0,695 \\ \hline
+XGBoost & \texttt{xai\_treeshap} & 41,98 & 44,07 & 44,01 & 45,09 & 43,96 & 46,93 & 0,666 \\ \hline
+XGBoost & \texttt{hybrid\_corr\_shap} & 41,60 & 41,04 & 43,67 & 43,09 & 45,31 & 46,93 & 0,664 \\ \hline
+\end{longtable}\endgroup
+
+Các kết quả bước đầu cho thấy: (1) tất cả các mô hình đều cải thiện hiệu năng khi giảm số chiều từ 257 xuống 20--100; (2) tại ngưỡng $K=50$ (giảm 80,5\% số biến), LightGBM tăng +4,66 điểm \% Mean F1 (54,48\% Pooled F1) và XGBoost đạt kỷ lục 56,54\% Pooled F1 với tốc độ fit nhanh hơn 5,6--6,1 lần; (3) bộ lọc tương quan $|r| > 0{,}90$ phát hiện trung bình 34,0/257 biến dư thừa mỗi fold (ví dụ \texttt{stocks\_return\_count} vs \texttt{stocks\_observed\_count} có $|r|=1{,}0000$; \texttt{idx\_vol60} vs \texttt{shock\_downside\_hv60} có $|r|=0{,}9460$); và (4) 100\% Top 35 biến đồng thuận thuộc nhóm \texttt{D0}--\texttt{D4} (không có biến nào trong 24 biến mở rộng của \texttt{D6\_ultra} lọt Top 35).
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.0cm,keepaspectratio]{assets/fig3_macro_f1_vs_k.png}\\[4pt]
+{\small Hình 1. Đường cong hiệu năng Mean 5Y Macro-F1 (\%) theo $K$ đối chiếu với Boruta Auto ($\approx 222$ biến) và Nested Walk-Forward Auto.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.5cm,keepaspectratio]{assets/fig4_collinearity_heatmap.png}\\[4pt]
+{\small Hình 2. Ma trận tương quan $|r|$ giữa nhóm các cặp đặc trưng đa cộng tuyến tiêu biểu vượt ngưỡng $0{,}90$.}
+\end{center}
+
+\subsection*{3.1. Thực nghiệm Boruta, kết hợp Boruta + mRMR và Nested Walk-Forward}
+\addcontentsline{toc}{subsection}{3.1. Thực nghiệm Boruta, Boruta + mRMR và Nested Walk-Forward}
+
+Thực nghiệm mở rộng (\texttt{ml/experiment\_boruta\_mrmr\_ranking.py}) kiểm chứng riêng thuật toán Boruta [FS3], quy trình hai tầng \texttt{Boruta + mRMR} [FS2, FS3] và giao thức \texttt{Nested Walk-Forward} không rò rỉ tham số $K$ trên cùng 5 fold đóng băng 2022--2026:
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|r|r|r|r|r|r|r|}\hline
+\textbf{Fold test} & \textbf{Mẫu Train} & \textbf{Confirmed} & \textbf{Tentative} & \textbf{Rejected} & \textbf{Số vòng} & \textbf{Thời gian (s)} \\ \hline
+\endfirsthead
+\textbf{Fold test} & \textbf{Mẫu Train} & \textbf{Confirmed} & \textbf{Tentative} & \textbf{Rejected} & \textbf{Số vòng} & \textbf{Thời gian (s)} \\ \hline\endhead
+2022 & 3.909 & \textbf{219} & 26 & 12 & 40 & 103,8 \\ \hline
+2023 & 4.158 & \textbf{222} & 16 & 19 & 40 & 126,5 \\ \hline
+2024 & 4.407 & \textbf{223} & 17 & 17 & 40 & 152,9 \\ \hline
+2025 & 4.657 & \textbf{223} & 21 & 13 & 40 & 118,2 \\ \hline
+2026 & 4.906 & \textbf{224} & 18 & 15 & 40 & 118,3 \\ \hline
+\textbf{Trung bình} & --- & \textbf{222,2 / 257} & 19,6 & 15,2 & 40 & 123,9 \\ \hline
+\end{longtable}\endgroup
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.2cm,keepaspectratio]{assets/fig1_boruta_status.png}\\[4pt]
+{\small Hình 3. Phân bố Z-score của Boruta so với ngưỡng biến giả Shadow phân vị thứ 95 ($Z = 0$).}
+\end{center}
+
+Bảng đối chiếu hiệu năng ngoài mẫu giữa \texttt{baseline\_257}, \texttt{boruta\_confirmed}, \texttt{boruta\_mrmr} ($K=35, 50$), \texttt{mrmr\_K50} và \texttt{nested\_wf\_auto} (2022--2026, 1.179 phiên):
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|p{2.0cm}|p{3.0cm}|r|r|r|r|r|r|}\hline
+\textbf{Mô hình} & \textbf{Cấu hình} & \textbf{$K$ TB} & \textbf{Mean F1} & \textbf{Pooled} & \textbf{Worst} & \textbf{Acc TB} & \textbf{Fit (s)} \\ \hline
+\endfirsthead
+\textbf{Mô hình} & \textbf{Cấu hình} & \textbf{$K$ TB} & \textbf{Mean F1} & \textbf{Pooled} & \textbf{Worst} & \textbf{Acc TB} & \textbf{Fit (s)} \\ \hline\endhead
+LightGBM & \texttt{mrmr\_K50} & 50,0 & \textbf{47,34\%} & 52,11\% & 40,99\% & \textbf{63,29\%} & 1,71 \\ \hline
+LightGBM & \texttt{boruta\_mrmr\_K35} & 35,0 & \textbf{47,10\%} & 51,49\% & 39,89\% & 61,55\% & \textbf{1,34} \\ \hline
+LightGBM & \textbf{\texttt{nested\_wf\_auto}} & 84,4 & 46,52\% & \textbf{52,31\%} & 41,66\% & 62,12\% & 4,23 \\ \hline
+LightGBM & \texttt{boruta\_mrmr\_K50} & 50,0 & 45,47\% & 49,05\% & \textbf{42,85\%} & 58,99\% & 1,76 \\ \hline
+LightGBM & \texttt{boruta\_confirmed} & 222,2 & 44,01\% & 47,70\% & 35,01\% & 57,21\% & 8,44 \\ \hline
+LightGBM & \texttt{baseline\_257} & 257,0 & 43,15\% & 46,52\% & 33,44\% & 56,86\% & 8,14 \\ \hline
+XGBoost & \texttt{mrmr\_K50} & 50,0 & \textbf{47,68\%} & 54,58\% & \textbf{40,06\%} & \textbf{62,53\%} & 2,66 \\ \hline
+XGBoost & \texttt{boruta\_mrmr\_K50} & 50,0 & 47,17\% & \textbf{54,70\%} & 39,23\% & 61,96\% & 2,15 \\ \hline
+XGBoost & \textbf{\texttt{nested\_wf\_auto}} & 119,4 & 46,98\% & 54,02\% & 39,11\% & 62,20\% & 4,94 \\ \hline
+XGBoost & \texttt{baseline\_257} & 257,0 & 46,93\% & 52,39\% & 37,38\% & 59,76\% & 12,09 \\ \hline
+XGBoost & \texttt{boruta\_confirmed} & 222,2 & 45,48\% & 50,27\% & 38,19\% & 58,28\% & 9,39 \\ \hline
+XGBoost & \texttt{boruta\_mrmr\_K35} & 35,0 & 45,13\% & 50,36\% & 38,18\% & 60,15\% & \textbf{1,56} \\ \hline
+Random Forest & \textbf{\texttt{boruta\_mrmr\_K50}} & 50,0 & \textbf{40,53\%} & \textbf{44,73\%} & \textbf{35,90\%} & 59,22\% & \textbf{2,12} \\ \hline
+Random Forest & \texttt{mrmr\_K50} & 50,0 & 40,03\% & 44,63\% & 30,43\% & 60,69\% & 2,29 \\ \hline
+Random Forest & \texttt{boruta\_confirmed} & 222,2 & 37,69\% & 41,38\% & 27,57\% & \textbf{61,55\%} & 3,31 \\ \hline
+Random Forest & \textbf{\texttt{nested\_wf\_auto}} & 119,4 & 36,98\% & 41,23\% & 32,92\% & 59,14\% & 2,87 \\ \hline
+Random Forest & \texttt{baseline\_257} & 257,0 & 35,27\% & 38,44\% & 24,83\% & 60,71\% & 3,03 \\ \hline
+Random Forest & \texttt{boruta\_mrmr\_K35} & 35,0 & 30,02\% & 32,21\% & 24,18\% & 54,17\% & 1,85 \\ \hline
+\end{longtable}\endgroup
+
+Cấu hình do \texttt{nested\_wf\_auto} tự chọn trên 252 phiên \emph{inner-validation} qua từng năm:
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|r|p{3.8cm}|p{3.8cm}|p{3.8cm}|}\hline
+\textbf{Fold} & \textbf{LightGBM (Inner F1)} & \textbf{XGBoost (Inner F1)} & \textbf{Random Forest (Inner F1)} \\ \hline
+\endfirsthead
+\textbf{Fold} & \textbf{LightGBM (Inner F1)} & \textbf{XGBoost (Inner F1)} & \textbf{Random Forest (Inner F1)} \\ \hline\endhead
+2022 & \texttt{mi\_K50} (51,55\%) & \texttt{mi\_K50} (48,72\%) & \texttt{boruta\_mrmr\_K50} (47,08\%) \\ \hline
+2023 & \texttt{boruta\_confirmed} (49,66\%) & \texttt{mrmr\_K50} (58,74\%) & \texttt{boruta\_mrmr\_K50} (29,27\%) \\ \hline
+2024 & \texttt{mi\_K50} (59,48\%) & \texttt{mi\_K50} (57,38\%) & \texttt{boruta\_confirmed} (47,55\%) \\ \hline
+2025 & \texttt{boruta\_mrmr\_K50} (41,78\%) & \texttt{boruta\_confirmed} (39,92\%) & \texttt{mrmr\_K50} (46,07\%) \\ \hline
+2026 & \texttt{boruta\_mrmr\_K50} (44,61\%) & \texttt{boruta\_confirmed} (56,83\%) & \texttt{boruta\_confirmed} (47,41\%) \\ \hline
+\end{longtable}\endgroup
+
+Hai kết luận then chốt rút ra là: (1) Boruta giữ trung bình 222,2/257 đặc trưng (\emph{All-Relevant}), nên chỉ đạt mức cải thiện nhẹ trên LightGBM (44,01\% so với 43,15\%); khi kết hợp \textbf{Boruta + mRMR} để khử đa cộng tuyến xuống 35--50 biến, LightGBM tăng lên 47,10\% ($K=35$) và đẩy Worst-Year lên 42,85\% ($K=50$), XGBoost đạt Pooled F1 cao nhất 54,70\% ($K=50$) và Random Forest tăng +5,26 điểm \% lên 40,53\%; và (2) ở chế độ chọn mù không rò rỉ \texttt{nested\_wf\_auto}, cả 3 mô hình vẫn vượt \texttt{baseline\_257} đồng thời trên Mean F1, Pooled F1 và Worst-Year F1.
+
+\section*{4. Xếp hạng tầm quan trọng đặc trưng cốt lõi từ trên xuống}
+\addcontentsline{toc}{section}{4. Xếp hạng tầm quan trọng đặc trưng cốt lõi từ trên xuống}
+
+Để giải trình đặc trưng nào quan trọng nhất khi mô hình đưa ra dự báo, hệ thống tổng hợp điểm chuẩn hóa đồng thuận qua 5 fold Walk-Forward từ Boruta Z-score, thứ hạng không trùng lặp mRMR và giá trị TreeSHAP, kèm phân tách chiều tác động tăng (\emph{Bull (+)}) hoặc giảm (\emph{Bear (-)}) trên xác suất xu hướng VN-Index:
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.5cm,keepaspectratio]{assets/fig2_top25_ranked_importance.png}\\[4pt]
+{\small Hình 4. Xếp hạng Top 25 đặc trưng cốt lõi từ trên xuống (Boruta + mRMR + TreeSHAP) kèm chiều tác động Bull/Bear.}
+\end{center}
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|r|p{3.9cm}|p{3.8cm}|r|r|r|p{1.7cm}|}\hline
+\textbf{\#} & \textbf{Tên biến} & \textbf{Ý nghĩa tài chính} & \textbf{Boruta Z} & \textbf{mRMR} & \textbf{SHAP} & \textbf{Tác động} \\ \hline
+\endfirsthead
+\textbf{\#} & \textbf{Tên biến} & \textbf{Ý nghĩa tài chính} & \textbf{Boruta Z} & \textbf{mRMR} & \textbf{SHAP} & \textbf{Tác động} \\ \hline\endhead
+1 & \texttt{shock\_\allowbreak{}downside\_hv60} & Biến động giảm giá 60 phiên (Downside HV60) & 893,45 & 1,0 & 0,12014 & Bear (-0,51) \\ \hline
+2 & \texttt{vn30\_vol20} & Biến động rổ VN30 trong 20 phiên & 1143,86 & 29,8 & 0,06187 & Bull (+0,48) \\ \hline
+3 & \texttt{idx\_vol20} & Biến động chỉ số VN-Index 20 phiên (HV20) & 905,88 & 43,2 & 0,11093 & Bull (+0,24) \\ \hline
+4 & \texttt{ext\_vix\_log\_level} & Chỉ số sợ hãi thị trường Mỹ (Log VIX) & 876,63 & 24,0 & 0,04914 & Bear (-0,42) \\ \hline
+5 & \texttt{idx\_vol60} & Biến động chỉ số VN-Index 60 phiên (HV60) & 776,32 & 13,0 & 0,05632 & Bear (-0,56) \\ \hline
+6 & \texttt{ext\_us10y\_level} & Lợi suất trái phiếu Chính phủ Mỹ 10 năm & 613,59 & 13,8 & 0,06736 & Bear (-0,76) \\ \hline
+7 & \texttt{idx\_ma50\_200} & Tín hiệu xu hướng dài hạn MA50 / MA200 & 604,59 & 7,4 & 0,05284 & Bear (-0,06) \\ \hline
+8 & \texttt{stocks\_\allowbreak{}observed\_count} & Số cổ phiếu HOSE hoạt động trong rổ & 573,91 & 4,2 & 0,05375 & Bull (+0,73) \\ \hline
+9 & \texttt{cs\_put\_through\_\allowbreak{}share\_ma20} & Tỷ trọng giao dịch thỏa thuận TB 20 phiên & 402,96 & 14,4 & 0,08988 & Bear (-0,48) \\ \hline
+10 & \texttt{ext\_us3m\_level} & Lợi suất tín phiếu Kho bạc Mỹ 3 tháng & 496,23 & 4,4 & 0,06290 & Bear (-0,69) \\ \hline
+11 & \texttt{vn100\_vol20} & Biến động rổ VN100 trong 20 phiên & 753,72 & 62,8 & 0,03793 & Bear (-0,46) \\ \hline
+12 & \texttt{ext\_us\_yield\_\allowbreak{}curve\_10y\_3m} & Độ dốc đường cong lợi suất Mỹ (10Y - 3M) & 568,55 & 8,4 & 0,04507 & Bear (-0,61) \\ \hline
+13 & \texttt{ext\_news\_net\_\allowbreak{}mean\_ma20} & Điểm sắc thái tin tức TB 20 phiên & 615,75 & 28,2 & 0,04501 & Bear (-0,50) \\ \hline
+14 & \texttt{ext\_news\_bull\_\allowbreak{}ratio\_ma20} & Tỷ lệ tin tức tích cực TB 20 phiên & 578,99 & 20,2 & 0,03233 & Bear (-0,34) \\ \hline
+15 & \texttt{shock\_\allowbreak{}volatility20\_60} & Tỷ số biến động ngắn/dài (Vol20 / Vol60) & 499,92 & 56,4 & 0,06314 & Bull (+0,67) \\ \hline
+16 & \texttt{ext\_dxy\_ret60} & Xu hướng chỉ số đồng USD (DXY 60 phiên) & 428,45 & 31,6 & 0,06459 & Bear (-0,71) \\ \hline
+17 & \texttt{ext\_shanghai\_\allowbreak{}dist\_ma50} & Xu hướng chứng khoán TQ (Shanghai/MA50) & 556,21 & 57,2 & 0,05245 & Bull (+0,64) \\ \hline
+18 & \texttt{idx\_atr14\_pct} & Biên độ dao động thực ATR14 (\% giá) & 671,87 & 105,6 & 0,04513 & Bull (+0,70) \\ \hline
+19 & \texttt{vn30\_corr60} & Tương quan 60 phiên VN30 với VN-Index & 429,95 & 15,2 & 0,04304 & Bull (+0,43) \\ \hline
+20 & \texttt{shock\_amihud\_\allowbreak{}illiquidity20} & Chỉ số kém thanh khoản Amihud 20 phiên & 512,47 & 23,0 & 0,02260 & Bull (+0,65) \\ \hline
+21 & \texttt{stocks\_\allowbreak{}return\_count} & Số cổ phiếu có dữ liệu lợi suất hợp lệ & 559,42 & 3,0 & 0,00244 & Bull (+0,14) \\ \hline
+22 & \texttt{etf\_corr30} & Tương quan 30p quỹ E1VFVN30 với chỉ số & 543,04 & 49,0 & 0,02508 & Bull (+0,44) \\ \hline
+23 & \texttt{stocks\_index\_cap\_\allowbreak{}coverage\_lag1} & Độ bao phủ vốn hóa rổ VN-Index trễ 1p & 461,82 & 11,6 & 0,02045 & Bear (-0,22) \\ \hline
+24 & \texttt{ext\_nikkei\_\allowbreak{}dist\_ma50} & Xu hướng chứng khoán Nhật (Nikkei/MA50) & 303,72 & 31,6 & 0,05140 & Bull (+0,70) \\ \hline
+25 & \texttt{ext\_gold\_ret60} & Xu hướng giá Vàng thế giới 60 phiên & 364,78 & 44,2 & 0,04513 & Bear (-0,25) \\ \hline
+\end{longtable}\endgroup
+\textit{Ghi chú: Toàn bộ 25/25 biến trên đều đạt trạng thái Boruta Confirmed 5/5 folds (Z ngưỡng giả $= 0$).}
+
+\section*{5. Kiểm chứng tích hợp Feature Selection vào hệ thống UltraEnsemble v2 / v3}
+\addcontentsline{toc}{section}{5. Kiểm chứng tích hợp Feature Selection vào UltraEnsemble}
+
+Trong kiến trúc \texttt{UltraEnsemble v3}, 4 nhánh sử dụng bộ đặc trưng rộng (\texttt{D4\_omnibus} 243 cột, \texttt{D5\_curated} 233 cột, \texttt{D6\_ultra} 257 cột) chiếm 47,85\% tổng trọng số \texttt{w\_champ} (và 55,57\% nếu tính thêm \texttt{D3\_shock\_cross} 152 cột). Thực nghiệm (\texttt{ml/experiment\_ensemble\_feature\_selection.py}) thay thế trực tiếp các nhánh rộng này bằng tập rút gọn $K$ đặc trưng từ \texttt{filter\_mrmr} và \texttt{filter\_mi} trên từng fold, giữ nguyên toàn bộ trọng số tổ hợp và siêu tham số cổng vĩ mô để bảo đảm không quá khớp ngoài mẫu:
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|p{3.2cm}|r|r|r|r|r|}\hline
+\textbf{Cấu hình} & \textbf{Raw Stack} & \textbf{v2 EMA-12} & \textbf{v3 RawGated} & \textbf{v3 Gate+EMA} & \textbf{Worst-Yr} \\ \hline
+\endfirsthead
+\textbf{Cấu hình} & \textbf{Raw Stack} & \textbf{v2 EMA-12} & \textbf{v3 RawGated} & \textbf{v3 Gate+EMA} & \textbf{Worst-Yr} \\ \hline\endhead
+\texttt{Orig\_257} (257 cột) & 50,75 / 55,74 & \textbf{56,15} / \textbf{62,72} & 54,81 / 57,69 & 60,33 / 64,68 & 53,19 \\ \hline
+\textbf{\texttt{A\_filter\_mrmr\_K75}} & \textbf{53,03 / 58,74} & 54,61 / 62,58 & \textbf{58,07 / 60,52} & \textbf{60,85 / 64,74} & \textbf{55,09} \\ \hline
+\textbf{\texttt{B\_filter\_mrmr\_K75}} & 51,80 / 57,95 & 54,29 / 62,40 & 56,83 / 59,73 & \textbf{60,56} / 64,16 & \textbf{54,28} \\ \hline
+\texttt{A\_filter\_mrmr\_K50} & 51,38 / 57,36 & 54,46 / 61,33 & 55,50 / 59,02 & 59,15 / 63,27 & 53,46 \\ \hline
+\texttt{B\_filter\_mrmr\_K50} & 50,67 / 57,51 & 54,17 / 62,11 & 55,01 / 59,17 & 58,75 / 63,82 & 53,30 \\ \hline
+\texttt{B\_filter\_mi\_K50} & 52,48 / \textbf{59,18} & 53,63 / 60,92 & 56,54 / \textbf{60,69} & 57,95 / 62,75 & 53,30 \\ \hline
+\texttt{D\_PureFS\_mi\_K50} & 50,48 / 58,36 & 49,26 / 58,60 & 55,34 / 59,92 & 54,52 / 60,68 & 51,52 \\ \hline
+\end{longtable}\endgroup
+\textit{Ghi chú: Các ô dạng $X / Y$ biểu diễn lần lượt Mean 5Y Macro-F1 (\%) và Pooled Macro-F1 (\%) trên 1.179 phiên (2022--2026).}
+
+Kết quả cho thấy: (1) ở tầng thô không EMA, \texttt{A\_filter\_mrmr\_K75} cải thiện +2,28 điểm \% ở Raw Stack và +3,27 điểm \% ở RawGated (đạt 58,07\% Mean / 60,52\% Pooled); (2) ở cấu hình hoàn chỉnh \texttt{v3 Gate+EMA}, \texttt{A\_filter\_mrmr\_K75} đạt kỷ lục mới \textbf{60,85\% Mean 5Y Macro-F1} (\textbf{64,74\% Pooled}) và nâng năm yếu nhất lên \textbf{55,09\%} trong khi cắt bỏ 70,8\% đặc trưng khối D4/D5/D6; và (3) tại mốc cắt giảm 80,5\% (\texttt{A\_filter\_mrmr\_K50}, còn 50 cột), kiểm định Paired Block-Bootstrap (2.000 lần lặp, block 20 phiên) cho thấy chênh lệch với bản 257 cột là $-1{,}18$ điểm \% (95\% CI $[-4{,}81\%, +2{,}16\%]$ -- không suy giảm có ý nghĩa thống kê) và vượt baseline cũ \texttt{D2\_lightgbm} tới $+13{,}02$ điểm \% (95\% CI $[+6{,}72\%, +19{,}21\%]$).
+
+\subsection*{5.1. So sánh mô hình đơn lẻ \texttt{XGBoost 75}, bài học trọng số thời gian và \texttt{UltraEnsemble v4}}
+\addcontentsline{toc}{subsection}{5.1. Mô hình đơn lẻ và UltraEnsemble v4}
+
+Thực nghiệm đối chứng mở rộng (\texttt{experiment\_single\_champion\_and\_v4.py} và \texttt{experiment\_single\_and\_v4\_uniform.py}) cho thấy một bài học quan trọng: việc dùng trọng số ưu tiên dữ liệu gần (\texttt{recency half-life=1.250}) kết hợp dò 96 tổ hợp ngưỡng trên 750 phiên Inner-OOF giai đoạn tăng trưởng 2019--2021 khiến mô hình mất ký ức nhịp sập Bear 2008/2011, làm điểm ngoài mẫu năm 2022 sụt xuống 26--37\% và kéo \texttt{UltraEnsemble v4} giảm còn 55,37\%. Khi khôi phục \textbf{trọng số Uniform cân bằng toàn lịch sử 2006--2026}, kết quả mô hình đơn lẻ và Ensemble v4 được tóm tắt như sau:
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{|p{3.4cm}|p{2.3cm}|r|r|r|p{3.2cm}|}\hline
+\textbf{Cấu hình} & \textbf{Đặc trưng} & \textbf{Mean} & \textbf{Pool} & \textbf{Worst} & \textbf{Ghi chú / Bootstrap} \\ \hline
+\endfirsthead
+\textbf{Cấu hình} & \textbf{Đặc trưng} & \textbf{Mean} & \textbf{Pool} & \textbf{Worst} & \textbf{Ghi chú / Bootstrap} \\ \hline\endhead
+\texttt{XGBoost} (1 model, Raw) & \texttt{d6\_mi\_K75} & 49,50\% & 57,05\% & 39,19\% & $+5{,}79$ đ\% vs LGBM 257 ($p<0{,}05$) \\ \hline
+\textbf{\texttt{XGBoost} (Pure EMA-12)} & \texttt{d6\_mrmr\_K75} & \textbf{51,60\%} & \textbf{59,67\%} & 41,03\% & Không luật tay; $+5{,}14$ đ\% vs XGB 257 ($p<0{,}05$) \\ \hline
+\textbf{\texttt{XGBoost} (Gate+EMA)} & \textbf{\texttt{d6\_mrmr\_K75}} & \textbf{56,76\%} & 59,14\% & 50,48\% & $+10{,}63$ đ\% vs \texttt{D2\_lgbm} ($p<0{,}05$) \\ \hline
+\texttt{LightGBM} (Gate+EMA) & \texttt{d6\_mi\_K50} & 54,05\% & 60,01\% & 46,30\% & Xếp \#2 họ mô hình đơn \\ \hline
+\texttt{Compact\_Eq3} (Gate+EMA) & 3 model \texttt{K=75} & 57,57\% & 59,45\% & 49,74\% & Bỏ 100\% nhánh 257 cũ \\ \hline
+\texttt{Standalone\_D6\_50} & Tự chạy (0 cache) & 55,65\% & 58,38\% & 53,37\% & Tự chủ không cần \texttt{.npz} \\ \hline
+\texttt{v4\_A\_News\_mRMR\_K75} & +Tin tức (\texttt{K=75}) & 58,32\% & 62,61\% & \textbf{55,75\%} & Worst-Yr cao nhất bảng \\ \hline
+\texttt{v4\_B\_CatLGBXGB\_\allowbreak{}D6\_K75} & Thay 55,6\% \texttt{D3..D6} & \textbf{60,36\%} & 64,51\% & 53,53\% & Acc cao nhất 71,27\%; 2022 đạt 67,0\% \\ \hline
+\textbf{\texttt{A\_filter\_mrmr\_K75}} & Thay 47,9\% \texttt{D4..D6} & \textbf{60,85\%} & \textbf{64,74\%} & 55,09\% & Quán quân Mean/Pooled F1 \\ \hline
+\end{longtable}\endgroup
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.2cm,keepaspectratio]{assets/fig7_single_uniform_and_v4.png}\\[4pt]
+{\small Hình 5. Kết quả thực nghiệm trọng số Uniform: so sánh 1 model đơn \texttt{XGBoost 75} (51,60\% Pure EMA / 56,76\% Gate), \texttt{Compact 3-model} (57,57\%), \texttt{v4\_B} (60,36\%) và quán quân \texttt{A\_filter\_mRMR\_K75} (60,85\%).}
+\end{center}
+
+\section*{6. Đồ thị tác động Tin tức $\rightarrow$ Đặc trưng cốt lõi $\rightarrow$ Xu hướng VN-Index}
+\addcontentsline{toc}{section}{6. Đồ thị tác động Tin tức -- Đặc trưng cốt lõi -- VN-Index}
+
+Tiếp nối danh sách Top 25 đặc trưng cốt lõi ở Mục 4, thực nghiệm (\texttt{ml/build\_news\_feature\_impact\_graph.py}) khai thác kho \textbf{15.665 bài báo tài chính VNDirect} (\texttt{vnd\_news\_archive.json.gz}, gồm \texttt{macro\_news} 4.646, \texttt{stock\_news} 3.997, \texttt{company\_news} 2.822, \texttt{analytic\_report} 2.638 và \texttt{daily\_report} 1.562 bài) để xây dựng đồ thị có hướng 3 tầng giải thích chủ đề tin tức nào đang tác động lên đặc trưng nào. Mọi bài báo đăng từ $15:00$ trở đi được dịch sang phiên kế tiếp nhằm triệt tiêu rò rỉ tương lai.
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|p{3.5cm}|p{4.0cm}|r|r|r|r|}\hline
+\textbf{Mã chủ đề} & \textbf{Tên chủ đề tin tức} & \textbf{Số bài} & \textbf{Số phiên} & \textbf{Sắc thái} & \textbf{Cạnh} \\ \hline
+\endfirsthead
+\textbf{Mã chủ đề} & \textbf{Tên chủ đề tin tức} & \textbf{Số bài} & \textbf{Số phiên} & \textbf{Sắc thái} & \textbf{Cạnh} \\ \hline\endhead
+\texttt{T1\_FED\_US\_RATES} & Lãi suất FED \& Trái phiếu Mỹ & 274 & 224 & -0,02 & 4 \\ \hline
+\texttt{T2\_FX\_SBV\_POLICY} & Tỷ giá USD/VND \& Chính sách NHNN & 315 & 291 & +0,08 & 4 \\ \hline
+\texttt{T3\_BANKING\_CREDIT} & Ngân hàng \& Tăng trưởng Tín dụng & 2.720 & 1.010 & +0,33 & 7 \\ \hline
+\texttt{T4\_REALESTATE\_BOND} & Bất động sản \& Trái phiếu DN & 1.907 & 757 & +0,28 & 3 \\ \hline
+\texttt{T5\_FOREIGN\_LIQUIDITY} & Khối ngoại, ETF \& Thanh khoản & 1.347 & 584 & +0,08 & 4 \\ \hline
+\texttt{T6\_GLOBAL\_GEO\_COMMOD} & TT Quốc tế, VIX \& Hàng hóa & 1.115 & 524 & +0,15 & 7 \\ \hline
+\texttt{T7\_EARNINGS\_VALUATION} & KQKD Doanh nghiệp \& Định giá P/E & 2.618 & 1.013 & +1,57 & \textbf{9} \\ \hline
+\texttt{T8\_BROKERS\_BLUECHIP} & CTCK \& Nhóm Bluechip & 2.663 & 921 & +0,37 & 0 \\ \hline
+\texttt{T9\_MARKET\_SHOCK\_\allowbreak{}SENTIMENT} & Biến động Mạnh, Giải chấp \& Tâm lý & 1.291 & 525 & +0,40 & 3 \\ \hline
+\end{longtable}\endgroup
+
+Bằng kiểm định phối hợp Event Study ($\Delta_5 Z$), nhân quả Granger đa trễ $L \in \{1, 3, 5\}$ [FS8] và tương quan Spearman, đồ thị thu được \textbf{41 liên kết \texttt{Tin tức $\rightarrow$ Đặc trưng} có ý nghĩa thống kê} ($p_{\min} < 0{,}05$ và $|\Delta_5 Z| \ge 0{,}10\sigma$; 23 cạnh mạnh nhất được trực quan hóa).
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.5cm,keepaspectratio]{assets/fig5_news_feature_impact_graph.png}\\[4pt]
+{\small Hình 6. Đồ thị tác động 3 tầng \texttt{Chủ đề Tin tức (trái) $\rightarrow$ Đặc trưng cốt lõi (giữa) $\rightarrow$ Xu hướng VN-Index (phải)}.}
+\end{center}
+
+\begin{center}
+\includegraphics[width=\linewidth,height=10.0cm,keepaspectratio]{assets/fig6_news_event_heatmap.png}\\[4pt]
+{\small Hình 7. Bản đồ nhiệt Event Study $\Delta_5 Z$ qua 5 phiên và dấu kiểm định nhân quả Granger (\texttt{*}, \texttt{**}, \texttt{G}).}
+\end{center}
+
+Bảng các liên kết truyền dẫn tiêu biểu nhất (trích từ \texttt{news\_feature\_edges.csv}):
+
+\begingroup\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|p{2.9cm}|p{1.8cm}|p{3.2cm}|r|r|p{2.5cm}|}\hline
+\textbf{Chủ đề Tin tức} & \textbf{Tín hiệu} & \textbf{Đặc trưng đích} & \textbf{Sự kiện} & \textbf{$\Delta_5 Z$} & \textbf{Kiểm định} \\ \hline
+\endfirsthead
+\textbf{Chủ đề Tin tức} & \textbf{Tín hiệu} & \textbf{Đặc trưng đích} & \textbf{Sự kiện} & \textbf{$\Delta_5 Z$} & \textbf{Kiểm định} \\ \hline\endhead
+BĐS \& Trái phiếu & Cường độ & \texttt{idx\_ma50\_200} & 258 & $+0{,}28\sigma$ & $p_{\mathrm{ev}}<10^{-5}$, $F=3{,}12$ \\ \hline
+Quốc tế, VIX \& HH & Tiêu cực & \texttt{ext\_us10y\_level} & 125 & $-0{,}27\sigma$ & $p_{\mathrm{ev}}=0{,}0051$ \\ \hline
+Biến động, Giải chấp & Tiêu cực & \texttt{cs\_put\_through\_\allowbreak{}share\_ma20} & 116 & $+0{,}26\sigma$ & $r_S=+0{,}077$ ($p=0{,}0016$) \\ \hline
+FED \& Trái phiếu Mỹ & Cường độ & \texttt{cs\_put\_through\_\allowbreak{}share\_ma20} & 164 & $+0{,}24\sigma$ & $p_{\mathrm{ev}}=0{,}0054$ \\ \hline
+Tỷ giá \& NHNN & Cường độ & \texttt{ext\_nikkei\_\allowbreak{}dist\_ma50} & 195 & $-0{,}23\sigma$ & $p_{\mathrm{ev}}=0{,}0033$ \\ \hline
+Tỷ giá \& NHNN & Cường độ & \texttt{idx\_ma50\_200} & 195 & $+0{,}22\sigma$ & $p_{\mathrm{ev}}=0{,}0026$ \\ \hline
+Khối ngoại \& ETF & Tiêu cực & \texttt{cs\_put\_through\_\allowbreak{}share\_ma20} & 150 & $+0{,}22\sigma$ & $p_{\mathrm{ev}}=0{,}0252$ \\ \hline
+Biến động, Giải chấp & Cường độ & \texttt{ext\_us10y\_level} & 253 & $-0{,}20\sigma$ & $p_{\mathrm{ev}}=0{,}0025$, $F=9{,}95$ \\ \hline
+FED \& Trái phiếu Mỹ & Tiêu cực & \texttt{ext\_us10y\_level} & 85 & $-0{,}16\sigma$ & $F=7{,}83$ ($p=0{,}0052$) \\ \hline
+FED \& Trái phiếu Mỹ & Cường độ & \texttt{ext\_news\_net\_\allowbreak{}mean\_ma20} & 164 & $-0{,}15\sigma$ & $F=7{,}20$ ($p=0{,}0074$) \\ \hline
+Quốc tế, VIX \& HH & Cường độ & \texttt{stocks\_\allowbreak{}observed\_count} & 232 & $-0{,}11\sigma$ & $F=14{,}91$ ($p=0{,}0001$) \\ \hline
+Tỷ giá \& NHNN & Tiêu cực & \texttt{ext\_news\_net\_\allowbreak{}mean\_ma20} & 76 & $-0{,}10\sigma$ & $F=5{,}73$ ($p=0{,}0007$) \\ \hline
+KQKD \& Định giá P/E & Cường độ & \texttt{idx\_atr14\_pct} & 269 & $-0{,}15\sigma$ & $p_{\mathrm{ev}}=0{,}0169$, $F=4{,}79$ \\ \hline
+\end{longtable}\endgroup
+
+Các cạnh thực nghiệm khẳng định rõ ba kênh truyền dẫn đặc thù trên TTCK Việt Nam: (1) tin tức tiêu cực về khối ngoại/ETF, giải chấp và nhịp lãi suất FED kích hoạt sự gia tăng của tỷ trọng giao dịch thỏa thuận \texttt{cs\_put\_through\_share\_ma20} ($+0{,}22\sigma$ đến $+0{,}26\sigma$), tạo lực đẩy mô hình về pha \emph{Bear}; (2) tin tỷ giá NHNN và lãi suất FED gây nhân quả Granger ($p < 0{,}01$) làm suy giảm điểm sắc thái tin tức chung \texttt{ext\_news\_net\_mean\_ma20}, còn biến động VIX/hàng hóa gây nhân quả mạnh lên số lượng cổ phiếu hoạt động trên sàn HOSE \texttt{stocks\_observed\_count} ($F=14{,}91, p=0{,}0001$); và (3) mùa công bố KQKD doanh nghiệp làm hạ nhiệt biên độ dao động ngắn hạn \texttt{idx\_atr14\_pct} và \texttt{idx\_vol20}. Phiên bản đồ thị HTML tương tác được lưu tại \nolinkurl{ml/reports/news_feature_impact_graph_20261119/news_impact_graph_interactive.html}.
+
+\section*{7. Tài liệu tham khảo bổ sung (Feature Selection)}
+\addcontentsline{toc}{section}{7. Tài liệu tham khảo bổ sung (Feature Selection)}
+\begin{itemize}
+  \item[{[FS1]}] I. Guyon và A. Elisseeff, ``An Introduction to Variable and Feature Selection,'' \textit{Journal of Machine Learning Research}, vol. 3, pp. 1157--1182, 2003. DOI: \nolinkurl{10.1162/153244303322753616}.
+  \item[{[FS2]}] H. Peng, F. Long, và C. Ding, ``Feature Selection Based on Mutual Information: Criteria of Max-Dependency, Max-Relevance, and Min-Redundancy,'' \textit{IEEE Transactions on Pattern Analysis and Machine Intelligence}, vol. 27, no. 8, pp. 1226--1238, 2005. DOI: \nolinkurl{10.1109/TPAMI.2005.159}.
+  \item[{[FS3]}] M. B. Kursa và W. R. Rudnicki, ``Feature Selection with the Boruta Package,'' \textit{Journal of Statistical Software}, vol. 36, no. 11, pp. 1--13, 2010. DOI: \nolinkurl{10.18637/jss.v036.i11}.
+  \item[{[FS4]}] G. Chandrashekar và F. Sahin, ``A Survey on Feature Selection Methods,'' \textit{Computers \& Electrical Engineering}, vol. 40, no. 1, pp. 16--28, 2014. DOI: \nolinkurl{10.1016/j.compeleceng.2013.11.024}.
+  \item[{[FS5]}] J. Li, K. Cheng, S. Wang, F. Morstatter, R. P. Trevino, J. Tang, và H. Liu, ``Feature Selection: A Data Perspective,'' \textit{ACM Computing Surveys}, vol. 50, no. 6, art. 94, pp. 94:1--94:45, 2017. DOI: \nolinkurl{10.1145/3136625}.
+  \item[{[FS6]}] S. M. Lundberg và S.-I. Lee, ``A Unified Approach to Interpreting Model Predictions,'' \textit{Advances in Neural Information Processing Systems 30 (NIPS 2017)}, pp. 4765--4774, 2017.
+  \item[{[FS7]}] H. H. Htun, M. Biehl, và N. Petkov, ``Survey of Feature Selection and Extraction Techniques for Stock Market Prediction,'' \textit{Financial Innovation}, vol. 9, no. 1, art. 26, 2023. DOI: \nolinkurl{10.1186/s40854-022-00441-7}.
+  \item[{[FS8]}] C. W. J. Granger, ``Investigating Causal Relations by Econometric Models and Cross-spectral Methods,'' \textit{Econometrica}, vol. 37, no. 3, pp. 424--438, 1969. DOI: \nolinkurl{10.2307/1912791}.
+\end{itemize}

@@ -1,0 +1,767 @@
+{
+  "method": "stock MARKETCAP / VNINDEX MARKETCAP * 100; same provider and date; gated by historical HOSE floor",
+  "classification": "ESTIMATE_NOT_CERTIFIED_OFFICIAL_INDEX_WEIGHT",
+  "denominator_first": "2019-07-19",
+  "denominator_last": "2026-10-28",
+  "denominator_rows": 1818,
+  "denominator_conflict_dates": [],
+  "symbols": {
+    "ACB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3153,
+        "EXCLUDED_NON_HOSE": 347,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1460,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2020-12-09",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "BCM": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 352,
+        "EXCLUDED_NON_HOSE": 274,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1531,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2020-08-31",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "BID": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1361,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "BMP": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3242,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "BSR": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 346,
+        "EXCLUDED_NON_HOSE": 1370,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 440
+      },
+      "first_estimate": "2025-01-17",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "BVH": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2511,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "CII": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3280,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1818
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "CSM": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2477,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "CTD": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2363,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "CTG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2495,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "DGC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1222,
+        "EXCLUDED_NON_HOSE": 251,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1555,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2020-07-28",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "DHG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3126,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "DIG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2471,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "DPM": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2911,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "DRC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3120,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "EIB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2423,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "FLC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1622,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 897,
+        "EXCLUDED_NON_HOSE": 709
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2023-02-17",
+      "exchange_conflict_dates": []
+    },
+    "FPT": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3132,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "GAS": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1786,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "GMD": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3369,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "GVR": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 331,
+        "EXCLUDED_NON_HOSE": 159,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1647,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2020-03-17",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HAG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2634,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HCM": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2537,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HDB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 378,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1818
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HHS": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1851,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HNG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1000,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1278,
+        "MISSING_STOCK_CAPITAL": 6,
+        "EXCLUDED_NON_HOSE": 526
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2024-09-05",
+      "exchange_conflict_dates": []
+    },
+    "HPG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2903,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HSG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2645,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "HVG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1627,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 263,
+        "EXCLUDED_NON_HOSE": 1351
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2020-08-04",
+      "exchange_conflict_dates": []
+    },
+    "IJC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2305,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1818
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "ITA": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3152,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1376,
+        "MISSING_STOCK_CAPITAL": 6,
+        "EXCLUDED_NON_HOSE": 426
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2025-01-22",
+      "exchange_conflict_dates": []
+    },
+    "KDC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3369,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "KDH": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2355,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "LPB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 445,
+        "EXCLUDED_NON_HOSE": 320,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1482,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2020-11-09",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "MBB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1921,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "MCH": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 631,
+        "EXCLUDED_NON_HOSE": 1606,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 207
+      },
+      "first_estimate": "2025-12-25",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "MSN": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2416,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "MWG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 1251,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "NT2": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2352,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "NTL": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2877,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "NVL": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 634,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "OGC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2297,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1818
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PDR": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2234,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PET": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2949,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PGD": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2401,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PLX": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 559,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PNJ": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2575,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "POW": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 334,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PPC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3266,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PVD": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3138,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "PVF": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 180
+      },
+      "first_estimate": null,
+      "last_estimate": null,
+      "exchange_conflict_dates": []
+    },
+    "PVT": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2886,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "QCG": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2228,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "REE": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3369,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "ROS": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 717,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 783
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2022-08-31",
+      "exchange_conflict_dates": []
+    },
+    "SAB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 650,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "SBT": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2839,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "SHB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2558,
+        "EXCLUDED_NON_HOSE": 556,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1253,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2021-10-11",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "SJS": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3245,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "SSB": {
+      "status_counts": {
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1391,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2021-03-24",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "SSI": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3120,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "STB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3241,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "TCB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 282,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "TCH": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 694,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "TCX": {
+      "status_counts": {
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 254
+      },
+      "first_estimate": "2025-10-21",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "TPB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 311,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VCB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2507,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VHM": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 294,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VIB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 629,
+        "EXCLUDED_NON_HOSE": 324,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1481,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2020-11-10",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VIC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 2944,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VJC": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 596,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VNM": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3358,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VPB": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 477,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VPL": {
+      "status_counts": {
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 367
+      },
+      "first_estimate": "2025-05-13",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VRE": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 421,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    },
+    "VSH": {
+      "status_counts": {
+        "MISSING_INDEX_CAPITAL": 3320,
+        "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT": 1812,
+        "MISSING_STOCK_CAPITAL": 6
+      },
+      "first_estimate": "2019-07-19",
+      "last_estimate": "2026-10-28",
+      "exchange_conflict_dates": []
+    }
+  }
+}

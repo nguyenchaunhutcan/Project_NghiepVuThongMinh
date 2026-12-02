@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "backendContainerUnchanged": true,
+  "image": "equifolio-product-improvements-frontend:20261027",
+  "offsiteBackup": "awaiting_owner_destination",
+  "backupTimersEnabled": true
+}

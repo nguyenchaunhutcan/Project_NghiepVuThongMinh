@@ -1,0 +1,4 @@
+
+# Preserve exact bytes of checksum-verified model artifacts.
+backend/src/main/resources/models/shock/*.json text eol=lf
+backend/src/main/resources/models/shock/*.onnx -text

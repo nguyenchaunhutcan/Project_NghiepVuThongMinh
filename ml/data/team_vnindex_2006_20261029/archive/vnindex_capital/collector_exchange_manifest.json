@@ -1,0 +1,467 @@
+[
+  {
+    "symbol": "ACB",
+    "file": "archive/vnindex_capital/ACB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ccb32a9b80c98cb580c95eeab301ba7f1dd629262ad2d3fba1628747b830a945"
+  },
+  {
+    "symbol": "BCM",
+    "file": "archive/vnindex_capital/BCM_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "3fa775c669d44fa3b4eb6966ee779592c19e1d528b7c08c3e66421ecb13fe821"
+  },
+  {
+    "symbol": "BID",
+    "file": "archive/vnindex_capital/BID_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "518d9ff4c162808903e47c899eed506293c1c091b6b032ea41b53c9809a09fbc"
+  },
+  {
+    "symbol": "BMP",
+    "file": "archive/vnindex_capital/BMP_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "1f19b842cc1e0a979355019535be59ed5a540717d0bdeda9f89f3ae975ed8a11"
+  },
+  {
+    "symbol": "BSR",
+    "file": "archive/vnindex_capital/BSR_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "90f2ec6c51da2c670ae27dc2833dd94253d2f3fb8cb87fab28528558aea34eb4"
+  },
+  {
+    "symbol": "BVH",
+    "file": "archive/vnindex_capital/BVH_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f7589cedfcd670562a7677ce45a7b646ba240dfa7d7d37d09e4b9f17fda2ced1"
+  },
+  {
+    "symbol": "CII",
+    "file": "archive/vnindex_capital/CII_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "b86a4d48cff94da1d5c41207eb82b7fd9a54141a3012a8ebe15d1e833d64202d"
+  },
+  {
+    "symbol": "CSM",
+    "file": "archive/vnindex_capital/CSM_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "0f8d797b8782d5d6301259ff7acefa465cce426a8de5137fef3b441cc866d255"
+  },
+  {
+    "symbol": "CTD",
+    "file": "archive/vnindex_capital/CTD_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "310db1d225e5228af1a39b253af7d02df8442ce26b2fda8d194e5ebbe01cc642"
+  },
+  {
+    "symbol": "CTG",
+    "file": "archive/vnindex_capital/CTG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "88fbe73ce80c2a82a0a2a40bde8866681cb3b741f56c0b0347909202b5af0748"
+  },
+  {
+    "symbol": "DGC",
+    "file": "archive/vnindex_capital/DGC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "72c027265c352edb3fc5838e6a215a6e2f784b01f172e4d82fc119b61a1e7b76"
+  },
+  {
+    "symbol": "DHG",
+    "file": "archive/vnindex_capital/DHG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "2b7cf6e2a365c7c0ce7dad36630197d8b978b8d8cdab729a40ef0a5911b5f94a"
+  },
+  {
+    "symbol": "DIG",
+    "file": "archive/vnindex_capital/DIG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f77a948fa58a034e7188e60d4223c68613dcd473b057ae4fd082e7b90eeb02a0"
+  },
+  {
+    "symbol": "DPM",
+    "file": "archive/vnindex_capital/DPM_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "0d4389d56c2f081cc105450a7f24b22fb81e00a203d2c06dbb254982c16d6ff7"
+  },
+  {
+    "symbol": "DRC",
+    "file": "archive/vnindex_capital/DRC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ae23b47344f3ac9f5bf7aca351f32884bc3ac7a525a448f4f2fe2452823f65b3"
+  },
+  {
+    "symbol": "EIB",
+    "file": "archive/vnindex_capital/EIB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "e0683e149221da36fd9717f868ee8ad3d6dbaa501902f4432056e634f2f50f5b"
+  },
+  {
+    "symbol": "FLC",
+    "file": "archive/vnindex_capital/FLC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "b8584f2c1970234c76464fad44b2ace60c526ef458dce8e49d0a57fa77f7106b"
+  },
+  {
+    "symbol": "FPT",
+    "file": "archive/vnindex_capital/FPT_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "a8d18ff8124bee11be9d34c808b299d2e8a7725a012956fa6fd216577a11747e"
+  },
+  {
+    "symbol": "GAS",
+    "file": "archive/vnindex_capital/GAS_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "82622cbd28a9fd7b5dfa62fe154864984c6264b46e41aab50a94afeee67bebc1"
+  },
+  {
+    "symbol": "GMD",
+    "file": "archive/vnindex_capital/GMD_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "d22814bd72a18b2872525010481a50dcb0f4663836b3c824b56dbb3732dfbe94"
+  },
+  {
+    "symbol": "GVR",
+    "file": "archive/vnindex_capital/GVR_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "e5905c1ddc3754e05a71c0f6b922c522f1fd7d6c04e65423555bf493c6b53229"
+  },
+  {
+    "symbol": "HAG",
+    "file": "archive/vnindex_capital/HAG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "420e4c272a6cab4d963fb516a19be0c8133923884508f29d3cbd24a0ad280a5b"
+  },
+  {
+    "symbol": "HCM",
+    "file": "archive/vnindex_capital/HCM_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "fe12ec786a3bb2411106e682b0c1482972f9d2f0a4a6898aeb7f3158fe937649"
+  },
+  {
+    "symbol": "HDB",
+    "file": "archive/vnindex_capital/HDB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "97b31b8c0fd0ec5366cdc9ba1f6fc4718345e3401e61f2f0b4d188e440ce5b66"
+  },
+  {
+    "symbol": "HHS",
+    "file": "archive/vnindex_capital/HHS_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "a5861a96cc98c14ce6ef6089137f31a32bb78e3262c0b10f13b5b656830a0352"
+  },
+  {
+    "symbol": "HPG",
+    "file": "archive/vnindex_capital/HPG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "3ae3c241561b9b5993f35f1adf0548f911ca2ea5065184424d0e28df0782866e"
+  },
+  {
+    "symbol": "HNG",
+    "file": "archive/vnindex_capital/HNG_exchange_price.json.gz",
+    "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHNG&size=10000",
+    "rows": 2811,
+    "downloaded_at": "2026-10-29T07:49:18.463403+00:00",
+    "raw_sha256": "d6380f28ee548cb61bf55db345d3ff25ade0fa0d0a78ec5bcd2e2fd814b7b58c",
+    "state": "DOWNLOADED"
+  },
+  {
+    "symbol": "HSG",
+    "file": "archive/vnindex_capital/HSG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f2adee725461998b29a81e43281c8c1a7360b12653581d92d7be6c25de95077e"
+  },
+  {
+    "symbol": "HVG",
+    "file": "archive/vnindex_capital/HVG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "4dde83939fc3861d3b4fae39171092c4f6820684eb3bc75ecd4068cc31ed77ae"
+  },
+  {
+    "symbol": "IJC",
+    "file": "archive/vnindex_capital/IJC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "14897273c19a462224edaaddae615ea859bf2f286ba83cfcdf41d5f31564c1a6"
+  },
+  {
+    "symbol": "KDC",
+    "file": "archive/vnindex_capital/KDC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "200110aea132d3c3ce9bfc3d43c0f1d7472a3fb1314f5d8c748fc6ece4d71b2b"
+  },
+  {
+    "symbol": "KDH",
+    "file": "archive/vnindex_capital/KDH_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "2562ff14672fe263514a56e0e28d7d1eb15ffb4f5b4443a1ccb38dd1affac605"
+  },
+  {
+    "symbol": "ITA",
+    "file": "archive/vnindex_capital/ITA_exchange_price.json.gz",
+    "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AITA&size=10000",
+    "rows": 3439,
+    "downloaded_at": "2026-10-29T07:49:20.038056+00:00",
+    "raw_sha256": "e84ef88b34ebd01c7404f7af8acc4bb483dca4a0a9cd5da93d09ca08ef0161b3",
+    "state": "DOWNLOADED"
+  },
+  {
+    "symbol": "LPB",
+    "file": "archive/vnindex_capital/LPB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f1f828431bbcb015d3ae019115fffa6f2df7b81e591891c74c79a9945a46dd94"
+  },
+  {
+    "symbol": "MCH",
+    "file": "archive/vnindex_capital/MCH_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "4d7be5e57f10a414108ee6138d5dcace37ca62f137df87cc0296c9d41cbde4e1"
+  },
+  {
+    "symbol": "MBB",
+    "file": "archive/vnindex_capital/MBB_exchange_price.json.gz",
+    "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AMBB&size=10000",
+    "rows": 3446,
+    "downloaded_at": "2026-10-29T07:49:21.536862+00:00",
+    "raw_sha256": "2e46cdda8f949327bb526edb6e2c0d26f2ab536618adeddf3e5bf28cae875fc0",
+    "state": "DOWNLOADED"
+  },
+  {
+    "symbol": "MSN",
+    "file": "archive/vnindex_capital/MSN_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "e5f1da74a59802b961e2b6f72b9598b7f6063f5af495d7e67f3a9b779253fdc2"
+  },
+  {
+    "symbol": "MWG",
+    "file": "archive/vnindex_capital/MWG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "b51281673821790c383bc49a5f9d60c2f9cfd359db670938455708b803cfedc0"
+  },
+  {
+    "symbol": "NT2",
+    "file": "archive/vnindex_capital/NT2_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "2b94cd7660bb3ae84d6df9aa2da899bac318689541b00dc7d97a4081e79b660c"
+  },
+  {
+    "symbol": "NTL",
+    "file": "archive/vnindex_capital/NTL_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f5efd4cdb8ff2944a1bae5f79fee739df01b5265b6e183fa44721bf4182ced0f"
+  },
+  {
+    "symbol": "NVL",
+    "file": "archive/vnindex_capital/NVL_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ec73481f9e180b8024b752132e4e22605fc852d8082a50136a71d73c63dc6a82"
+  },
+  {
+    "symbol": "OGC",
+    "file": "archive/vnindex_capital/OGC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "862641a708acd54226f9c43490cf06275c5251a1cc4ebf803d525d1781894c60"
+  },
+  {
+    "symbol": "PDR",
+    "file": "archive/vnindex_capital/PDR_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "2255009f607141a73b68c4e6898bcbeffe01495ab035d65102f1efc82d3379a5"
+  },
+  {
+    "symbol": "PET",
+    "file": "archive/vnindex_capital/PET_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "880fb619974ad56a2edd5bf143993fa7645036f58adaebe65b2a19f445a00696"
+  },
+  {
+    "symbol": "PGD",
+    "file": "archive/vnindex_capital/PGD_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "1c6ea93241bb33f97a531285124050a70ffa00f83a30aadd49d482be1a748278"
+  },
+  {
+    "symbol": "PLX",
+    "file": "archive/vnindex_capital/PLX_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "d2c60d18c04bdf34096d628459689311e27c48586d442863a59b12f2d1b56542"
+  },
+  {
+    "symbol": "PNJ",
+    "file": "archive/vnindex_capital/PNJ_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "5fd4e73997cfa0bf89f486ef645732b66375a756096841603299f544b52e9130"
+  },
+  {
+    "symbol": "POW",
+    "file": "archive/vnindex_capital/POW_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "cb6edc2a694ca61be3fd37e3b036f2fc487aa19744225ad5f27c3abb23a81244"
+  },
+  {
+    "symbol": "PPC",
+    "file": "archive/vnindex_capital/PPC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f8fe3735516c2ba71c6a45cd45f7e13f2ec76aaf7180d4c1c48370edb78f6a12"
+  },
+  {
+    "symbol": "PVD",
+    "file": "archive/vnindex_capital/PVD_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "c07b313607ad164a68c4bba12c9e13f6d3f443c9087b0d21003986672d66c15a"
+  },
+  {
+    "symbol": "PVF",
+    "file": "archive/vnindex_capital/PVF_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "b31330a05f1c1a35bdf7dd552197f01d5ff5b5e1a2eca24816082f7deab3fe0e"
+  },
+  {
+    "symbol": "PVT",
+    "file": "archive/vnindex_capital/PVT_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "586ec90c94dd8c9e0ef1bb1e32320d19fabd1065f7ddbed9ed221719216a90ea"
+  },
+  {
+    "symbol": "QCG",
+    "file": "archive/vnindex_capital/QCG_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "c87299742524d01c4ec41bbebd8d9226dc6adfd33bad5943cd14f80d15b3f782"
+  },
+  {
+    "symbol": "REE",
+    "file": "archive/vnindex_capital/REE_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f6f79ed6757056122392568e94ba5bca9d497c69a05b2761d7b22b92fee746d0"
+  },
+  {
+    "symbol": "ROS",
+    "file": "archive/vnindex_capital/ROS_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "2c5a7dbe36b1ce4c849ef5142e0744ad0f3242931facaeb2ee850251ec1b7927"
+  },
+  {
+    "symbol": "SAB",
+    "file": "archive/vnindex_capital/SAB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "00a91461d9bd71f1905ad44b5d9616bfede634e24c2fdb2a069c48fa4ab1b34e"
+  },
+  {
+    "symbol": "SBT",
+    "file": "archive/vnindex_capital/SBT_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "6aefbd12846c583ccdea4f080e00fe1ace752f085d5b1296c91280e6dc15f148"
+  },
+  {
+    "symbol": "SHB",
+    "file": "archive/vnindex_capital/SHB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "438f53140dee8d8e4de102a08ade14918756539bd9a446cf6d2bc6e7bf7decd2"
+  },
+  {
+    "symbol": "SJS",
+    "file": "archive/vnindex_capital/SJS_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "9e6b95035f7e3e5bed5f5dff084222df5f9915ceec2a40ae04dedd9ce4b63fc2"
+  },
+  {
+    "symbol": "SSB",
+    "file": "archive/vnindex_capital/SSB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "813a237c2da487f6dec116e8903d53b18274d9da8a9418e1e52206b7529de61f"
+  },
+  {
+    "symbol": "SSI",
+    "file": "archive/vnindex_capital/SSI_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "0d9efbf92bc7558e966cc2a49a11aa4bd0d6a2a81cde79cbd8772b2954c7293d"
+  },
+  {
+    "symbol": "STB",
+    "file": "archive/vnindex_capital/STB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "226b1296e7f9c215f9e226d0206d6537d671629f62eacc2d88617691476de2f3"
+  },
+  {
+    "symbol": "TCB",
+    "file": "archive/vnindex_capital/TCB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "efe116b3ff2d737eb747e8215679bde958cdfba1700800e62deec0fb22ffc028"
+  },
+  {
+    "symbol": "TCH",
+    "file": "archive/vnindex_capital/TCH_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ddb746f35aa7a8c620a9cbb055d86c4bedbbdd75ef9a9924c9ab079fca3e1af1"
+  },
+  {
+    "symbol": "TCX",
+    "file": "archive/vnindex_capital/TCX_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ed8b9cd94a79f7c723b13101fb8d6b8478d4b3ffb0cf381145da619e6d484eb3"
+  },
+  {
+    "symbol": "TPB",
+    "file": "archive/vnindex_capital/TPB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "cdd9d475d8c3ece513dcfa802656208af30d56e2f0dd378169479eba9f00486c"
+  },
+  {
+    "symbol": "VCB",
+    "file": "archive/vnindex_capital/VCB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ae94ea0c71dc9e8d6d11e80950e765973955c526e6340001d2fdc1d23aef079d"
+  },
+  {
+    "symbol": "VHM",
+    "file": "archive/vnindex_capital/VHM_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "57ed37cc9c5e5bf7b87282ef35485de58210ff4c38a86c6f99914ee3b97feb9a"
+  },
+  {
+    "symbol": "VIB",
+    "file": "archive/vnindex_capital/VIB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "52fcee6e947e8e844dadcf911f59db2627cbc7bfb6e5e9c0e9f14ed4871d7d5d"
+  },
+  {
+    "symbol": "VIC",
+    "file": "archive/vnindex_capital/VIC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "22ec337fd5253e369a0328b2b46b7e1fa7dcd6c64e17776179d9eac8f07f1935"
+  },
+  {
+    "symbol": "VJC",
+    "file": "archive/vnindex_capital/VJC_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "f7bdbd30678f0b9b40cd4a9acada10f9f720c609b25ca54186ea1c797b1a4b1e"
+  },
+  {
+    "symbol": "VNM",
+    "file": "archive/vnindex_capital/VNM_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "77beb7d57878bb6472d3931b5c48a94c18147ed1b11da9b4a3af6f44d9e9b516"
+  },
+  {
+    "symbol": "VPB",
+    "file": "archive/vnindex_capital/VPB_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "ddc1c18ffe9b876e583bfb568d8ac3dbcb81a762d6f732669bc9166916aa62df"
+  },
+  {
+    "symbol": "VPL",
+    "file": "archive/vnindex_capital/VPL_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "3dc4cbb02ef50eb57b4b328e99b4fc2bb109fdc3bfc13315cd22fd8e346bc0b8"
+  },
+  {
+    "symbol": "VRE",
+    "file": "archive/vnindex_capital/VRE_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "50bc9cc32e8728f54babc0ee1c22525b25570009099d2c226e79560ab6de0ee1"
+  },
+  {
+    "symbol": "VSH",
+    "file": "archive/vnindex_capital/VSH_exchange_price.json.gz",
+    "state": "CACHED",
+    "raw_sha256": "87f24c73dc47848e7915eef57b4c69ff2ef12ec5ab017e6361f868ceb7c9d393"
+  }
+]

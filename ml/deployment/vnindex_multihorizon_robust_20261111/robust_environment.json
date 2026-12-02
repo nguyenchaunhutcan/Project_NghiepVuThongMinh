@@ -1,0 +1,22 @@
+{
+  "shared_training_environment": "../long_horizon_v2_20261111/environment.json",
+  "source_hashes": {
+    "train_vnindex_long_horizons_robust.py": "d2308b9140129dc763dde741903073da7a5b529fd1860f37502a1db9c54b46f2",
+    "verify_vnindex_long_horizons_robust.py": "de516646a2d75560b55df743af4d49d2952ecf67de9159439fc72a76cdc60a2c",
+    "export_vnindex_long_horizons_robust.py": "dcaca04f68a8d04332ea3934b524d7dbba9924c13388b44dd518ecc58d744c58",
+    "report_vnindex_long_horizons_robust.py": "c9f70e9f2201f3b590d509b759be8dc963172b409c517eee72fbc0c223f8b5d5",
+    "export_vnindex_long_horizons_v2.py": "30f37b004745d839c326b69a5b16b4a89683df148ec7f6d363911579a76e2cab"
+  },
+  "feature_helper_sha256": "c263b3737c5d466ef8a15fcc0b17579700092fd24e031b5ecf1afbe55a2c41d9",
+  "candidate_training_command": "python3 -u ml/train_vnindex_long_horizons_v2.py",
+  "robust_fit_commands": [
+    "python3 -u ml/train_vnindex_long_horizons_robust.py --horizons 60",
+    "python3 -u ml/train_vnindex_long_horizons_robust.py --horizons 120"
+  ],
+  "export_only_fix": {
+    "file": "export_vnindex_long_horizons_v2.py",
+    "change": "added missing pandas import for example payload assembly; no graph/training/selection logic changed",
+    "before_sha256": "09842229d832f06a380b33fe8a351aab8a50ed9e726bee48c3fbc1d4013ce7f3",
+    "after_sha256": "30f37b004745d839c326b69a5b16b4a89683df148ec7f6d363911579a76e2cab"
+  }
+}

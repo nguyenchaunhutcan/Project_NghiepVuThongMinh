@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "at": "2026-10-27T02:57:04.035456+00:00",
+  "backup": "backup-20261027T025658-820bcc.dump",
+  "users": 5,
+  "transactions": 543,
+  "entries": 1649,
+  "failedMigrations": 0,
+  "isolatedNetwork": true
+}

@@ -1,0 +1,28 @@
+// Patch only the current app shell, retaining the deployed lazy module graph.
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+const ts = require('../../frontend/node_modules/typescript');
+const dist = path.resolve(process.argv[2]);
+const bootstrap = path.join(dist, 'site-assets/app-entry-v1.js');
+const boot = fs.readFileSync(bootstrap, 'utf8');
+const oldEntry = boot.match(/import\('([^']+)'\)/)?.[1];
+if (!oldEntry?.startsWith('/assets/journey-')) throw Error('Unexpected deployed entry');
+const original = fs.readFileSync(path.join(dist, oldEntry), 'utf8');
+const anchor = '[r,i]=(0,q.useState)(`overview`)';
+if (original.split(anchor).length !== 2) throw Error('Ambiguous tab state');
+let hook = ts.transpileModule(fs.readFileSync(path.join(__dirname, '../../frontend/src/navigation/useTabRoute.ts'), 'utf8'), {compilerOptions:{target:ts.ScriptTarget.ES2020,module:ts.ModuleKind.ESNext}}).outputText;
+hook = hook.replace(/import \{[^}]+\} from 'react';/, '').replaceAll('export ', '').replace(/\buseState\(/g,'q.useState(').replace(/\buseEffect\(/g,'q.useEffect(');
+const patched = original.replace(anchor, '[r,i]=useTabRoute()') + '\n' + hook;
+const release = 'routes-' + crypto.createHash('sha256').update(patched).digest('hex').slice(0,12);
+const target = path.join(dist, 'assets', release);
+fs.cpSync(path.dirname(path.join(dist, oldEntry)), target, {recursive:true});
+fs.writeFileSync(path.join(target, path.basename(oldEntry)), patched);
+const nextEntry = '/assets/' + release + '/' + path.basename(oldEntry);
+let nextBoot = fs.readFileSync(path.join(__dirname, '../../frontend/site/assets/app-entry-v1.js'), 'utf8').replace('__APP_ENTRY__', nextEntry);
+const version = 'app-entry-routes-v1.js';
+fs.writeFileSync(path.join(dist,'site-assets',version),nextBoot);
+const appHtml = path.join(dist,'app/index.html');
+fs.writeFileSync(appHtml,fs.readFileSync(appHtml,'utf8').replace('/site-assets/app-entry-v1.js','/site-assets/'+version));
+for(const file of ['auth-v1.js','public-session-v1.js']) fs.copyFileSync(path.join(__dirname,'../../frontend/site/assets',file),path.join(dist,'site-assets',file));
+console.log(JSON.stringify({oldEntry,nextEntry}));

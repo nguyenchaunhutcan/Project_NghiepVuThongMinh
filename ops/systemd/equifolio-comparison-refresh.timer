@@ -1,0 +1,11 @@
+[Unit]
+Description=Keep investment comparisons current after the Vietnam market close
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 16..18:00/5:00 Asia/Ho_Chi_Minh
+OnCalendar=Mon..Fri *-*-* 19..23:00/15:00 Asia/Ho_Chi_Minh
+Persistent=true
+Unit=equifolio-comparison-refresh.service
+
+[Install]
+WantedBy=timers.target

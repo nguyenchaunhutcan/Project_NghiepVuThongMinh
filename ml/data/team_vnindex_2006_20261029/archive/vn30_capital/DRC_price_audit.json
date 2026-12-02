@@ -1,0 +1,14 @@
+{
+  "audit": {
+    "raw_rows": 4938,
+    "valid_rows": 4938,
+    "first": "2006-12-29",
+    "last": "2026-10-28",
+    "exact_duplicates": 0,
+    "conflicting_dates": [],
+    "quarantined": 0,
+    "zero_volume_rows": 0,
+    "jump_dates": []
+  },
+  "quarantine": []
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=Refresh and atomically publish investment comparison observations
+After=docker.service network-online.target equifolio-vn100-sync.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=caotuonghungfb
+SupplementaryGroups=docker
+WorkingDirectory=/home/caotuonghungfb/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/python3 ml/build_investment_comparison_data.py
+ExecStartPost=/usr/bin/docker cp frontend/public/data/investment-comparison-v1.json equifolio-frontend:/usr/share/nginx/html/data/.investment-comparison-next.json
+ExecStartPost=/usr/bin/docker exec equifolio-frontend mv /usr/share/nginx/html/data/.investment-comparison-next.json /usr/share/nginx/html/data/investment-comparison-v1.json
+Environment=PYTHONUNBUFFERED=1
+Nice=10
+MemoryMax=192M
+TimeoutStartSec=3min

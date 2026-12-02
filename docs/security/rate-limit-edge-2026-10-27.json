@@ -1,0 +1,52 @@
+[
+  {
+    "path": "/",
+    "requests": 220,
+    "statuses": {
+      "200": 123,
+      "429": 97
+    },
+    "retryAfter": "5",
+    "elapsedSeconds": 0.11
+  },
+  {
+    "path": "/assets/jsx-runtime-BLHDFEbj.js",
+    "requests": 220,
+    "statuses": {
+      "200": 123,
+      "429": 97
+    },
+    "retryAfter": "5",
+    "elapsedSeconds": 0.12
+  },
+  {
+    "path": "/index.html",
+    "requests": 220,
+    "statuses": {
+      "308": 123,
+      "429": 97
+    },
+    "retryAfter": "5",
+    "elapsedSeconds": 0.1
+  },
+  {
+    "path": "/api/v1/not-existing",
+    "requests": 85,
+    "statuses": {
+      "401": 42,
+      "429": 43
+    },
+    "retryAfter": "5",
+    "elapsedSeconds": 0.14
+  },
+  {
+    "path": "/api/v1/research/models",
+    "requests": 25,
+    "statuses": {
+      "401": 9,
+      "429": 16
+    },
+    "retryAfter": "5",
+    "elapsedSeconds": 0.04
+  }
+]

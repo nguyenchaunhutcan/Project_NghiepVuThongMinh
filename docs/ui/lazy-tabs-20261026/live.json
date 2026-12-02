@@ -1,0 +1,73 @@
+{
+  "success": true,
+  "checks": [
+    "initial visit downloads Overview only; seven unopened tab chunks absent",
+    "slow chunk shows loading while navigation remains usable",
+    "all eight tabs open; revisiting reuses loaded modules; market chart selection works",
+    "mobile tab selector and layout remain usable",
+    "failed chunk has recoverable error; other tabs work and reload recovers"
+  ],
+  "initialJs": [
+    {
+      "file": "app-C-YEGfFq.js",
+      "encoded": 14479,
+      "decoded": 43319
+    },
+    {
+      "file": "index-w2ukCdj-.js",
+      "encoded": 63553,
+      "decoded": 171263
+    },
+    {
+      "file": "OverviewTab-BMTGNsJO.js",
+      "encoded": 10116,
+      "decoded": 28643
+    },
+    {
+      "file": "TradingDrawer-BVV_3dYH.js",
+      "encoded": 15012,
+      "decoded": 48600
+    },
+    {
+      "file": "generateCategoricalChart-tXCHWk6M.js",
+      "encoded": 122769,
+      "decoded": 378198
+    },
+    {
+      "file": "NumberInput-DyaM59Bk.js",
+      "encoded": 1814,
+      "decoded": 3782
+    },
+    {
+      "file": "CustomTargetsModal-Bd0IckJi.js",
+      "encoded": 2712,
+      "decoded": 6475
+    },
+    {
+      "file": "RegimeIndicator-Chto1JhD.js",
+      "encoded": 856,
+      "decoded": 1597
+    },
+    {
+      "file": "regimeDisplay-DDtTqGvy.js",
+      "encoded": 550,
+      "decoded": 1030
+    },
+    {
+      "file": "trending-up-B6RxwSgl.js",
+      "encoded": 373,
+      "decoded": 373
+    }
+  ],
+  "tabRequests": {
+    "OverviewTab": 1,
+    "MarketTab": 1,
+    "LedgerTab": 1,
+    "EquityAllocationTab": 1,
+    "TaaTab": 1,
+    "SavingsTab": 1,
+    "SurveyTab": 1,
+    "CopilotTab": 1
+  },
+  "errors": []
+}

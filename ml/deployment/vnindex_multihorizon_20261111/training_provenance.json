@@ -1,0 +1,18 @@
+{
+  "dataset_sha256": "f2850ffc3e0d45f22599998f297dd48b357b47153769961bc2b7103e3e3de340",
+  "prices_sha256": "64f6bfcb7c4b66a3fd3200865b0d76db3e2fd5c8c762b71395bda2f7efaa1696",
+  "trainer_sha256": "b6d49a0b9127ad04e50ab62c1148386c977f9fb1a9f3c67e791eb91d4237bef1",
+  "component_source_sha256": "e56c7da42d992dacce524b25e0a5acaecbc5b46020d32e69442fc8a425608a73",
+  "tree_converter_sha256": "d834d56227dfb29fa7574e3239117c7ed2dd43c9df832a26b41f2838e82d8015",
+  "data_start": "2006-01-03",
+  "data_end": "2026-10-28",
+  "dataset_rows": 5187,
+  "t20_label_reproduction": "PASS",
+  "protocol": "Annual expanding-window 2022-2026, purged horizon maturity; 252-origin inner validation, maturity-purged inner train; 24 predefined configurations; annual EMA reset; ONNX sequential OOS scores; final refit is not an OOS result",
+  "limitations": [
+    "Features and D5/D6 groups were designed previously on this historical dataset; this is retrospective evaluation, not untouched prospective performance.",
+    "Labels overlap across origins: observations are dependent; no IID confidence intervals claimed.",
+    "R1-R3 gates disabled for long horizons; weights, EMA and tilt selected on inner historical validation.",
+    "All historically available rows are used after 59-session warmup, with naturally shorter coverage for some inputs."
+  ]
+}

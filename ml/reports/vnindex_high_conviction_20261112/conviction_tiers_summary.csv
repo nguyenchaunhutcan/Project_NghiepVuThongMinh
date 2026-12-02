@@ -1,0 +1,7 @@
+tier,sessions,coverage_pct,pooled_macro_f1,mean_5y_active_f1,accuracy,mcc,bear_f1,side_f1,bull_f1,bull_calls,bull_win_rate_gt0_pct,bull_avg_20d_return_pct,bear_calls,bear_drop_rate_lt0_pct,bear_avg_20d_return_pct
+Tier0_All_Sessions_100pct (Full Calendar),1179,100.0,0.6468,0.6033,0.7091,0.4678,0.5393,0.7857,0.6154,310,75.48,2.94,165,89.7,-5.69
+Tier1_Filtered_Margin_gt_0.08 (~66% cov),706,59.88,0.7353,0.6741,0.8102,0.6085,0.5917,0.8669,0.7473,140,87.14,4.9,73,91.78,-6.57
+Tier2_Actionable_Margin_gt_0.12 (~48% cov),569,48.26,0.7544,0.685,0.8524,0.6647,0.5636,0.9053,0.7941,99,90.91,5.59,45,91.11,-6.19
+Tier3_Strong_Conviction_gt_0.22 (~34% cov),404,34.27,0.7519,0.5995,0.8713,0.6807,0.5085,0.915,0.8321,63,100.0,6.37,23,91.3,-4.89
+Tier4_High_Conviction_gt_0.26 (~26% cov),298,25.28,0.8127,0.7113,0.9161,0.7541,0.6471,0.9478,0.8434,39,100.0,6.7,13,100.0,-5.85
+Tier5_Sniper_Conviction_gt_0.28 (~21% cov),248,21.03,0.8143,0.658,0.9194,0.7505,0.6667,0.9507,0.8254,29,100.0,7.1,10,100.0,-6.24

@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "checks": [
+    "distinct sourced 30/100 membership and invalid group 400",
+    "real OHLCV equals archived DNSE values, bounded and chronological",
+    "UI filters actually return 30 and 100",
+    "default candles have rising/falling bodies and real OHLCV tooltip",
+    "line/candle toggle, time ranges, brush zoom and RSI",
+    "light/dark and mobile 390px without horizontal overflow",
+    "VNDIRECT candles isolated from VND cash",
+    "close-only ETF uses line mode, no fabricated candles",
+    "partial OHLC stays missing instead of inventing a candle"
+  ],
+  "errors": []
+}

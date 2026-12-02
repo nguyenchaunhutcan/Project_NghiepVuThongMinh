@@ -1,0 +1,11 @@
+[Unit]
+Description=Schedule Equifolio restore-check
+
+[Timer]
+OnCalendar=Sun *-*-* 03:45:00 Asia/Bangkok
+Persistent=true
+RandomizedDelaySec=30
+Unit=equifolio-restore-check.service
+
+[Install]
+WantedBy=timers.target

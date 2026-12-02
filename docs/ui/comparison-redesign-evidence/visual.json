@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "checks": [
+    "desktop settings right of chart",
+    "outer container has no border",
+    "mobile settings precede chart",
+    "390px without horizontal overflow",
+    "light and dark screenshots"
+  ]
+}

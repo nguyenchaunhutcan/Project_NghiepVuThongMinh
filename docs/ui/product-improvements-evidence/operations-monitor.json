@@ -1,0 +1,9 @@
+{
+  "success": false,
+  "at": "2026-10-27T03:02:59.696547+00:00",
+  "freeBytes": 2884259840,
+  "backendErrorsLast10Minutes": 0,
+  "warnings": [
+    "offsite_backup_not_configured"
+  ]
+}

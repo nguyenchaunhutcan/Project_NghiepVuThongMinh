@@ -1,0 +1,532 @@
+{
+  "ACB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:ACB~ratioCode:MARKETCAP&size=10000",
+    "rows": 2213,
+    "first": "2017-12-15",
+    "last": "2026-10-28"
+  },
+  "BCM": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ABCM~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2168,
+    "first": "2018-02-21",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.503745+00:00"
+  },
+  "BID": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ABID~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.590776+00:00"
+  },
+  "BMP": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:BMP~ratioCode:MARKETCAP&size=10000",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28"
+  },
+  "BSR": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ABSR~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2161,
+    "first": "2018-03-01",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.627936+00:00"
+  },
+  "BVH": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ABVH~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.649661+00:00"
+  },
+  "CII": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ACII~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2222,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.667835+00:00"
+  },
+  "CSM": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ACSM~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.683779+00:00"
+  },
+  "CTD": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ACTD~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.701930+00:00"
+  },
+  "CTG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ACTG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.718663+00:00"
+  },
+  "DGC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ADGC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2212,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.774836+00:00"
+  },
+  "DHG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ADHG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.799724+00:00"
+  },
+  "DIG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ADIG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.828680+00:00"
+  },
+  "DPM": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ADPM~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.871726+00:00"
+  },
+  "DRC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ADRC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.921391+00:00"
+  },
+  "EIB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AEIB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:03.970050+00:00"
+  },
+  "FLC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AFLC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2004,
+    "first": "2017-12-15",
+    "last": "2025-12-30",
+    "downloaded_at": "2026-10-29T07:34:04.014126+00:00"
+  },
+  "FPT": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AFPT~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.065738+00:00"
+  },
+  "GAS": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AGAS~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.118196+00:00"
+  },
+  "GMD": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AGMD~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.171643+00:00"
+  },
+  "GVR": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AGVR~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2149,
+    "first": "2018-03-21",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.221795+00:00"
+  },
+  "HAG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHAG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.327716+00:00"
+  },
+  "HCM": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHCM~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.377827+00:00"
+  },
+  "HDB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHDB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2207,
+    "first": "2018-01-05",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.426987+00:00"
+  },
+  "HHS": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHHS~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.478627+00:00"
+  },
+  "HNG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHNG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2208,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.530518+00:00"
+  },
+  "HPG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHPG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.580817+00:00"
+  },
+  "HSG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHSG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.628792+00:00"
+  },
+  "HVG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AHVG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2012,
+    "first": "2017-12-15",
+    "last": "2026-01-08",
+    "downloaded_at": "2026-10-29T07:34:04.671272+00:00"
+  },
+  "IJC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AIJC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2222,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.715878+00:00"
+  },
+  "ITA": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AITA~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2209,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.761877+00:00"
+  },
+  "KDC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AKDC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.808235+00:00"
+  },
+  "KDH": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AKDH~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.855597+00:00"
+  },
+  "LPB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ALPB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2208,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.900823+00:00"
+  },
+  "MBB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AMBB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:04.946197+00:00"
+  },
+  "MCH": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AMCH~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2213,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:05.038044+00:00"
+  },
+  "MSN": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AMSN~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:05.084017+00:00"
+  },
+  "MWG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AMWG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:05.133470+00:00"
+  },
+  "NT2": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ANT2~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:06.863295+00:00"
+  },
+  "NTL": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ANTL~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:10.655141+00:00"
+  },
+  "NVL": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ANVL~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:10.699372+00:00"
+  },
+  "OGC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AOGC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2222,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:14.069741+00:00"
+  },
+  "PDR": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APDR~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:25.107616+00:00"
+  },
+  "PET": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APET~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:25.178699+00:00"
+  },
+  "PGD": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APGD~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.416133+00:00"
+  },
+  "PLX": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APLX~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.486837+00:00"
+  },
+  "PNJ": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APNJ~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.550466+00:00"
+  },
+  "POW": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APOW~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2157,
+    "first": "2018-03-06",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.584300+00:00"
+  },
+  "PPC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APPC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.618589+00:00"
+  },
+  "PVD": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APVD~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.654963+00:00"
+  },
+  "PVF": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APVF~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 28,
+    "first": "2017-12-31",
+    "last": "2024-09-30",
+    "downloaded_at": "2026-10-29T07:34:28.666458+00:00"
+  },
+  "PVT": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3APVT~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.700759+00:00"
+  },
+  "QCG": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AQCG~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.737244+00:00"
+  },
+  "REE": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AREE~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.775199+00:00"
+  },
+  "ROS": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AROS~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 1191,
+    "first": "2017-12-15",
+    "last": "2024-09-30",
+    "downloaded_at": "2026-10-29T07:34:28.801072+00:00"
+  },
+  "SAB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASAB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:28.835293+00:00"
+  },
+  "SBT": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASBT~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:32.059183+00:00"
+  },
+  "SHB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASHB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2215,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:32.139594+00:00"
+  },
+  "SJS": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASJS~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:46.264081+00:00"
+  },
+  "SSB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASSB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 1396,
+    "first": "2021-03-24",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:46.321968+00:00"
+  },
+  "SSI": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASSI~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:46.366726+00:00"
+  },
+  "STB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ASTB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:46.406031+00:00"
+  },
+  "TCB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ATCB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2104,
+    "first": "2018-06-04",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:46.475752+00:00"
+  },
+  "TCH": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ATCH~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:48.782053+00:00"
+  },
+  "TCX": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ATCX~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 254,
+    "first": "2025-10-21",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:48.811898+00:00"
+  },
+  "TPB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3ATPB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2133,
+    "first": "2018-04-19",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:48.881992+00:00"
+  },
+  "VCB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVCB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:48.950992+00:00"
+  },
+  "VHM": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVHM~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2116,
+    "first": "2018-05-17",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:48.978132+00:00"
+  },
+  "VIB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVIB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2211,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:48.997347+00:00"
+  },
+  "VIC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVIC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:49.800754+00:00"
+  },
+  "VJC": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVJC~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:49.835078+00:00"
+  },
+  "VNM": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVNM~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:49.866106+00:00"
+  },
+  "VPB": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVPB~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:50.457384+00:00"
+  },
+  "VPL": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVPL~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 395,
+    "first": "2017-12-31",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:50.488229+00:00"
+  },
+  "VRE": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVRE~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:50.685724+00:00"
+  },
+  "VSH": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code%3AVSH~ratioCode%3AMARKETCAP&size=10000&sort=reportDate",
+    "rows": 2216,
+    "first": "2017-12-15",
+    "last": "2026-10-28",
+    "downloaded_at": "2026-10-29T07:34:50.876858+00:00"
+  }
+}

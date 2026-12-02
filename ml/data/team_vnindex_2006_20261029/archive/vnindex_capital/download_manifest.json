@@ -1,0 +1,627 @@
+{
+  "denominator": {
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios?q=code:VNINDEX~ratioCode:MARKETCAP&size=10000",
+    "downloaded_at": "2026-10-29T07:43:40.973434+00:00",
+    "sha256": "876f91c2d0321dafb3b5c0d83fbaf2de3cc8d178b1b0ad0067e58d12e2e85b18"
+  },
+  "exchange_sources": {
+    "ACB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AACB&size=10000",
+      "rows": 3443,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:42.251258+00:00",
+      "sha256": "ccb32a9b80c98cb580c95eeab301ba7f1dd629262ad2d3fba1628747b830a945"
+    },
+    "BCM": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ABCM&size=10000",
+      "rows": 2164,
+      "first": "2018-02-21",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:47.361212+00:00",
+      "sha256": "3fa775c669d44fa3b4eb6966ee779592c19e1d528b7c08c3e66421ecb13fe821"
+    },
+    "BID": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ABID&size=10000",
+      "rows": 3180,
+      "first": "2014-01-24",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:47.672893+00:00",
+      "sha256": "518d9ff4c162808903e47c899eed506293c1c091b6b032ea41b53c9809a09fbc"
+    },
+    "BMP": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ABMP&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:54.902244+00:00",
+      "sha256": "1f19b842cc1e0a979355019535be59ed5a540717d0bdeda9f89f3ae975ed8a11"
+    },
+    "BSR": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ABSR&size=10000",
+      "rows": 2157,
+      "first": "2018-03-01",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:54.982468+00:00",
+      "sha256": "90f2ec6c51da2c670ae27dc2833dd94253d2f3fb8cb87fab28528558aea34eb4"
+    },
+    "BVH": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ABVH&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:55.117928+00:00",
+      "sha256": "f7589cedfcd670562a7677ce45a7b646ba240dfa7d7d37d09e4b9f17fda2ced1"
+    },
+    "CII": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ACII&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:55.250154+00:00",
+      "sha256": "b86a4d48cff94da1d5c41207eb82b7fd9a54141a3012a8ebe15d1e833d64202d"
+    },
+    "CSM": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ACSM&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:55.367583+00:00",
+      "sha256": "0f8d797b8782d5d6301259ff7acefa465cce426a8de5137fef3b441cc866d255"
+    },
+    "CTD": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ACTD&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:43:55.503585+00:00",
+      "sha256": "310db1d225e5228af1a39b253af7d02df8442ce26b2fda8d194e5ebbe01cc642"
+    },
+    "CTG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ACTG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:10.148658+00:00",
+      "sha256": "88fbe73ce80c2a82a0a2a40bde8866681cb3b741f56c0b0347909202b5af0748"
+    },
+    "DGC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ADGC&size=10000",
+      "rows": 3035,
+      "first": "2014-08-26",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:10.241150+00:00",
+      "sha256": "72c027265c352edb3fc5838e6a215a6e2f784b01f172e4d82fc119b61a1e7b76"
+    },
+    "DHG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ADHG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:10.483714+00:00",
+      "sha256": "2b7cf6e2a365c7c0ce7dad36630197d8b978b8d8cdab729a40ef0a5911b5f94a"
+    },
+    "DIG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ADIG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:11.181568+00:00",
+      "sha256": "f77a948fa58a034e7188e60d4223c68613dcd473b057ae4fd082e7b90eeb02a0"
+    },
+    "DPM": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ADPM&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:11.279978+00:00",
+      "sha256": "0d4389d56c2f081cc105450a7f24b22fb81e00a203d2c06dbb254982c16d6ff7"
+    },
+    "DRC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ADRC&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:11.473992+00:00",
+      "sha256": "ae23b47344f3ac9f5bf7aca351f32884bc3ac7a525a448f4f2fe2452823f65b3"
+    },
+    "EIB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AEIB&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:12.053520+00:00",
+      "sha256": "e0683e149221da36fd9717f868ee8ad3d6dbaa501902f4432056e634f2f50f5b"
+    },
+    "FLC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AFLC&size=10000",
+      "rows": 3228,
+      "first": "2013-01-02",
+      "last": "2025-12-30",
+      "downloaded_at": "2026-10-29T07:44:12.134252+00:00",
+      "sha256": "b8584f2c1970234c76464fad44b2ace60c526ef458dce8e49d0a57fa77f7106b"
+    },
+    "FPT": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AFPT&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:12.391183+00:00",
+      "sha256": "a8d18ff8124bee11be9d34c808b299d2e8a7725a012956fa6fd216577a11747e"
+    },
+    "GAS": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AGAS&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:13.198969+00:00",
+      "sha256": "82622cbd28a9fd7b5dfa62fe154864984c6264b46e41aab50a94afeee67bebc1"
+    },
+    "GMD": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AGMD&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:53.697771+00:00",
+      "sha256": "d22814bd72a18b2872525010481a50dcb0f4663836b3c824b56dbb3732dfbe94"
+    },
+    "GVR": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AGVR&size=10000",
+      "rows": 2145,
+      "first": "2018-03-21",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:53.785693+00:00",
+      "sha256": "e5905c1ddc3754e05a71c0f6b922c522f1fd7d6c04e65423555bf493c6b53229"
+    },
+    "HAG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHAG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:53.889356+00:00",
+      "sha256": "420e4c272a6cab4d963fb516a19be0c8133923884508f29d3cbd24a0ad280a5b"
+    },
+    "HCM": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHCM&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:53.993530+00:00",
+      "sha256": "fe12ec786a3bb2411106e682b0c1482972f9d2f0a4a6898aeb7f3158fe937649"
+    },
+    "HDB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHDB&size=10000",
+      "rows": 2197,
+      "first": "2018-01-05",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:54.064045+00:00",
+      "sha256": "97b31b8c0fd0ec5366cdc9ba1f6fc4718345e3401e61f2f0b4d188e440ce5b66"
+    },
+    "HHS": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHHS&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:44:54.198630+00:00",
+      "sha256": "a5861a96cc98c14ce6ef6089137f31a32bb78e3262c0b10f13b5b656830a0352"
+    },
+    "HPG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHPG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:45:01.328497+00:00",
+      "sha256": "3ae3c241561b9b5993f35f1adf0548f911ca2ea5065184424d0e28df0782866e"
+    },
+    "HSG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHSG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:45:01.461626+00:00",
+      "sha256": "f2adee725461998b29a81e43281c8c1a7360b12653581d92d7be6c25de95077e"
+    },
+    "HVG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHVG&size=10000",
+      "rows": 3241,
+      "first": "2013-01-02",
+      "last": "2026-01-08",
+      "downloaded_at": "2026-10-29T07:45:01.557946+00:00",
+      "sha256": "4dde83939fc3861d3b4fae39171092c4f6820684eb3bc75ecd4068cc31ed77ae"
+    },
+    "IJC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AIJC&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:46:25.230547+00:00",
+      "sha256": "14897273c19a462224edaaddae615ea859bf2f286ba83cfcdf41d5f31564c1a6"
+    },
+    "KDC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AKDC&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:46:25.321586+00:00",
+      "sha256": "200110aea132d3c3ce9bfc3d43c0f1d7472a3fb1314f5d8c748fc6ece4d71b2b"
+    },
+    "KDH": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AKDH&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:46:25.417407+00:00",
+      "sha256": "2562ff14672fe263514a56e0e28d7d1eb15ffb4f5b4443a1ccb38dd1affac605"
+    },
+    "LPB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ALPB&size=10000",
+      "rows": 2254,
+      "first": "2017-10-05",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:46:25.480650+00:00",
+      "sha256": "f1f828431bbcb015d3ae019115fffa6f2df7b81e591891c74c79a9945a46dd94"
+    },
+    "MCH": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AMCH&size=10000",
+      "rows": 2445,
+      "first": "2017-01-05",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:46:35.400658+00:00",
+      "sha256": "4d7be5e57f10a414108ee6138d5dcace37ca62f137df87cc0296c9d41cbde4e1"
+    },
+    "MSN": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AMSN&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:46:35.800006+00:00",
+      "sha256": "e5f1da74a59802b961e2b6f72b9598b7f6063f5af495d7e67f3a9b779253fdc2"
+    },
+    "MWG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AMWG&size=10000",
+      "rows": 3070,
+      "first": "2014-07-14",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:03.191985+00:00",
+      "sha256": "b51281673821790c383bc49a5f9d60c2f9cfd359db670938455708b803cfedc0"
+    },
+    "NT2": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ANT2&size=10000",
+      "rows": 3439,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:03.483027+00:00",
+      "sha256": "2b94cd7660bb3ae84d6df9aa2da899bac318689541b00dc7d97a4081e79b660c"
+    },
+    "NTL": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ANTL&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:03.718594+00:00",
+      "sha256": "f5efd4cdb8ff2944a1bae5f79fee739df01b5265b6e183fa44721bf4182ced0f"
+    },
+    "NVL": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ANVL&size=10000",
+      "rows": 2453,
+      "first": "2016-12-28",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:03.825141+00:00",
+      "sha256": "ec73481f9e180b8024b752132e4e22605fc852d8082a50136a71d73c63dc6a82"
+    },
+    "OGC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AOGC&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:03.918992+00:00",
+      "sha256": "862641a708acd54226f9c43490cf06275c5251a1cc4ebf803d525d1781894c60"
+    },
+    "PDR": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APDR&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:04.011451+00:00",
+      "sha256": "2255009f607141a73b68c4e6898bcbeffe01495ab035d65102f1efc82d3379a5"
+    },
+    "PET": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APET&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:12.069734+00:00",
+      "sha256": "880fb619974ad56a2edd5bf143993fa7645036f58adaebe65b2a19f445a00696"
+    },
+    "PGD": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APGD&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:15.102916+00:00",
+      "sha256": "1c6ea93241bb33f97a531285124050a70ffa00f83a30aadd49d482be1a748278"
+    },
+    "PLX": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APLX&size=10000",
+      "rows": 2378,
+      "first": "2017-04-21",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:15.401881+00:00",
+      "sha256": "d2c60d18c04bdf34096d628459689311e27c48586d442863a59b12f2d1b56542"
+    },
+    "PNJ": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APNJ&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:15.547837+00:00",
+      "sha256": "5fd4e73997cfa0bf89f486ef645732b66375a756096841603299f544b52e9130"
+    },
+    "POW": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APOW&size=10000",
+      "rows": 2153,
+      "first": "2018-03-06",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:20.963211+00:00",
+      "sha256": "cb6edc2a694ca61be3fd37e3b036f2fc487aa19744225ad5f27c3abb23a81244"
+    },
+    "PPC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APPC&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:21.070840+00:00",
+      "sha256": "f8fe3735516c2ba71c6a45cd45f7e13f2ec76aaf7180d4c1c48370edb78f6a12"
+    },
+    "PVD": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APVD&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:21.192316+00:00",
+      "sha256": "c07b313607ad164a68c4bba12c9e13f6d3f443c9087b0d21003986672d66c15a"
+    },
+    "PVF": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APVF&size=10000",
+      "rows": 180,
+      "first": "2013-01-02",
+      "last": "2013-09-24",
+      "downloaded_at": "2026-10-29T07:47:21.204611+00:00",
+      "sha256": "b31330a05f1c1a35bdf7dd552197f01d5ff5b5e1a2eca24816082f7deab3fe0e"
+    },
+    "PVT": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3APVT&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:34.685059+00:00",
+      "sha256": "586ec90c94dd8c9e0ef1bb1e32320d19fabd1065f7ddbed9ed221719216a90ea"
+    },
+    "QCG": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AQCG&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:37.901104+00:00",
+      "sha256": "c87299742524d01c4ec41bbebd8d9226dc6adfd33bad5943cd14f80d15b3f782"
+    },
+    "REE": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AREE&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:38.080039+00:00",
+      "sha256": "f6f79ed6757056122392568e94ba5bca9d497c69a05b2761d7b22b92fee746d0"
+    },
+    "ROS": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AROS&size=10000",
+      "rows": 1500,
+      "first": "2016-09-01",
+      "last": "2022-08-31",
+      "downloaded_at": "2026-10-29T07:47:38.136696+00:00",
+      "sha256": "2c5a7dbe36b1ce4c849ef5142e0744ad0f3242931facaeb2ee850251ec1b7927"
+    },
+    "SAB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASAB&size=10000",
+      "rows": 2469,
+      "first": "2016-12-06",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:38.224359+00:00",
+      "sha256": "00a91461d9bd71f1905ad44b5d9616bfede634e24c2fdb2a069c48fa4ab1b34e"
+    },
+    "SBT": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASBT&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:42.274770+00:00",
+      "sha256": "6aefbd12846c583ccdea4f080e00fe1ace752f085d5b1296c91280e6dc15f148"
+    },
+    "SHB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASHB&size=10000",
+      "rows": 3445,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:42.379431+00:00",
+      "sha256": "438f53140dee8d8e4de102a08ade14918756539bd9a446cf6d2bc6e7bf7decd2"
+    },
+    "SJS": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASJS&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.166772+00:00",
+      "sha256": "9e6b95035f7e3e5bed5f5dff084222df5f9915ceec2a40ae04dedd9ce4b63fc2"
+    },
+    "SSB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASSB&size=10000",
+      "rows": 1398,
+      "first": "2021-03-24",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.209089+00:00",
+      "sha256": "813a237c2da487f6dec116e8903d53b18274d9da8a9418e1e52206b7529de61f"
+    },
+    "SSI": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASSI&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.308255+00:00",
+      "sha256": "0d9efbf92bc7558e966cc2a49a11aa4bd0d6a2a81cde79cbd8772b2954c7293d"
+    },
+    "STB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ASTB&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.439106+00:00",
+      "sha256": "226b1296e7f9c215f9e226d0206d6537d671629f62eacc2d88617691476de2f3"
+    },
+    "TCB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ATCB&size=10000",
+      "rows": 2101,
+      "first": "2018-06-04",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.518038+00:00",
+      "sha256": "efe116b3ff2d737eb747e8215679bde958cdfba1700800e62deec0fb22ffc028"
+    },
+    "TCH": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ATCH&size=10000",
+      "rows": 2513,
+      "first": "2016-10-05",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.601732+00:00",
+      "sha256": "ddb746f35aa7a8c620a9cbb055d86c4bedbbdd75ef9a9924c9ab079fca3e1af1"
+    },
+    "TCX": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ATCX&size=10000",
+      "rows": 255,
+      "first": "2025-10-21",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.615148+00:00",
+      "sha256": "ed8b9cd94a79f7c723b13101fb8d6b8478d4b3ffb0cf381145da619e6d484eb3"
+    },
+    "TPB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3ATPB&size=10000",
+      "rows": 2130,
+      "first": "2018-04-19",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.677359+00:00",
+      "sha256": "cdd9d475d8c3ece513dcfa802656208af30d56e2f0dd378169479eba9f00486c"
+    },
+    "VCB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVCB&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.778241+00:00",
+      "sha256": "ae94ea0c71dc9e8d6d11e80950e765973955c526e6340001d2fdc1d23aef079d"
+    },
+    "VHM": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVHM&size=10000",
+      "rows": 2113,
+      "first": "2018-05-17",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:48.846535+00:00",
+      "sha256": "57ed37cc9c5e5bf7b87282ef35485de58210ff4c38a86c6f99914ee3b97feb9a"
+    },
+    "VIB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVIB&size=10000",
+      "rows": 2441,
+      "first": "2017-01-09",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:49.206544+00:00",
+      "sha256": "52fcee6e947e8e844dadcf911f59db2627cbc7bfb6e5e9c0e9f14ed4871d7d5d"
+    },
+    "VIC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVIC&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:49.989553+00:00",
+      "sha256": "22ec337fd5253e369a0328b2b46b7e1fa7dcd6c64e17776179d9eac8f07f1935"
+    },
+    "VJC": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVJC&size=10000",
+      "rows": 2415,
+      "first": "2017-02-28",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:50.055440+00:00",
+      "sha256": "f7bdbd30678f0b9b40cd4a9acada10f9f720c609b25ca54186ea1c797b1a4b1e"
+    },
+    "VNM": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVNM&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:58.890851+00:00",
+      "sha256": "77beb7d57878bb6472d3931b5c48a94c18147ed1b11da9b4a3af6f44d9e9b516"
+    },
+    "VPB": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVPB&size=10000",
+      "rows": 2296,
+      "first": "2017-08-17",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:59.004717+00:00",
+      "sha256": "ddc1c18ffe9b876e583bfb568d8ac3dbcb81a762d6f732669bc9166916aa62df"
+    },
+    "VPL": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVPL&size=10000",
+      "rows": 368,
+      "first": "2025-05-13",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:59.029074+00:00",
+      "sha256": "3dc4cbb02ef50eb57b4b328e99b4fc2bb109fdc3bfc13315cd22fd8e346bc0b8"
+    },
+    "VRE": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVRE&size=10000",
+      "rows": 2240,
+      "first": "2017-11-06",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:59.348223+00:00",
+      "sha256": "50bc9cc32e8728f54babc0ee1c22525b25570009099d2c226e79560ab6de0ee1"
+    },
+    "VSH": {
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AVSH&size=10000",
+      "rows": 3446,
+      "first": "2013-01-02",
+      "last": "2026-10-29",
+      "downloaded_at": "2026-10-29T07:47:59.798866+00:00",
+      "sha256": "87f24c73dc47848e7915eef57b4c69ff2ef12ec5ab017e6361f868ceb7c9d393"
+    },
+    "HNG": {
+      "symbol": "HNG",
+      "file": "archive/vnindex_capital/HNG_exchange_price.json.gz",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AHNG&size=10000",
+      "rows": 2811,
+      "downloaded_at": "2026-10-29T07:49:18.463403+00:00",
+      "raw_sha256": "d6380f28ee548cb61bf55db345d3ff25ade0fa0d0a78ec5bcd2e2fd814b7b58c",
+      "state": "DOWNLOADED"
+    },
+    "ITA": {
+      "symbol": "ITA",
+      "file": "archive/vnindex_capital/ITA_exchange_price.json.gz",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AITA&size=10000",
+      "rows": 3439,
+      "downloaded_at": "2026-10-29T07:49:20.038056+00:00",
+      "raw_sha256": "e84ef88b34ebd01c7404f7af8acc4bb483dca4a0a9cd5da93d09ca08ef0161b3",
+      "state": "DOWNLOADED"
+    },
+    "MBB": {
+      "symbol": "MBB",
+      "file": "archive/vnindex_capital/MBB_exchange_price.json.gz",
+      "url": "https://api-finfo.vndirect.com.vn/v4/stock_prices?q=code%3AMBB&size=10000",
+      "rows": 3446,
+      "downloaded_at": "2026-10-29T07:49:21.536862+00:00",
+      "raw_sha256": "2e46cdda8f949327bb526edb6e2c0d26f2ab536618adeddf3e5bf28cae875fc0",
+      "state": "DOWNLOADED"
+    }
+  },
+  "errors": {},
+  "initial_errors": {
+    "HNG": "Response ended prematurely",
+    "ITA": "Response ended prematurely",
+    "MBB": "Response ended prematurely"
+  },
+  "state": "COMPLETE"
+}

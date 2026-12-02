@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "evaluation_status": "retrospective development; fixed rule designed after viewing T60 v2 results",
+  "horizons": {
+    "T60": {
+      "status": "PASS",
+      "test_rows": 1139,
+      "mean_macro_f1": 0.3397971560576577,
+      "pooled_macro_f1": 0.3773861127403995,
+      "input_count": 260,
+      "selected_members": 20,
+      "checks": [
+        "same dates/labels as v1",
+        "independent family average reconstructs probabilities",
+        "independent metric recomputation",
+        "no EMA/tilt tuning",
+        "final target exclusion/maturity",
+        "shared candidate temporal audit PASS",
+        "original T20 checksum unchanged"
+      ]
+    },
+    "T120": {
+      "status": "PASS",
+      "test_rows": 1079,
+      "mean_macro_f1": 0.29570752265612266,
+      "pooled_macro_f1": 0.3083014360904827,
+      "input_count": 260,
+      "selected_members": 20,
+      "checks": [
+        "same dates/labels as v1",
+        "independent family average reconstructs probabilities",
+        "independent metric recomputation",
+        "no EMA/tilt tuning",
+        "final target exclusion/maturity",
+        "shared candidate temporal audit PASS",
+        "original T20 checksum unchanged"
+      ]
+    }
+  }
+}

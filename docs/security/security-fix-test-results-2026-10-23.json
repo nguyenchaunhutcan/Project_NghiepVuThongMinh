@@ -1,0 +1,824 @@
+{
+  "date": "2026-10-23",
+  "base_commit": "8ca117f4ca4abbd1efdda20d08697375724cbcda",
+  "isolation": "Temporary source copies, disposable Maven container, no production DB or env mounted",
+  "baseline": {
+    "totals": {
+      "tests": 93,
+      "failures": 2,
+      "errors": 1,
+      "skipped": 7,
+      "passed": 83
+    },
+    "suites": [
+      {
+        "name": "com.equifolio.common.DemoDataTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.copilot.CopilotForecastConsistencyTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.copilot.CopilotServiceTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.goals.GoalServiceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.integration.ResearchApiTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.integration.ResearchDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.CashWithdrawalServiceTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerAuditRegressionTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerPostingTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerServiceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerSettlementTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PerformanceServiceTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PerformanceWithdrawalTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PreparedPerformanceDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PreparedPerformanceMathTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.SavingsInterestTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.DailyMarketSyncJobTest",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.DailyMarketSyncStoreDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldCarryForwardRegressionTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldHistoryControllerTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldHistorySyncTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldPriceStoreDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.VNIndexSyncTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.VNIndexWarmupTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.AllocationChoiceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.AllocationPreferenceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.EmbeddedOnnxModelTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "failure_details": [
+          {
+            "test": "",
+            "type": "error",
+            "message": "Cannot load packaged ONNX models"
+          }
+        ]
+      },
+      {
+        "name": "com.equifolio.optimizer.EmbeddedRegimeDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.EquityInstrumentPlannerTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.EquityPreferenceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.HorizonContractTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.ModelContractTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.NativeRegimeIntegrationTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.NativeRegimeLifecycleTest",
+        "tests": 2,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": [
+          {
+            "test": "managedWorkerReceivesDatabaseAndDailySettingsAndStopsWithBackend",
+            "type": "failure",
+            "message": "execution timed out after 10000 ms"
+          }
+        ]
+      },
+      {
+        "name": "com.equifolio.optimizer.RebalanceBudgetTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.ShockFeaturesTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.ShockOnnxContractTest",
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": [
+          {
+            "test": "fullEnsembleMatchesPythonForColdAndCarriedEma",
+            "type": "failure",
+            "message": "contract.json ==> expected: <91a4947f77f1ee996ea4f826d386c0732d564d468d177466121e1361125d69fe> but was: <b0681c445b9a97dac8e565093c24ebac6a024caa25c3d836f2abdce464ce6180>"
+          }
+        ]
+      },
+      {
+        "name": "com.equifolio.optimizer.TaaPolicyTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.TaaRebalanceRegressionTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      }
+    ]
+  },
+  "after_full_suite": {
+    "totals": {
+      "tests": 110,
+      "failures": 2,
+      "errors": 1,
+      "skipped": 7,
+      "passed": 100
+    },
+    "suites": [
+      {
+        "name": "com.equifolio.auth.AuthLoginSecurityTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.auth.SecurityRoutesTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.common.DemoDataTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.copilot.CopilotForecastConsistencyTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.copilot.CopilotServiceTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.goals.GoalServiceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.integration.ResearchApiTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.integration.ResearchDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.CashWithdrawalServiceTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerAuditRegressionTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerOwnershipSecurityTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerPostingTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerServiceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerSettlementTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PerformanceServiceTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PerformanceWithdrawalTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PreparedPerformanceDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.PreparedPerformanceMathTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.ledger.SavingsInterestTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.DailyMarketSyncJobTest",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.DailyMarketSyncStoreDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldCarryForwardRegressionTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldHistoryControllerTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldHistorySyncTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.GoldPriceStoreDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.MarketReadIsolationTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.VNIndexSyncTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.market.VNIndexWarmupTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.AllocationChoiceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.AllocationPreferenceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.EmbeddedOnnxModelTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "failure_details": [
+          {
+            "test": "",
+            "type": "error",
+            "message": "Cannot load packaged ONNX models"
+          }
+        ]
+      },
+      {
+        "name": "com.equifolio.optimizer.EmbeddedRegimeDatabaseTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.EquityInstrumentPlannerTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.EquityPreferenceTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.HorizonContractTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.ModelContractTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.NativeRegimeIntegrationTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.NativeRegimeLifecycleTest",
+        "tests": 2,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": [
+          {
+            "test": "managedWorkerReceivesDatabaseAndDailySettingsAndStopsWithBackend",
+            "type": "failure",
+            "message": "execution timed out after 10000 ms"
+          }
+        ]
+      },
+      {
+        "name": "com.equifolio.optimizer.RebalanceBudgetTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.ShockFeaturesTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.ShockOnnxContractTest",
+        "tests": 1,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": [
+          {
+            "test": "fullEnsembleMatchesPythonForColdAndCarriedEma",
+            "type": "failure",
+            "message": "contract.json ==> expected: <91a4947f77f1ee996ea4f826d386c0732d564d468d177466121e1361125d69fe> but was: <b0681c445b9a97dac8e565093c24ebac6a024caa25c3d836f2abdce464ce6180>"
+          }
+        ]
+      },
+      {
+        "name": "com.equifolio.optimizer.TaaPolicyTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      },
+      {
+        "name": "com.equifolio.optimizer.TaaRebalanceRegressionTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failure_details": []
+      }
+    ]
+  },
+  "frontend": {
+    "security_tests": {
+      "passed": 3,
+      "failed": 0
+    },
+    "production_build": "passed",
+    "warning": "Vite bundle size warning remains"
+  },
+  "focused_suite": {
+    "exit_code": 0,
+    "totals": {
+      "tests": 34,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 34
+    },
+    "suites": [
+      {
+        "name": "com.equifolio.auth.AuthLoginSecurityTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.auth.SecurityRoutesTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerOwnershipSecurityTest",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerPostingTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.ledger.LedgerSettlementTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.optimizer.TaaRebalanceRegressionTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.copilot.CopilotServiceTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.market.MarketReadIsolationTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.market.VNIndexSyncTest",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.equifolio.market.VNIndexWarmupTest",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "gitnexus": {
+    "upstream_analyses": 206,
+    "additional_target": "DnseMarketDataService.getVNIndexSummary",
+    "detect_changes": {
+      "tracked_files": 25,
+      "symbols": 85,
+      "processes": 122,
+      "risk": "critical"
+    },
+    "limitations": [
+      "FTS disabled",
+      "Static call graph contains lower-bound and truncated results",
+      "New files not fully mapped by pre-edit index"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "database": "isolated validation clone",
+  "checks": [
+    "application password authenticates as non-superuser",
+    "normal reads and application writes allowed",
+    "denied: CREATE TABLE public.security_forbidden(id int)",
+    "denied: ALTER TABLE public.users ADD COLUMN security_forbidden int",
+    "denied: SELECT * FROM public.flyway_schema_history",
+    "denied: SET ROLE postgres"
+  ]
+}

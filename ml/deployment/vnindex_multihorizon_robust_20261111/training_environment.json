@@ -1,0 +1,34 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "onnx": "1.23.1",
+    "onnxruntime": "1.23.2",
+    "onnxmltools": "1.16.0",
+    "skl2onnx": "1.20.0",
+    "joblib": "1.5.3"
+  },
+  "source_hashes": {
+    "train_vnindex_long_horizons_v2.py": "4a88cbf7ee57a23f159937c35d80c6fc3506fc0c813210f0aa89a9338cebebea",
+    "export_vnindex_long_horizons_v2.py": "30f37b004745d839c326b69a5b16b4a89683df148ec7f6d363911579a76e2cab",
+    "verify_vnindex_long_horizons_v2.py": "479f7c2447d17fb1aa68ab9d6c27b1c4d038aa5c509fe4346bcadd6f894d97b7",
+    "train_vnindex_long_horizons.py": "b6d49a0b9127ad04e50ab62c1148386c977f9fb1a9f3c67e791eb91d4237bef1",
+    "export_vnindex_ultra_v3_onnx.py": "e56c7da42d992dacce524b25e0a5acaecbc5b46020d32e69442fc8a425608a73",
+    "onnx_tree_export.py": "d834d56227dfb29fa7574e3239117c7ed2dd43c9df832a26b41f2838e82d8015"
+  },
+  "command": "python3 -u ml/train_vnindex_long_horizons_v2.py",
+  "device": "CPU",
+  "threads_per_estimator": 1,
+  "export_only_fix": {
+    "file": "export_vnindex_long_horizons_v2.py",
+    "change": "added missing pandas import for example payload assembly; no graph/training/selection logic changed",
+    "before_sha256": "09842229d832f06a380b33fe8a351aab8a50ed9e726bee48c3fbc1d4013ce7f3",
+    "after_sha256": "30f37b004745d839c326b69a5b16b4a89683df148ec7f6d363911579a76e2cab"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Machine Learning Models for Predicting Stock Market Trends",
+  "doi": "10.21275/SR26108235429",
+  "researchgate": "https://www.researchgate.net/publication/399693888_Machine_Learning_Models_for_Predicting_Stock_Market_Trends",
+  "retrieved": "2026-10-26",
+  "researchgate_direct": "HTTP403",
+  "attempts": [
+    {
+      "url": "https://www.ijsr.net/archive/v15i1/SR26108235429.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "file": "Machine_Learning_Models_for_Predicting_Stock_Market_Trends.pdf",
+      "sha256": "53488c83169ea28a5b0b30eb0eeb4e679b6166e695b75a70a281b7b06664c521",
+      "bytes": 314970
+    },
+    {
+      "url": "https://www.ijsr.net/getabstract.php?paperid=SR26108235429",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "file": "publisher.html",
+      "sha256": "38d23e158ff15ecd580ed0996d11756fda0110bb9189200e59835052106edae0",
+      "bytes": 96360
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "independent_formulas": {
+    "bank_expected": 141953980.75659502,
+    "bank_actual": 141953980.75659502,
+    "etf_expected": 246936783.36757147,
+    "etf_actual": 246936783.36757144
+  },
+  "gold_cross_source": {
+    "overlap": 33,
+    "max_relative_sell_difference": 0.021512838306731435,
+    "rows": [
+      {
+        "date": "2026-09-24",
+        "archiveBuy": 14250000.0,
+        "archiveSell": 14550000.0,
+        "liveStoreBuy": 14140000.0,
+        "liveStoreSell": 14440000.0,
+        "relativeSellDifference": 0.007617728531855956
+      },
+      {
+        "date": "2026-09-25",
+        "archiveBuy": 14190000.0,
+        "archiveSell": 14490000.0,
+        "liveStoreBuy": 14140000.0,
+        "liveStoreSell": 14440000.0,
+        "relativeSellDifference": 0.0034626038781163434
+      },
+      {
+        "date": "2026-09-26",
+        "archiveBuy": 14140000.0,
+        "archiveSell": 14440000.0,
+        "liveStoreBuy": 14140000.0,
+        "liveStoreSell": 14440000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-09-27",
+        "archiveBuy": 14140000.0,
+        "archiveSell": 14440000.0,
+        "liveStoreBuy": 14140000.0,
+        "liveStoreSell": 14440000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-09-28",
+        "archiveBuy": 13940000.0,
+        "archiveSell": 14240000.0,
+        "liveStoreBuy": 13940000.0,
+        "liveStoreSell": 14240000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-09-29",
+        "archiveBuy": 14040000.0,
+        "archiveSell": 14340000.0,
+        "liveStoreBuy": 13950000.0,
+        "liveStoreSell": 14250000.0,
+        "relativeSellDifference": 0.00631578947368421
+      },
+      {
+        "date": "2026-09-30",
+        "archiveBuy": 13800000,
+        "archiveSell": 14100000,
+        "liveStoreBuy": 14110000.0,
+        "liveStoreSell": 14410000.0,
+        "relativeSellDifference": 0.021512838306731435
+      },
+      {
+        "date": "2026-10-01",
+        "archiveBuy": 14050000.0,
+        "archiveSell": 14350000.0,
+        "liveStoreBuy": 14130000.0,
+        "liveStoreSell": 14430000.0,
+        "relativeSellDifference": 0.005544005544005544
+      },
+      {
+        "date": "2026-10-02",
+        "archiveBuy": 14080000.000000002,
+        "archiveSell": 14380000.000000002,
+        "liveStoreBuy": 14110000.0,
+        "liveStoreSell": 14410000.0,
+        "relativeSellDifference": 0.002081887578070655
+      },
+      {
+        "date": "2026-10-03",
+        "archiveBuy": 14050000.0,
+        "archiveSell": 14350000.0,
+        "liveStoreBuy": 14050000.0,
+        "liveStoreSell": 14350000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-04",
+        "archiveBuy": 14050000.0,
+        "archiveSell": 14350000.0,
+        "liveStoreBuy": 14050000.0,
+        "liveStoreSell": 14350000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-05",
+        "archiveBuy": 14050000.0,
+        "archiveSell": 14350000.0,
+        "liveStoreBuy": 14050000.0,
+        "liveStoreSell": 14350000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-06",
+        "archiveBuy": 14050000.0,
+        "archiveSell": 14350000.0,
+        "liveStoreBuy": 14050000.0,
+        "liveStoreSell": 14350000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-07",
+        "archiveBuy": 13990000.0,
+        "archiveSell": 14290000.0,
+        "liveStoreBuy": 14000000.0,
+        "liveStoreSell": 14300000.0,
+        "relativeSellDifference": 0.0006993006993006993
+      },
+      {
+        "date": "2026-10-08",
+        "archiveBuy": 14000000,
+        "archiveSell": 14300000,
+        "liveStoreBuy": 14000000.0,
+        "liveStoreSell": 14300000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-09",
+        "archiveBuy": 14180000.000000002,
+        "archiveSell": 14480000.000000002,
+        "liveStoreBuy": 14180000.0,
+        "liveStoreSell": 14480000.0,
+        "relativeSellDifference": 1.2863571472589483e-16
+      },
+      {
+        "date": "2026-10-10",
+        "archiveBuy": 14080000.000000002,
+        "archiveSell": 14380000.000000002,
+        "liveStoreBuy": 14180000.0,
+        "liveStoreSell": 14480000.0,
+        "relativeSellDifference": 0.00690607734806617
+      },
+      {
+        "date": "2026-10-11",
+        "archiveBuy": 14180000.000000002,
+        "archiveSell": 14480000.000000002,
+        "liveStoreBuy": 14180000.0,
+        "liveStoreSell": 14480000.0,
+        "relativeSellDifference": 1.2863571472589483e-16
+      },
+      {
+        "date": "2026-10-12",
+        "archiveBuy": 14130000.000000002,
+        "archiveSell": 14430000.000000002,
+        "liveStoreBuy": 14130000.0,
+        "liveStoreSell": 14430000.0,
+        "relativeSellDifference": 1.2908143792314325e-16
+      },
+      {
+        "date": "2026-10-13",
+        "archiveBuy": 14130000.000000002,
+        "archiveSell": 14430000.000000002,
+        "liveStoreBuy": 14130000.0,
+        "liveStoreSell": 14430000.0,
+        "relativeSellDifference": 1.2908143792314325e-16
+      },
+      {
+        "date": "2026-10-14",
+        "archiveBuy": 14050000.0,
+        "archiveSell": 14350000.0,
+        "liveStoreBuy": 14030000.0,
+        "liveStoreSell": 14330000.0,
+        "relativeSellDifference": 0.0013956734124214933
+      },
+      {
+        "date": "2026-10-15",
+        "archiveBuy": 14030000.000000002,
+        "archiveSell": 14330000.000000002,
+        "liveStoreBuy": 14030000.0,
+        "liveStoreSell": 14330000.0,
+        "relativeSellDifference": 1.2998221557787558e-16
+      },
+      {
+        "date": "2026-10-16",
+        "archiveBuy": 14090000.0,
+        "archiveSell": 14390000.0,
+        "liveStoreBuy": 14090000.0,
+        "liveStoreSell": 14390000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-17",
+        "archiveBuy": 14090000.0,
+        "archiveSell": 14390000.0,
+        "liveStoreBuy": 14060000.0,
+        "liveStoreSell": 14360000.0,
+        "relativeSellDifference": 0.0020891364902506965
+      },
+      {
+        "date": "2026-10-18",
+        "archiveBuy": 14060000.0,
+        "archiveSell": 14360000.0,
+        "liveStoreBuy": 14060000.0,
+        "liveStoreSell": 14360000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-19",
+        "archiveBuy": 14010000.0,
+        "archiveSell": 14310000.0,
+        "liveStoreBuy": 14010000.0,
+        "liveStoreSell": 14310000.0,
+        "relativeSellDifference": 0.0
+      },
+      {
+        "date": "2026-10-20",
+        "archiveBuy": 14010000.0,
+        "archiveSell": 14310000.0,
+        "liveStoreBuy": 13960000.0,
+        "liveStoreSell": 14260000.0,
+        "relativeSellDifference": 0.0035063113604488078
+      },
+      {
+        "date": "2026-10-21",
+        "archiveBuy": 13900000,
+        "archiveSell": 14200000,
+        "liveStoreBuy": 13930000.0,
+        "liveStoreSell": 14230000.0,
+        "relativeSellDifference": 0.0021082220660576245
+      },
+      {
+        "date": "2026-10-22",
+        "archiveBuy": 13930000.000000002,
+        "archiveSell": 14230000.000000002,
+        "liveStoreBuy": 13930000.0,
+        "liveStoreSell": 14230000.0,
+        "relativeSellDifference": 1.308956534947967e-16
+      },
+      {
+        "date": "2026-10-23",
+        "archiveBuy": 13930000.000000002,
+        "archiveSell": 14230000.000000002,
+        "liveStoreBuy": 13900000.0,
+        "liveStoreSell": 14200000.0,
+        "relativeSellDifference": 0.0021126760563381594
+      },
+      {
+        "date": "2026-10-24",
+        "archiveBuy": 13900000,
+        "archiveSell": 14200000,
+        "liveStoreBuy": 13870000.0,
+        "liveStoreSell": 14170000.0,
+        "relativeSellDifference": 0.002117148906139732
+      },
+      {
+        "date": "2026-10-25",
+        "archiveBuy": 13869999.999999998,
+        "archiveSell": 14169999.999999998,
+        "liveStoreBuy": 13870000.0,
+        "liveStoreSell": 14170000.0,
+        "relativeSellDifference": 1.3144990467402661e-16
+      },
+      {
+        "date": "2026-10-26",
+        "archiveBuy": 13869999.999999998,
+        "archiveSell": 14169999.999999998,
+        "liveStoreBuy": 13870000.0,
+        "liveStoreSell": 14170000.0,
+        "relativeSellDifference": 1.3144990467402661e-16
+      }
+    ],
+    "note": "Reference series kept separate; no stitching into actual portfolio quotes."
+  }
+}

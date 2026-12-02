@@ -1,0 +1,20 @@
+{
+  "release_date": "2026-11-11",
+  "status": "experimental_integration_bundle",
+  "horizons": {
+    "20": {
+      "status": "runtime_verified_exact_graph_oos_unvalidated"
+    },
+    "60": {
+      "status": "trained_evaluated_experimental",
+      "mean_macro_f1": 0.30383870645660865,
+      "pooled_macro_f1": 0.3254902020963099
+    },
+    "120": {
+      "status": "trained_evaluated_below_majority_baseline",
+      "mean_macro_f1": 0.1932433257299714,
+      "pooled_macro_f1": 0.22123484085199974
+    }
+  },
+  "training_report": "ml/reports/multihorizon_ensemble_20261111/REPORT.md"
+}

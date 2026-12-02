@@ -1,0 +1,18 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.7.0",
+    "onnx": "1.23.1",
+    "onnxruntime": "1.23.2",
+    "onnxmltools": "1.16.0",
+    "joblib": "1.5.3"
+  },
+  "command": "python3 ml/train_vnindex_long_horizons.py",
+  "threads_per_tree_model": 1,
+  "device": "CPU"
+}

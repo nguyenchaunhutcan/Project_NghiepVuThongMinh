@@ -1,0 +1,51 @@
+{
+  "primary": {
+    "raw_rows": 2239,
+    "valid_rows": 2239,
+    "first": "2017-11-06",
+    "last": "2026-10-28",
+    "exact_duplicates": 0,
+    "conflicting_dates": [],
+    "quarantined": 0,
+    "zero_volume_rows": 0,
+    "jump_dates": []
+  },
+  "secondary": {
+    "raw_rows": 2240,
+    "valid_rows": 2235,
+    "first": "2017-11-06",
+    "last": "2026-10-28",
+    "exact_duplicates": 0,
+    "conflicting_dates": [
+      "2022-12-27"
+    ],
+    "quarantined": 5,
+    "zero_volume_rows": 3,
+    "jump_dates": []
+  },
+  "crosscheck": {
+    "comparable_return_days": 2230,
+    "return_conflict_dates": [
+      "2022-08-02",
+      "2022-08-03",
+      "2023-03-27",
+      "2023-03-30",
+      "2023-04-04",
+      "2023-04-05",
+      "2023-04-12",
+      "2023-04-14",
+      "2023-04-17",
+      "2023-04-18",
+      "2023-04-19",
+      "2023-04-20",
+      "2023-04-26",
+      "2023-04-28",
+      "2023-05-04",
+      "2023-05-16",
+      "2023-05-17",
+      "2023-05-19",
+      "2023-05-22"
+    ],
+    "tolerance": 0.005
+  }
+}

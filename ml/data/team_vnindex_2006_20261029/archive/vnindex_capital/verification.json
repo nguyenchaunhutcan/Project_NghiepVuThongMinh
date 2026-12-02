@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "files": 122,
+  "price_rows": 415167,
+  "estimated_share_rows": 122785,
+  "excluded_non_hose_rows": 8219,
+  "largest_tracked_share_sum_pct": 87.61343845014056,
+  "examples": {
+    "ACB": {
+      "Date": "2026-10-28",
+      "MarketCapVND": "123924408781950.0",
+      "ListingExchange": "HOSE",
+      "VNINDEXMarketCapVND": "8575669951265800.0",
+      "VNINDEXCapSharePct": "1.445069708678076",
+      "VNINDEXCapShareLag1Pct": "1.4456372316931196",
+      "VNINDEXCapShareStatus": "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT"
+    },
+    "BSR": {
+      "Date": "2026-10-28",
+      "MarketCapVND": "143959865972500.0",
+      "ListingExchange": "HOSE",
+      "VNINDEXMarketCapVND": "8575669951265800.0",
+      "VNINDEXCapSharePct": "1.6787011019617308",
+      "VNINDEXCapShareLag1Pct": "1.69208498770887",
+      "VNINDEXCapShareStatus": "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT"
+    },
+    "VIC": {
+      "Date": "2026-10-28",
+      "MarketCapVND": "1857153476784000.0",
+      "ListingExchange": "HOSE",
+      "VNINDEXMarketCapVND": "8575669951265800.0",
+      "VNINDEXCapSharePct": "21.656074538058423",
+      "VNINDEXCapShareLag1Pct": "21.64335092781058",
+      "VNINDEXCapShareStatus": "ESTIMATE_PROVIDER_MARKETCAP_NOT_OFFICIAL_WEIGHT"
+    }
+  },
+  "checks": [
+    "unique sorted dates",
+    "OHLCV validity",
+    "raw capital equality",
+    "historical exchange equality",
+    "same-day denominator",
+    "percentage formula",
+    "non-HOSE exclusion",
+    "missing denominator left blank",
+    "exact previous observed VNINDEX session lag",
+    "tracked subset share <= 100%",
+    "SHA256 checksums"
+  ]
+}

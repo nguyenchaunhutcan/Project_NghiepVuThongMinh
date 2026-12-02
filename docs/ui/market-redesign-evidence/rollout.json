@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "image": "equifolio-market-redesign-frontend:20261027",
+  "rollback": "equifolio-market-redesign-before:20261027",
+  "backendContainerUnchanged": true,
+  "publicHttpsStatus": 200,
+  "securityHeadersPreserved": true,
+  "previewContainerRemoved": true
+}

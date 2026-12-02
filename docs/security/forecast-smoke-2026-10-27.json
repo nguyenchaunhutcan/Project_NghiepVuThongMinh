@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "database": "isolated validation clone",
+  "models": [
+    "logistic",
+    "catboost",
+    "rbf"
+  ]
+}

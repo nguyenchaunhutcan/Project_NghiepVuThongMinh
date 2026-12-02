@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "checks": [
+    "initial visit downloads Overview only; eight unopened tab chunks absent",
+    "slow chunk shows loading while navigation remains usable",
+    "all nine tabs open; revisiting reuses loaded modules; market chart selection works",
+    "mobile tab selector and layout remain usable",
+    "failed chunk has recoverable error; other tabs work and reload recovers"
+  ],
+  "initialJs": [
+    {
+      "file": "app-aabMxLMS.js",
+      "encoded": 14817,
+      "decoded": 44461
+    },
+    {
+      "file": "index-8w5ReM4X.js",
+      "encoded": 63553,
+      "decoded": 171263
+    },
+    {
+      "file": "OverviewTab-OoM3vnPE.js",
+      "encoded": 10156,
+      "decoded": 28721
+    },
+    {
+      "file": "TradingDrawer-B4h87Nn1.js",
+      "encoded": 6241,
+      "decoded": 19131
+    },
+    {
+      "file": "NumberInput-CwBf4WKm.js",
+      "encoded": 1630,
+      "decoded": 3490
+    },
+    {
+      "file": "arrow-up-right-BE85yDsN.js",
+      "encoded": 334,
+      "decoded": 334
+    },
+    {
+      "file": "CustomTargetsModal-Bffx8cOc.js",
+      "encoded": 2716,
+      "decoded": 6480
+    },
+    {
+      "file": "RegimeIndicator-Bn-czc0k.js",
+      "encoded": 856,
+      "decoded": 1597
+    },
+    {
+      "file": "regimeDisplay-DDtTqGvy.js",
+      "encoded": 550,
+      "decoded": 1030
+    },
+    {
+      "file": "trending-up-C-K1dnrg.js",
+      "encoded": 373,
+      "decoded": 373
+    },
+    {
+      "file": "generateCategoricalChart-D95H3Zs2.js",
+      "encoded": 122770,
+      "decoded": 378198
+    },
+    {
+      "file": "ComposedChart-DF8wP_-A.js",
+      "encoded": 8747,
+      "decoded": 29464
+    }
+  ],
+  "tabRequests": {
+    "OverviewTab": 1,
+    "MarketTab": 1,
+    "LedgerTab": 1,
+    "EquityAllocationTab": 1,
+    "TaaTab": 1,
+    "SavingsTab": 1,
+    "SurveyTab": 1,
+    "CopilotTab": 1,
+    "InvestmentComparisonTab": 1
+  },
+  "errors": []
+}

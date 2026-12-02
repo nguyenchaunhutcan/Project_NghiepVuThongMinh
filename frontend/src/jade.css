@@ -1,0 +1,64 @@
+/* Jade brand palette, shared with the public homepage. */
+:root, html.light, [data-theme="light"] {
+  --color-accent-emerald: 0 139 112;
+  --color-accent-emerald-light: #e8f7f3;
+}
+html.dark, [data-theme="dark"] {
+  --color-accent-emerald: 45 212 181;
+  --color-accent-emerald-light: rgba(45, 212, 181, .14);
+}
+button.bg-accent-emerald, a.bg-accent-emerald {
+  background-image: linear-gradient(140deg, #009c7b, #086052);
+  color: #fff;
+}
+button.bg-accent-emerald:hover, a.bg-accent-emerald:hover {
+  background-image: linear-gradient(140deg, #008b70, #075a4e);
+}
+aside a[aria-label="VNxCapital — Trang chủ"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: rgb(var(--color-accent-emerald));
+}
+
+/* Quiet, full-width financial workspace, shared with the overview reference. */
+.vnx-workspace { background: rgb(var(--color-surface-container-lowest)); }
+aside[aria-label="Điều hướng chính"] > div { border-bottom-color: transparent; height: 72px; }
+aside a[aria-label="VNxCapital — Trang chủ"] { font-size: 21px; font-weight: 700; letter-spacing: -.03em; }
+aside[aria-label="Điều hướng chính"] nav button { height: 44px; }
+aside[aria-label="Điều hướng chính"] nav button[aria-current="page"] { background: transparent; position: relative; }
+aside[aria-label="Điều hướng chính"] nav button[aria-current="page"]::before { content: ''; position: absolute; left: -5px; top: 10px; bottom: 10px; width: 3px; border-radius: 2px; background: rgb(var(--color-accent-emerald)); }
+.asset-overview { max-width: 1600px; margin-inline: auto; width: 100%; }
+.asset-overview > section[aria-label="Tổng quan tài sản"] { padding-block: 4px 24px; }
+.asset-overview > section dl dt { font-size: 13px; }
+.asset-overview > section dl > div:not(:first-child) dd:first-of-type { font-size: clamp(18px, 1.65vw, 26px); line-height: 1.3; }
+.asset-overview .overview-holdings table { min-width: 800px; }
+.asset-overview .overview-holdings th { text-transform: none; font-weight: 500; padding-inline: 8px; white-space: nowrap; }
+.asset-overview .overview-holdings td { padding: 12px 8px; }
+.asset-overview .overview-holdings th:first-child, .asset-overview .overview-holdings td:first-child { padding-left: 0; }
+.asset-overview .overview-holdings > div:first-child { flex-wrap: wrap; gap: 12px; }
+.asset-overview .performance-totals strong { font-size: 24px; line-height: 1.4; }
+.asset-overview .performance-totals span:first-child strong { color: rgb(var(--color-accent-emerald)); }
+.asset-overview [aria-label="Khoảng thời gian"] button[aria-pressed="true"],
+.asset-overview [aria-label="Chế độ biểu đồ"] button[aria-pressed="true"] { background: transparent; color: rgb(var(--color-accent-emerald)); border-radius: 0; box-shadow: inset 0 -2px rgb(var(--color-accent-emerald)); }
+.asset-overview [aria-label="Chế độ biểu đồ"] { background: transparent; padding-left: 0; }
+.investment-results .result-metric + .result-metric { border-left: 1px solid rgb(var(--color-border-subtle)); padding-left: 24px; }
+.investment-results .result-metric:not(:last-child) { padding-right: 20px; }
+::selection { background: rgb(var(--color-accent-emerald) / .18); }
+@media (max-width: 639px) {
+  .investment-results .result-metric + .result-metric { border-left: 0; border-top: 1px solid rgb(var(--color-border-subtle)); padding: 14px 0 0; }
+}
+
+/* Keep the market snapshot compact; each quote carries only its session date. */
+.market-page .vnx-stat-strip { align-items: start; padding-bottom: 12px; row-gap: 12px; }
+.market-page .vnx-stat-strip .vnx-stat { padding-block: 0; }
+.market-page .vnx-stat-strip p.mt-2 { margin-top: 6px; }
+.market-page [aria-label="Thời điểm dữ liệu"] > :not(:first-child) { display: none; }
+@media (max-width: 639px) {
+  .market-page .vnx-stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .market-page .vnx-stat-strip .vnx-stat { border-top: 0; border-inline-start: 1px solid rgb(var(--color-border-subtle)); padding-inline: 12px; }
+  .market-page .vnx-stat-strip .vnx-stat:nth-child(odd) { border-inline-start: 0; padding-inline-start: 0; }
+  .market-page .vnx-stat-strip .vnx-stat:nth-child(n+3) { border-top: 1px solid rgb(var(--color-border-subtle)); padding-top: 12px; }
+}

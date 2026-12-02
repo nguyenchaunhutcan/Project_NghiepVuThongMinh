@@ -1,0 +1,73 @@
+{
+  "horizon_sessions": 120,
+  "weights": [
+    1.0
+  ],
+  "configuration": {
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ema_span": 6,
+    "ema_blend": 0.85,
+    "tilt": [
+      0.5,
+      1.0,
+      1.0
+    ],
+    "gates": false,
+    "validation_objective": 0.44889314497936333
+  },
+  "selected": [
+    {
+      "config": {
+        "name": "logistic_bal_D0",
+        "family": "logistic",
+        "group": "D0",
+        "balanced": true,
+        "window": null
+      },
+      "train_rows": 5008,
+      "last_train_origin": "2026-05-08",
+      "last_train_label_end": "2026-10-28",
+      "parameters": {
+        "C": 0.03,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 600,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  ],
+  "epochs": "No neural network; n_estimators are boosting rounds or RF tree counts."
+}

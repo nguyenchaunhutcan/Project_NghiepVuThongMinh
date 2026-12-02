@@ -1,0 +1,18 @@
+{
+  "index": {
+    "y": 141,
+    "height": 62
+  },
+  "intro": {
+    "y": 223,
+    "height": 250.25
+  },
+  "watchlist": {
+    "y": 497.25,
+    "height": 112
+  },
+  "chart": {
+    "y": 633.25,
+    "height": 846.5
+  }
+}

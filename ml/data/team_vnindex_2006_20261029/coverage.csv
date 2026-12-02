@@ -1,0 +1,123 @@
+﻿Ticker,Source,FirstDate,LastDate,Rows,PriceUnit,File,VN30CapitalScope,CapitalFirstDate,CapitalLastDate,CapitalRows,VNINDEXShareFirstDate,VNINDEXShareLastDate,VNINDEXShareEstimatedRows
+ACB,nmquan; crosschecked against DNSE,2006-11-21,2026-10-28,4966,VND (provider adjustment unverified),prices/ACB.csv,True,2017-12-15,2026-10-28,2201,2020-12-09,2026-10-28,1460
+ANV,nmquan; crosschecked against DNSE,2007-12-07,2026-10-28,4705,VND (provider adjustment unverified),prices/ANV.csv,False,,,0,,,0
+BAF,nmquan; crosschecked against DNSE,2021-12-03,2026-10-28,1220,VND (provider adjustment unverified),prices/BAF.csv,False,,,0,,,0
+BCM,nmquan; crosschecked against DNSE,2018-02-21,2026-10-28,2163,VND (provider adjustment unverified),prices/BCM.csv,True,2018-02-21,2026-10-28,2157,2020-08-31,2026-10-28,1531
+BID,nmquan; crosschecked against DNSE,2014-01-24,2026-10-28,3179,VND (provider adjustment unverified),prices/BID.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+BMP,nmquan; crosschecked against DNSE,2006-07-11,2026-10-28,5060,VND (provider adjustment unverified),prices/BMP.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+BSI,nmquan; crosschecked against DNSE,2011-07-19,2026-10-28,3807,VND (provider adjustment unverified),prices/BSI.csv,False,,,0,,,0
+BSR,nmquan; crosschecked against DNSE,2018-03-01,2026-10-28,2156,VND (provider adjustment unverified),prices/BSR.csv,True,2018-03-01,2026-10-28,2150,2025-01-17,2026-10-28,440
+BVH,nmquan; crosschecked against DNSE,2009-06-24,2026-10-28,4329,VND (provider adjustment unverified),prices/BVH.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+BWE,nmquan; crosschecked against DNSE,2017-07-20,2026-10-28,2315,VND (provider adjustment unverified),prices/BWE.csv,False,,,0,,,0
+CII,nmquan; crosschecked against DNSE,2006-05-18,2026-10-28,5098,VND (provider adjustment unverified),prices/CII.csv,True,2017-12-15,2026-10-28,2210,2019-07-19,2026-10-28,1818
+CMG,nmquan; crosschecked against DNSE,2010-01-22,2026-10-28,4179,VND (provider adjustment unverified),prices/CMG.csv,False,,,0,,,0
+CSM,nmquan,2009-08-11,2026-10-28,4295,VND (provider adjustment unverified),prices/CSM.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+CTD,nmquan; crosschecked against DNSE,2010-01-20,2026-10-28,4181,VND (provider adjustment unverified),prices/CTD.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+CTG,nmquan; crosschecked against DNSE,2009-07-16,2026-10-28,4313,VND (provider adjustment unverified),prices/CTG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+CTR,nmquan; crosschecked against DNSE,2017-10-31,2026-10-28,2239,VND (provider adjustment unverified),prices/CTR.csv,False,,,0,,,0
+CTS,nmquan; crosschecked against DNSE,2009-07-31,2026-10-28,4299,VND (provider adjustment unverified),prices/CTS.csv,False,,,0,,,0
+DBC,nmquan; crosschecked against DNSE,2008-03-18,2026-10-28,4640,VND (provider adjustment unverified),prices/DBC.csv,False,,,0,,,0
+DCM,nmquan; crosschecked against DNSE,2015-03-31,2026-10-28,2893,VND (provider adjustment unverified),prices/DCM.csv,False,,,0,,,0
+DGC,nmquan,2014-08-26,2026-10-28,3034,VND (provider adjustment unverified),prices/DGC.csv,True,2017-12-15,2026-10-28,2200,2020-07-28,2026-10-28,1555
+DGW,nmquan; crosschecked against DNSE,2015-08-03,2026-10-28,2808,VND (provider adjustment unverified),prices/DGW.csv,False,,,0,,,0
+DHG,nmquan,2006-12-21,2026-10-28,4944,VND (provider adjustment unverified),prices/DHG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+DIG,nmquan; crosschecked against DNSE,2009-08-19,2026-10-28,4289,VND (provider adjustment unverified),prices/DIG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+DPM,nmquan; crosschecked against DNSE,2007-11-05,2026-10-28,4729,VND (provider adjustment unverified),prices/DPM.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+DRC,nmquan,2006-12-29,2026-10-28,4938,VND (provider adjustment unverified),prices/DRC.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+DSE,nmquan; crosschecked against DNSE,2024-07-01,2026-10-28,581,VND (provider adjustment unverified),prices/DSE.csv,False,,,0,,,0
+DXG,nmquan; crosschecked against DNSE,2009-12-22,2026-10-28,4201,VND (provider adjustment unverified),prices/DXG.csv,False,,,0,,,0
+EIB,nmquan; crosschecked against DNSE,2009-10-27,2026-10-28,4241,VND (provider adjustment unverified),prices/EIB.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+EVF,nmquan; crosschecked against DNSE,2018-08-07,2026-10-28,2046,VND (provider adjustment unverified),prices/EVF.csv,False,,,0,,,0
+FLC,VNDIRECT stock_prices (unadjusted OHLC x1000),2013-01-02,2025-12-30,3228,VND,prices/FLC.csv,True,2017-12-15,2025-12-30,1992,2019-07-19,2023-02-17,897
+FPT,nmquan; crosschecked against DNSE,2006-12-13,2026-10-28,4950,VND (provider adjustment unverified),prices/FPT.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+FRT,nmquan; crosschecked against DNSE,2018-04-26,2026-10-28,2125,VND (provider adjustment unverified),prices/FRT.csv,False,,,0,,,0
+FTS,nmquan; crosschecked against DNSE,2017-01-13,2026-10-28,2441,VND (provider adjustment unverified),prices/FTS.csv,False,,,0,,,0
+GAS,nmquan; crosschecked against DNSE,2012-05-21,2026-10-28,3604,VND (provider adjustment unverified),prices/GAS.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+GEE,nmquan; crosschecked against DNSE,2022-03-08,2026-10-28,1141,VND (provider adjustment unverified),prices/GEE.csv,False,,,0,,,0
+GEX,nmquan; crosschecked against DNSE,2015-10-26,2026-10-28,2746,VND (provider adjustment unverified),prices/GEX.csv,False,,,0,,,0
+GMD,nmquan; crosschecked against DNSE,2006-01-03,2026-10-28,5187,VND (provider adjustment unverified),prices/GMD.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+GVR,nmquan; crosschecked against DNSE,2018-03-21,2026-10-28,2143,VND (provider adjustment unverified),prices/GVR.csv,True,2018-03-21,2026-10-28,2137,2020-03-17,2026-10-28,1647
+HAG,nmquan; crosschecked against DNSE,2008-12-22,2026-10-28,4452,VND (provider adjustment unverified),prices/HAG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+HCM,nmquan; crosschecked against DNSE,2009-05-19,2026-10-28,4355,VND (provider adjustment unverified),prices/HCM.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+HDB,nmquan; crosschecked against DNSE,2018-01-05,2026-10-28,2196,VND (provider adjustment unverified),prices/HDB.csv,True,2018-01-05,2026-10-28,2196,2019-07-19,2026-10-28,1818
+HDG,nmquan; crosschecked against DNSE,2010-02-02,2026-10-28,4172,VND (provider adjustment unverified),prices/HDG.csv,False,,,0,,,0
+HHS,nmquan,2012-02-15,2026-10-28,3669,VND (provider adjustment unverified),prices/HHS.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+HHV,nmquan; crosschecked against DNSE,2015-12-18,2026-10-28,2703,VND (provider adjustment unverified),prices/HHV.csv,False,,,0,,,0
+HNG,nmquan,2015-07-20,2026-10-28,2810,VND (provider adjustment unverified),prices/HNG.csv,True,2017-12-15,2026-10-28,2196,2019-07-19,2024-09-05,1278
+HPG,nmquan; crosschecked against DNSE,2007-11-15,2026-10-28,4721,VND (provider adjustment unverified),prices/HPG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+HSG,nmquan; crosschecked against DNSE,2008-12-05,2026-10-28,4463,VND (provider adjustment unverified),prices/HSG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+HT1,nmquan; crosschecked against DNSE,2007-11-13,2026-10-28,4723,VND (provider adjustment unverified),prices/HT1.csv,False,,,0,,,0
+HVG,VNDIRECT stock_prices (unadjusted OHLC x1000),2013-01-02,2026-01-08,3241,VND,prices/HVG.csv,True,2017-12-15,2026-01-08,2000,2019-07-19,2020-08-04,263
+IJC,nmquan,2010-04-19,2026-10-28,4123,VND (provider adjustment unverified),prices/IJC.csv,True,2017-12-15,2026-10-28,2210,2019-07-19,2026-10-28,1818
+ITA,nmquan,2006-11-15,2026-10-28,4960,VND (provider adjustment unverified),prices/ITA.csv,True,2017-12-15,2026-10-28,2194,2019-07-19,2025-01-22,1376
+KBC,nmquan; crosschecked against DNSE,2007-12-18,2026-10-28,4694,VND (provider adjustment unverified),prices/KBC.csv,False,,,0,,,0
+KDC,nmquan; crosschecked against DNSE,2006-01-03,2026-10-28,5187,VND (provider adjustment unverified),prices/KDC.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+KDH,nmquan; crosschecked against DNSE,2010-02-01,2026-10-28,4173,VND (provider adjustment unverified),prices/KDH.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+KOS,nmquan; crosschecked against DNSE,2017-12-08,2026-10-28,2212,VND (provider adjustment unverified),prices/KOS.csv,False,,,0,,,0
+LPB,nmquan; crosschecked against DNSE,2017-10-05,2026-10-28,2253,VND (provider adjustment unverified),prices/LPB.csv,True,2017-12-15,2026-10-28,2196,2020-11-09,2026-10-28,1482
+MBB,nmquan; crosschecked against DNSE,2011-11-01,2026-10-28,3739,VND (provider adjustment unverified),prices/MBB.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+MCH,nmquan; crosschecked against DNSE,2017-01-05,2026-10-28,2444,VND (provider adjustment unverified),prices/MCH.csv,True,2017-12-15,2026-10-28,2201,2025-12-25,2026-10-28,207
+MSB,nmquan; crosschecked against DNSE,2020-12-23,2026-10-28,1456,VND (provider adjustment unverified),prices/MSB.csv,False,,,0,,,0
+MSN,nmquan; crosschecked against DNSE,2009-11-05,2026-10-28,4234,VND (provider adjustment unverified),prices/MSN.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+MWG,nmquan; crosschecked against DNSE,2014-07-14,2026-10-28,3069,VND (provider adjustment unverified),prices/MWG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+NAB,nmquan; crosschecked against DNSE,2020-10-09,2026-10-28,1503,VND (provider adjustment unverified),prices/NAB.csv,False,,,0,,,0
+NKG,nmquan; crosschecked against DNSE,2011-01-14,2026-10-28,3935,VND (provider adjustment unverified),prices/NKG.csv,False,,,0,,,0
+NLG,nmquan; crosschecked against DNSE,2013-04-08,2026-10-28,3382,VND (provider adjustment unverified),prices/NLG.csv,False,,,0,,,0
+NT2,nmquan; crosschecked against DNSE,2010-01-22,2026-10-28,4170,VND (provider adjustment unverified),prices/NT2.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+NTL,nmquan,2007-12-21,2026-10-28,4695,VND (provider adjustment unverified),prices/NTL.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+NVL,nmquan; crosschecked against DNSE,2016-12-28,2026-10-28,2452,VND (provider adjustment unverified),prices/NVL.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+OCB,nmquan; crosschecked against DNSE,2021-01-28,2026-10-28,1431,VND (provider adjustment unverified),prices/OCB.csv,False,,,0,,,0
+OGC,nmquan,2010-05-04,2026-10-28,4115,VND (provider adjustment unverified),prices/OGC.csv,True,2017-12-15,2026-10-28,2210,2019-07-19,2026-10-28,1818
+PAN,nmquan; crosschecked against DNSE,2006-12-22,2026-10-28,4926,VND (provider adjustment unverified),prices/PAN.csv,False,,,0,,,0
+PC1,nmquan; crosschecked against DNSE,2016-11-16,2026-10-28,2482,VND (provider adjustment unverified),prices/PC1.csv,False,,,0,,,0
+PDR,nmquan; crosschecked against DNSE,2010-07-30,2026-10-28,4052,VND (provider adjustment unverified),prices/PDR.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+PET,nmquan,2007-09-12,2026-10-28,4767,VND (provider adjustment unverified),prices/PET.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+PGD,nmquan,2009-11-26,2026-10-28,4219,VND (provider adjustment unverified),prices/PGD.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+PHR,nmquan; crosschecked against DNSE,2009-08-18,2026-10-28,4290,VND (provider adjustment unverified),prices/PHR.csv,False,,,0,,,0
+PLX,nmquan; crosschecked against DNSE,2017-04-21,2026-10-28,2377,VND (provider adjustment unverified),prices/PLX.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+PNJ,nmquan; crosschecked against DNSE,2009-03-23,2026-10-28,4393,VND (provider adjustment unverified),prices/PNJ.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+POW,nmquan; crosschecked against DNSE,2018-03-06,2026-10-28,2152,VND (provider adjustment unverified),prices/POW.csv,True,2018-03-06,2026-10-28,2146,2019-07-19,2026-10-28,1812
+PPC,nmquan,2006-05-19,2026-10-28,5084,VND (provider adjustment unverified),prices/PPC.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+PVD,nmquan; crosschecked against DNSE,2006-12-05,2026-10-28,4956,VND (provider adjustment unverified),prices/PVD.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+PVF,VNDIRECT stock_prices (unadjusted OHLC x1000),2013-01-02,2013-09-24,180,VND,prices/PVF.csv,True,,,0,,,0
+PVT,nmquan; crosschecked against DNSE,2007-12-10,2026-10-28,4704,VND (provider adjustment unverified),prices/PVT.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+QCG,nmquan,2010-08-09,2026-10-28,4046,VND (provider adjustment unverified),prices/QCG.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+REE,nmquan; crosschecked against DNSE,2006-01-03,2026-10-28,5187,VND (provider adjustment unverified),prices/REE.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+ROS,VNDIRECT stock_prices (unadjusted OHLC x1000),2016-09-01,2022-08-31,1500,VND,prices/ROS.csv,True,2017-12-15,2022-08-31,1175,2019-07-19,2022-08-31,783
+SAB,nmquan; crosschecked against DNSE,2016-12-06,2026-10-28,2468,VND (provider adjustment unverified),prices/SAB.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+SBT,nmquan; crosschecked against DNSE,2008-02-25,2026-10-28,4657,VND (provider adjustment unverified),prices/SBT.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+SHB,nmquan; crosschecked against DNSE,2009-04-20,2026-10-28,4373,VND (provider adjustment unverified),prices/SHB.csv,True,2017-12-15,2026-10-28,2203,2021-10-11,2026-10-28,1253
+SIP,nmquan; crosschecked against DNSE,2019-06-06,2026-10-28,1844,VND (provider adjustment unverified),prices/SIP.csv,False,,,0,,,0
+SJS,nmquan; crosschecked against DNSE,2006-07-06,2026-10-28,5063,VND (provider adjustment unverified),prices/SJS.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+SSB,nmquan; crosschecked against DNSE,2021-03-24,2026-10-28,1397,VND (provider adjustment unverified),prices/SSB.csv,True,2021-03-24,2026-10-28,1391,2021-03-24,2026-10-28,1391
+SSI,nmquan; crosschecked against DNSE,2006-12-15,2026-10-28,4938,VND (provider adjustment unverified),prices/SSI.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+STB,nmquan; crosschecked against DNSE,2006-07-12,2026-10-28,5059,VND (provider adjustment unverified),prices/STB.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+TAL,nmquan; crosschecked against DNSE,2024-01-09,2026-10-28,688,VND (provider adjustment unverified),prices/TAL.csv,False,,,0,,,0
+TCB,nmquan; crosschecked against DNSE,2018-06-04,2026-10-28,2100,VND (provider adjustment unverified),prices/TCB.csv,True,2018-06-04,2026-10-28,2094,2019-07-19,2026-10-28,1812
+TCH,nmquan; crosschecked against DNSE,2016-10-05,2026-10-28,2512,VND (provider adjustment unverified),prices/TCH.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+TCX,nmquan; crosschecked against DNSE,2025-10-21,2026-10-28,254,VND (provider adjustment unverified),prices/TCX.csv,True,2025-10-21,2026-10-28,254,2025-10-21,2026-10-28,254
+TPB,nmquan; crosschecked against DNSE,2018-04-19,2026-10-28,2129,VND (provider adjustment unverified),prices/TPB.csv,True,2018-04-19,2026-10-28,2123,2019-07-19,2026-10-28,1812
+VCB,nmquan; crosschecked against DNSE,2009-06-30,2026-10-28,4325,VND (provider adjustment unverified),prices/VCB.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VCG,nmquan; crosschecked against DNSE,2008-09-05,2026-10-28,4525,VND (provider adjustment unverified),prices/VCG.csv,False,,,0,,,0
+VCI,nmquan; crosschecked against DNSE,2017-07-07,2026-10-28,2324,VND (provider adjustment unverified),prices/VCI.csv,False,,,0,,,0
+VCK,nmquan; crosschecked against DNSE,2025-12-16,2026-10-28,214,VND (provider adjustment unverified),prices/VCK.csv,False,,,0,,,0
+VGC,nmquan; crosschecked against DNSE,2015-10-15,2026-10-28,2747,VND (provider adjustment unverified),prices/VGC.csv,False,,,0,,,0
+VHC,nmquan; crosschecked against DNSE,2007-12-24,2026-10-28,4693,VND (provider adjustment unverified),prices/VHC.csv,False,,,0,,,0
+VHM,nmquan; crosschecked against DNSE,2018-05-17,2026-10-28,2112,VND (provider adjustment unverified),prices/VHM.csv,True,2018-05-17,2026-10-28,2106,2019-07-19,2026-10-28,1812
+VIB,nmquan; crosschecked against DNSE,2017-01-09,2026-10-28,2440,VND (provider adjustment unverified),prices/VIB.csv,True,2017-12-15,2026-10-28,2199,2020-11-10,2026-10-28,1481
+VIC,nmquan; crosschecked against DNSE,2007-09-19,2026-10-28,4762,VND (provider adjustment unverified),prices/VIC.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VIX,nmquan; crosschecked against DNSE,2009-12-29,2026-10-28,4191,VND (provider adjustment unverified),prices/VIX.csv,False,,,0,,,0
+VJC,nmquan; crosschecked against DNSE,2017-02-28,2026-10-28,2414,VND (provider adjustment unverified),prices/VJC.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VN100,TradingView HOSE:VN100,2014-01-27,2026-10-28,3179,index points,prices/VN100.csv,False,,,0,,,0
+VN30,nmquan; crosschecked against DNSE,2012-02-06,2026-10-28,3675,index points,prices/VN30.csv,False,,,0,,,0
+VND,nmquan; crosschecked against DNSE,2010-03-30,2026-10-28,4133,VND (provider adjustment unverified),prices/VND.csv,False,,,0,,,0
+VNINDEX,nmquan; crosschecked against DNSE,2006-01-03,2026-10-28,5187,index points,prices/VNINDEX.csv,False,2019-07-19,2026-10-28,1818,,,0
+VNM,nmquan; crosschecked against DNSE,2006-01-19,2026-10-28,5176,VND (provider adjustment unverified),prices/VNM.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VPB,nmquan; crosschecked against DNSE,2017-08-17,2026-10-28,2295,VND (provider adjustment unverified),prices/VPB.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VPI,nmquan; crosschecked against DNSE,2017-11-28,2026-10-28,2218,VND (provider adjustment unverified),prices/VPI.csv,False,,,0,,,0
+VPL,nmquan; crosschecked against DNSE,2025-05-13,2026-10-28,367,VND (provider adjustment unverified),prices/VPL.csv,True,2025-05-13,2026-10-28,367,2025-05-13,2026-10-28,367
+VPX,nmquan; crosschecked against DNSE,2025-12-11,2026-10-28,217,VND (provider adjustment unverified),prices/VPX.csv,False,,,0,,,0
+VRE,nmquan; crosschecked against DNSE,2017-11-06,2026-10-28,2239,VND (provider adjustment unverified),prices/VRE.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VSC,nmquan; crosschecked against DNSE,2008-01-09,2026-10-28,4684,VND (provider adjustment unverified),prices/VSC.csv,False,,,0,,,0
+VSH,nmquan,2006-01-04,2026-10-28,5138,VND (provider adjustment unverified),prices/VSH.csv,True,2017-12-15,2026-10-28,2204,2019-07-19,2026-10-28,1812
+VTP,nmquan; crosschecked against DNSE,2018-11-23,2026-10-28,1970,VND (provider adjustment unverified),prices/VTP.csv,False,,,0,,,0

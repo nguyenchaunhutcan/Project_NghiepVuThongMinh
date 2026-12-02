@@ -1,0 +1,382 @@
+{
+  "horizon_sessions": 60,
+  "mean_annual_macro_f1": 0.30383870645660865,
+  "pooled_macro_f1": 0.3254902020963099,
+  "pooled_majority_baseline_macro_f1": 0.2717975385682094,
+  "test_rows": 1139,
+  "annual_results": [
+    {
+      "year": 2022,
+      "train_rows": 3869,
+      "train_asof": "2021-12-31",
+      "last_train_origin": "2021-10-08",
+      "last_train_label_end": "2021-12-31",
+      "test_start": "2022-01-04",
+      "test_end": "2022-12-30",
+      "test_rows": 249,
+      "macro_f1": 0.24885844748858446,
+      "majority_baseline_macro_f1": 0.23661485319516407,
+      "class_counts": [
+        112,
+        137,
+        0
+      ],
+      "config": {
+        "weight_recipe": "initial_v3_weights",
+        "weights": [
+          0.07723333333333333,
+          0.07723333333333333,
+          0.07723333333333333,
+          0.1923,
+          0.1545,
+          0.1158,
+          0.1116,
+          0.0772,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.0201,
+          0.0196
+        ],
+        "ema_span": 60,
+        "ema_blend": 0.92,
+        "tilt": [
+          1.18,
+          0.94,
+          1.0
+        ],
+        "gates": false
+      },
+      "verification": {
+        "status": "PASS",
+        "sequential_rows": 249,
+        "max_python_onnx_absolute_error": 9.346374152396919e-08,
+        "exact_predicted_class_match": true,
+        "onnxruntime_version": "1.23.2",
+        "sha256": "7d3a213d64d6cda107f7a3525189917177395d258aa33f04c602a80d267f8905"
+      },
+      "confusion_matrix": [
+        [
+          0,
+          46,
+          66
+        ],
+        [
+          0,
+          109,
+          28
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "year": 2023,
+      "train_rows": 4118,
+      "train_asof": "2022-12-30",
+      "last_train_origin": "2022-10-07",
+      "last_train_label_end": "2022-12-30",
+      "test_start": "2023-01-03",
+      "test_end": "2023-12-29",
+      "test_rows": 249,
+      "macro_f1": 0.26922677903070064,
+      "majority_baseline_macro_f1": 0.24102564102564103,
+      "class_counts": [
+        28,
+        141,
+        80
+      ],
+      "config": {
+        "weight_recipe": "broad_features",
+        "weights": [
+          0.049999999999999996,
+          0.049999999999999996,
+          0.049999999999999996,
+          0.35,
+          0.35,
+          0.0,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.025,
+          0.025
+        ],
+        "ema_span": 12,
+        "ema_blend": 0.92,
+        "tilt": [
+          1.18,
+          0.94,
+          1.0
+        ],
+        "gates": false
+      },
+      "verification": {
+        "status": "PASS",
+        "sequential_rows": 249,
+        "max_python_onnx_absolute_error": 1.9104364196165236e-07,
+        "exact_predicted_class_match": true,
+        "onnxruntime_version": "1.23.2",
+        "sha256": "308d7e8f0672c91d0fcbb324192a32d35f598e4531ad6dc2c4dc0eb98c4cddb6"
+      },
+      "confusion_matrix": [
+        [
+          0,
+          8,
+          20
+        ],
+        [
+          0,
+          127,
+          14
+        ],
+        [
+          0,
+          75,
+          5
+        ]
+      ]
+    },
+    {
+      "year": 2024,
+      "train_rows": 4367,
+      "train_asof": "2023-12-29",
+      "last_train_origin": "2023-10-06",
+      "last_train_label_end": "2023-12-29",
+      "test_start": "2024-01-02",
+      "test_end": "2024-12-31",
+      "test_rows": 250,
+      "macro_f1": 0.24484657158426817,
+      "majority_baseline_macro_f1": 0.30977872947894364,
+      "class_counts": [
+        3,
+        217,
+        30
+      ],
+      "config": {
+        "weight_recipe": "initial_v3_weights",
+        "weights": [
+          0.07723333333333333,
+          0.07723333333333333,
+          0.07723333333333333,
+          0.1923,
+          0.1545,
+          0.1158,
+          0.1116,
+          0.0772,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.0201,
+          0.0196
+        ],
+        "ema_span": 1,
+        "ema_blend": 0.0,
+        "tilt": [
+          1.18,
+          0.94,
+          1.0
+        ],
+        "gates": false
+      },
+      "verification": {
+        "status": "PASS",
+        "sequential_rows": 250,
+        "max_python_onnx_absolute_error": 1.1819276607427653e-07,
+        "exact_predicted_class_match": true,
+        "onnxruntime_version": "1.23.2",
+        "sha256": "7807d4279f8365f22927394db29b305e8f586370647b2bb73a285f105f3c72a3"
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          170,
+          26,
+          21
+        ],
+        [
+          11,
+          0,
+          19
+        ]
+      ]
+    },
+    {
+      "year": 2025,
+      "train_rows": 4617,
+      "train_asof": "2024-12-31",
+      "last_train_origin": "2024-10-08",
+      "last_train_label_end": "2024-12-31",
+      "test_start": "2025-01-02",
+      "test_end": "2025-12-31",
+      "test_rows": 249,
+      "macro_f1": 0.4817519302579214,
+      "majority_baseline_macro_f1": 0.2723673792557403,
+      "class_counts": [
+        3,
+        172,
+        74
+      ],
+      "config": {
+        "weight_recipe": "initial_v3_weights",
+        "weights": [
+          0.07723333333333333,
+          0.07723333333333333,
+          0.07723333333333333,
+          0.1923,
+          0.1545,
+          0.1158,
+          0.1116,
+          0.0772,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.0201,
+          0.0196
+        ],
+        "ema_span": 1,
+        "ema_blend": 0.0,
+        "tilt": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gates": false
+      },
+      "verification": {
+        "status": "PASS",
+        "sequential_rows": 249,
+        "max_python_onnx_absolute_error": 1.2379614133806172e-07,
+        "exact_predicted_class_match": true,
+        "onnxruntime_version": "1.23.2",
+        "sha256": "e6192e1030caa257f87fd63efa88ec2f8670cb1761156f19c340ea3a133cfd8a"
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          6,
+          149,
+          17
+        ],
+        [
+          9,
+          26,
+          39
+        ]
+      ]
+    },
+    {
+      "year": 2026,
+      "train_rows": 4866,
+      "train_asof": "2025-12-31",
+      "last_train_origin": "2025-10-08",
+      "last_train_label_end": "2025-12-31",
+      "test_start": "2026-01-05",
+      "test_end": "2026-07-31",
+      "test_rows": 142,
+      "macro_f1": 0.2745098039215686,
+      "majority_baseline_macro_f1": 0.30115830115830117,
+      "class_counts": [
+        22,
+        117,
+        3
+      ],
+      "config": {
+        "weight_recipe": "initial_v3_weights",
+        "weights": [
+          0.07723333333333333,
+          0.07723333333333333,
+          0.07723333333333333,
+          0.1923,
+          0.1545,
+          0.1158,
+          0.1116,
+          0.0772,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.025733333333333334,
+          0.0201,
+          0.0196
+        ],
+        "ema_span": 12,
+        "ema_blend": 0.92,
+        "tilt": [
+          1.18,
+          0.94,
+          1.0
+        ],
+        "gates": false
+      },
+      "verification": {
+        "status": "PASS",
+        "sequential_rows": 142,
+        "max_python_onnx_absolute_error": 7.871808660464552e-08,
+        "exact_predicted_class_match": true,
+        "onnxruntime_version": "1.23.2",
+        "sha256": "a9e7336701569a9f358a1020240a607cd02a9a84e76fbd4b1a689fbd56b0be05"
+      },
+      "confusion_matrix": [
+        [
+          0,
+          20,
+          2
+        ],
+        [
+          0,
+          98,
+          19
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ]
+    }
+  ],
+  "classification_report": {
+    "bear": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 168.0
+    },
+    "sideway": {
+      "precision": 0.7409024745269287,
+      "recall": 0.6492346938775511,
+      "f1-score": 0.6920462270564242,
+      "support": 784.0
+    },
+    "bull": {
+      "precision": 0.24609375,
+      "recall": 0.33689839572192515,
+      "f1-score": 0.28442437923250563,
+      "support": 187.0
+    },
+    "accuracy": 0.5021949078138718,
+    "macro avg": {
+      "precision": 0.32899874150897623,
+      "recall": 0.3287110298664921,
+      "f1-score": 0.3254902020963099,
+      "support": 1139.0
+    },
+    "weighted avg": {
+      "precision": 0.5503837324662968,
+      "recall": 0.5021949078138718,
+      "f1-score": 0.5230479376020325,
+      "support": 1139.0
+    }
+  }
+}

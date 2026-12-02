@@ -1,0 +1,14 @@
+{
+  "raw_D2_macro_f1": 0.2890037834649634,
+  "stable_D2_macro_f1": 0.32777506995887834,
+  "removed_columns": [
+    "stocks_observed_count",
+    "stocks_return_count",
+    "stocks_cap_return_count",
+    "stocks_index_cap_coverage_lag1",
+    "stocks_top1_subset_share",
+    "stocks_top5_subset_share",
+    "stocks_cap_count"
+  ],
+  "controlled": "same LightGBM parameters, refit dates, labels and train eligibility; no smoothing/tilt"
+}

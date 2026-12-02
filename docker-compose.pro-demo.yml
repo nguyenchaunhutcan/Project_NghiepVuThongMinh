@@ -1,0 +1,6 @@
+# Optional simulated subscription flows only. No real payment provider exists.
+# docker compose -f docker-compose.yml -f docker-compose.pro-demo.yml up -d --build backend frontend
+services:
+  backend:
+    environment:
+      BILLING_DEMO_ENABLED: "true"

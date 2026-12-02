@@ -1,0 +1,230 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Báo cáo giải thích Rate limit VNxCapital — 27/10/2026</title><style>@page{size:A4;margin:18mm 16mm 19mm}*{box-sizing:border-box}body{font:14px/1.8 Arial,"DejaVu Sans",sans-serif;color:#182d3e;max-width:960px;margin:40px auto;padding:0 28px}h1{font-size:30px;line-height:1.35;color:#075e4d;border-bottom:3px solid #059669;padding-bottom:18px}h2{font-size:22px;color:#075e4d;margin-top:36px;line-height:1.45}h3{font-size:17px;margin-top:25px}p,li{overflow-wrap:anywhere}a{color:#087961;text-underline-offset:3px}pre{background:#f1f5f4;border:1px solid #dce7e2;padding:14px 16px;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.65 "DejaVu Sans Mono",monospace}code{font-family:"DejaVu Sans Mono",monospace;font-size:.9em}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}th,td{border:1px solid #dce7e2;padding:9px 11px;text-align:left;vertical-align:top}th{background:#edf6f1;color:#075e4d}strong{font-weight:700}hr{border:0;border-top:1px solid #dce7e2}@media print{body{margin:0;padding:0;max-width:none;font-size:10pt;line-height:1.65}h1{font-size:21pt}h2{font-size:15pt}h3{font-size:12pt}table{font-size:9pt}pre{font-size:8pt}h1,h2,h3{break-after:avoid}tr,pre{break-inside:avoid}thead{display:table-header-group}a{text-decoration:none}}</style></head><body><main><h1>Báo cáo giải thích triển khai rate limit VNxCapital</h1>
+<p><strong>Ngày lập:</strong> 27/10/2026 · <strong>Đối tượng:</strong> người phát triển và vận hành website</p>
+<p><strong>Kết luận:</strong> bản cũ không bị hỏng toàn bộ chức năng rate limit. Nó đã chặn được một số endpoint nhưng thiếu điểm kiểm soát chung. Bản mới đặt giới hạn ở Nginx cho request đến máy chủ, thêm filter Bucket4j cho API và dùng PostgreSQL để giữ quota AI theo tài khoản.</p>
+<h2>1. Vì sao code cũ chưa chặn được toàn hệ thống?</h2>
+<h3>1.1. Kiểm tra được gọi thủ công trong vài controller</h3>
+<p>Trước thay đổi, backend gọi các hàm tương ứng với từng chức năng:</p>
+<pre><code class="language-java">// Đăng nhập
+limits.login(usernameOrEmail, clientIp);
+
+// Đăng ký
+limits.register(clientIp);
+
+// Cố vấn AI
+limits.beginChat(userId);
+</code></pre>
+<p>Những hàm này có tác dụng ở nơi được gọi. Nhưng một request lấy lịch sử danh mục, tối ưu danh mục hay dự báo không tự động đi qua chúng. Chỉ tạo bean <code>RequestRateLimiter</code> không làm Spring tự áp dụng nó cho mọi API.</p>
+<p>Có thể hình dung bản cũ như sau:</p>
+<pre><code class="language-text">Đăng nhập  → kiểm tra hạn mức → xử lý
+Đăng ký    → kiểm tra hạn mức → xử lý
+AI         → kiểm tra hạn mức → xử lý
+Lịch sử    ──────────────────→ xử lý
+Tối ưu     ──────────────────→ xử lý
+</code></pre>
+<p><strong>Nguyên nhân chính: thiếu bộ chặn chung trên đường đi của API</strong>, không phải Spring không hỗ trợ rate limit hoặc hàm kiểm tra luôn trả kết quả sai.</p>
+<p>Mã liên quan vẫn còn trong <a href="../backend/src/main/java/com/equifolio/auth/RequestRateLimiter.java">RequestRateLimiter.java</a>. Các kiểm tra đăng nhập, đăng ký và lớp chặn AI cũ được giữ lại.</p>
+<h3>1.2. Nginx chỉ áp dụng giới hạn riêng cho báo giá</h3>
+<p>Trích yếu cấu hình cũ, bỏ các dòng proxy/header không liên quan:</p>
+<pre><code class="language-nginx">limit_req_zone $binary_remote_addr zone=quote_client:10m rate=5r/s;
+
+location = /api/v1/market/quote {
+    limit_req zone=quote_client burst=10 nodelay;
+    proxy_pass http://backend:8080;
+}
+
+location /api/ {
+    proxy_pass http://backend:8080/api/;
+}
+</code></pre>
+<p><code>limit_req_zone</code> khai báo vùng bộ nhớ và tốc độ. <code>limit_req</code> mới áp dụng vùng đó vào request. Tên zone có chữ “api” hay “global” cũng không tự làm nó bao phủ cả website.</p>
+<p>Trong cấu hình cũ, chỉ <code>/api/v1/market/quote</code> có các directive áp dụng giới hạn. Khối <code>/api/</code> và các trang/file tĩnh không có lớp giới hạn chung tại Nginx.</p>
+<p>Đã lưu bản cấu hình lấy trực tiếp từ image trước thay đổi tại <a href="security/nginx-before-global-rate-2026-10-27.conf">nginx-before-global-rate-2026-10-27.conf</a>. Cách khai báo và áp dụng zone được mô tả trong <a href="https://nginx.org/en/docs/http/ngx_http_limit_req_module.html">tài liệu Nginx</a>.</p>
+<h3>1.3. IP trước đó có thể là IP Cloudflare</h3>
+<p>Backend đã chỉ tin header từ proxy nội bộ được cấu hình. Tuy nhiên, Nginx trước đó chưa khôi phục đầy đủ IP khách từ Cloudflare trước khi gán <code>X-Real-IP</code>.</p>
+<p>Khi đó nhiều người dùng có thể bị tính vào IP của cùng một máy chủ proxy. Hậu quả là đếm sai hoặc chặn nhầm nhóm người dùng. Đây là vấn đề nhận diện khóa giới hạn; nó không phải nguyên nhân làm mọi endpoint hoàn toàn mất rate limit.</p>
+<h3>1.4. Quota AI cũ ở RAM và chưa phân biệt Free/Pro</h3>
+<p><code>RequestRateLimiter</code> cũ dùng <code>Map</code> trong bộ nhớ, với cửa sổ đếm và số cuộc gọi đang hoạt động. Trước đợt này cấu hình AI mặc định là 12 lượt/phút và 200 lượt/24 giờ, chưa có quota Free 20 lượt/ngày riêng.</p>
+<p>Khi backend restart, Map được tạo lại nên số lượt trong bộ nhớ mất. Nếu triển khai nhiều backend, mỗi instance có Map riêng. Bộ đếm trong RAM vẫn có ích để chặn nhanh tại một instance, nhưng không đủ làm quota sử dụng AI bền vững theo tài khoản.</p>
+<h2>2. Bản mới đặt các chốt chặn ở đâu?</h2>
+<pre><code class="language-text">Trình duyệt / client
+        ↓
+Nginx: kiểm tra IP, tốc độ và số kết nối
+        ↓ nếu được phép
+Spring Security: CORS, CSRF, xác thực JWT
+        ↓ nếu chưa bị từ chối sớm
+ApiRateLimitFilter: bucket IP / user / nhóm API
+        ↓ nếu còn token
+Controller và service nghiệp vụ
+        ↓ riêng endpoint chat AI
+Giới hạn AI đang chạy + quota PostgreSQL
+        ↓ nếu còn lượt
+Gọi dịch vụ AI
+</code></pre>
+<p>Request hết hạn mức dừng tại lớp phát hiện, trả HTTP <strong>429 Too Many Requests</strong>. Nó không tiếp tục tới phần công việc phía sau lớp đó.</p>
+<p>Các phản hồi có ý nghĩa khác nhau:</p>
+<table><thead><tr><th>Mã</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>401</td><td>Chưa đăng nhập hoặc phiên không hợp lệ</td></tr><tr><td>403</td><td>Không đủ quyền hoặc yêu cầu không qua bảo vệ CSRF</td></tr><tr><td>429</td><td>Đã chạm giới hạn request/lượt sử dụng</td></tr></tbody></table>
+<p>Đăng nhập hợp lệ không đồng nghĩa được gọi vô hạn. Request đã xác thực vẫn chịu bucket tài khoản và quota tương ứng.</p>
+<h2>3. Nginx bảo vệ phần nào?</h2>
+<p>Nginx là lớp ngoài, có thể từ chối trước khi Spring phải xử lý nghiệp vụ. Trang HTML, ảnh, CSS và JavaScript cũng đi qua lớp này khi được phục vụ từ origin.</p>
+<table><thead><tr><th>Phạm vi</th><th style="text-align:right">Tốc độ trên IP</th><th style="text-align:right">Burst</th><th style="text-align:right">Tốc độ tổng</th></tr></thead><tbody><tr><td>Mọi request</td><td style="text-align:right">30 request/giây</td><td style="text-align:right">120</td><td style="text-align:right">200 request/giây, burst 400</td></tr><tr><td>Mọi <code>/api/</code></td><td style="text-align:right">10 request/giây</td><td style="text-align:right">40</td><td style="text-align:right">80 request/giây, burst 160</td></tr><tr><td>Tối ưu, research, dự báo, admin, lịch sử</td><td style="text-align:right">2 request/giây</td><td style="text-align:right">8</td><td style="text-align:right">10 request/giây, burst 20</td></tr><tr><td>Báo giá <code>/market/quote</code></td><td style="text-align:right">5 request/giây</td><td style="text-align:right">10</td><td style="text-align:right">20 request/giây, burst 20</td></tr></tbody></table>
+<p>Giới hạn kết nối đang áp dụng là 40/IP chung, 20/IP với API và 8/IP với báo giá. Các giới hạn nhóm được áp dụng đồng thời với lớp ngoài.</p>
+<h3>3.1. Không chỉ khai báo zone mà áp dụng ngay ở server</h3>
+<pre><code class="language-nginx"># Khai báo
+limit_req_zone $binary_remote_addr zone=edge_client:10m rate=30r/s;
+limit_req_zone $server_name zone=edge_global:1m rate=200r/s;
+
+server {
+    # Áp dụng chung
+    limit_req zone=edge_client burst=120 nodelay;
+    limit_req zone=edge_global burst=400 nodelay;
+}
+</code></pre>
+<p>Nginx sử dụng <strong>leaky bucket</strong>. Các tham số <code>burst</code> và <code>nodelay</code> cho phép đợt request ngắn trong giới hạn, phù hợp lúc trình duyệt tải nhiều file cùng lúc; vượt khả năng cho phép thì từ chối. Đây không phải thuật toán Bucket4j của Java. <a href="https://nginx.org/en/docs/http/ngx_http_limit_req_module.html">Nguồn: Nginx</a>.</p>
+<h3>3.2. Xử lý đúng cơ chế kế thừa</h3>
+<p>Nếu một location tự khai báo <code>limit_req</code>, Nginx không tự cộng danh sách đó với các <code>limit_req</code> ở cấp trên. Vì vậy các location API lặp lại các lớp ngoài qua file include:</p>
+<pre><code class="language-nginx"># rate-limit-api.conf
+limit_req zone=edge_client burst=120 nodelay;
+limit_req zone=edge_global burst=400 nodelay;
+limit_req zone=api_client burst=40 nodelay;
+limit_req zone=api_global burst=160 nodelay;
+</code></pre>
+<p>Nhờ vậy location báo giá hoặc tác vụ nặng không vô tình làm mất lớp giới hạn chung khi thêm giới hạn riêng. Quy tắc kế thừa này được nêu trong <a href="https://nginx.org/en/docs/http/ngx_http_limit_req_module.html#limit_req">tài liệu directive limit_req</a>.</p>
+<h3>3.3. Đường dẫn chuyển hướng cũng được tính</h3>
+<p>Lệnh <code>return 308</code> trực tiếp có thể hoàn thành request ở giai đoạn rewrite, trước giai đoạn áp dụng rate limit. Bản mới cho request đi qua kiểm tra giới hạn rồi mới chuyển sang named location để trả redirect:</p>
+<pre><code class="language-nginx">location = /index.html {
+    try_files /__redirect_index_never_exists__ @home_redirect;
+}
+location @home_redirect {
+    return 308 /;
+}
+</code></pre>
+<p>Đường dẫn kiểm tra file là tên nội bộ cố định, không phải file cần tạo. Phép thử thực tế đã chứng minh <code>/index.html</code> chuyển từ 308 sang 429 khi dồn request.</p>
+<p>Các file chính: <a href="../frontend/nginx.conf">nginx.conf</a>, <a href="../frontend/rate-limit-api.conf">rate-limit-api.conf</a>, <a href="../frontend/api-proxy.conf">api-proxy.conf</a>.</p>
+<h2>4. Bucket4j chặn chung API trong Spring như thế nào?</h2>
+<h3>4.1. Đăng ký một filter trên chuỗi bảo vệ</h3>
+<p>Trong <code>SecurityConfig</code>:</p>
+<pre><code class="language-java">http.addFilterBefore(jwtAuthenticationFilter,
+        UsernamePasswordAuthenticationFilter.class);
+
+http.addFilterAfter(
+        new ApiRateLimitFilter(limits, buckets, json),
+        JwtAuthenticationFilter.class);
+</code></pre>
+<p>Đặt filter sau JWT giúp lấy user ID đã được server xác thực. API khách chưa đăng nhập vẫn được tính theo IP. CORS/CSRF có thể từ chối sớm hơn filter này; các request đó vẫn chịu lớp Nginx phía ngoài.</p>
+<p>Filter chỉ bỏ qua URI không thuộc <code>/api/</code>. Không cần thêm lời gọi kiểm tra vào từng controller. API mới cũng đi qua filter nếu dùng chuỗi bảo vệ hiện tại.</p>
+<p>Trích yếu luồng xử lý:</p>
+<pre><code class="language-java">try {
+    buckets.check(clientIp, authenticatedUserId, method, path);
+} catch (RateLimitExceededException error) {
+    response.setStatus(429);
+    response.setHeader(&quot;Retry-After&quot;, retrySeconds);
+    // Ghi thông báo JSON
+    return; // Dừng; không gọi controller
+}
+chain.doFilter(request, response);
+</code></pre>
+<p>Xem <a href="../backend/src/main/java/com/equifolio/auth/ApiRateLimitFilter.java">ApiRateLimitFilter.java</a> và <a href="../backend/src/main/java/com/equifolio/auth/SecurityConfig.java">SecurityConfig.java</a>.</p>
+<h3>4.2. Token bucket là gì?</h3>
+<p>Một bucket có hai thông số:</p>
+<ul>
+<li><strong>Capacity:</strong> chứa tối đa bao nhiêu token, quyết định khả năng chịu một đợt gọi nhanh.</li>
+<li><strong>Refill:</strong> tốc độ nạp lại token theo thời gian.</li>
+</ul>
+<p>Một request lấy một token từ mỗi bucket cần áp dụng. Thiếu token ở bất kỳ lớp nào thì request bị từ chối. <a href="https://github.com/bucket4j/bucket4j">Bucket4j</a> là thư viện Java thực hiện thuật toán token bucket.</p>
+<p>Cấu hình tài khoản hiện tại:</p>
+<pre><code class="language-java">Bucket.builder()
+    .addLimit(limit -&gt; limit
+        .capacity(60)
+        .refillGreedy(240, Duration.ofMinutes(1)))
+    .build();
+</code></pre>
+<p>Ví dụ bắt đầu có 60 token. Nếu gửi dồn mà không chờ đủ thời gian nạp lại, bucket hết thì request kế tiếp bị chặn. Sau 1 giây có thêm khoảng 4 token, nhưng tổng token đang giữ không vượt 60.</p>
+<p><strong>240 token/phút là tốc độ nạp, không phải giới hạn tuyệt đối 240 request trong mọi cửa sổ 60 giây.</strong> Vì còn token ban đầu, bucket này có thể cho phép khoảng 300 request trong 60 giây đầu nếu chỉ xét riêng nó. Các lớp khác vẫn có thể chặn sớm hơn. Hạn mức AI 5/60 giây dùng cơ chế riêng chặt hơn ở phần 5.</p>
+<h3>4.3. Các bucket đang áp dụng</h3>
+<table><thead><tr><th>Khóa</th><th style="text-align:right">Tốc độ nạp</th><th style="text-align:right">Dung lượng</th></tr></thead><tbody><tr><td>IP</td><td style="text-align:right">600/phút</td><td style="text-align:right">120</td></tr><tr><td>Tài khoản</td><td style="text-align:right">240/phút</td><td style="text-align:right">60</td></tr><tr><td>Nhóm tác vụ nặng / tài khoản hoặc IP khách</td><td style="text-align:right">30/phút</td><td style="text-align:right">10</td></tr><tr><td>Nhóm thao tác ghi / tài khoản hoặc IP khách</td><td style="text-align:right">60/phút</td><td style="text-align:right">15</td></tr></tbody></table>
+<p>Khóa lấy từ IP đã kiểm tra hoặc user ID trong security context. Client không được tự chọn user ID để tạo bucket mới. Đổi IP vẫn chịu cùng bucket tài khoản. Các endpoint nặng dùng chung ngân sách nhóm; đổi từ tối ưu sang dự báo không tạo lại toàn bộ hạn mức nhóm đó.</p>
+<p>Hàm kiểm tra được đồng bộ hóa khi thao tác Map. Mỗi instance giữ tối đa 20.000 key, xóa key không sử dụng sau 15 phút. Không dùng URL tùy ý làm key nên đổi query string liên tục không tự tạo bucket mới.</p>
+<p>Xem <a href="../backend/src/main/java/com/equifolio/auth/ApiTokenBuckets.java">ApiTokenBuckets.java</a>. Các tham số chung nằm ở <a href="../backend/src/main/resources/application.yml">application.yml</a>, phần <code>app.security.api-*</code>.</p>
+<h2>5. Vì sao quota AI cần PostgreSQL?</h2>
+<p>Bucket tạm phù hợp để hạn chế tải nhanh. Quota sử dụng AI cần gắn với tài khoản và giữ qua restart, nên bản mới lưu thêm trạng thái vào database.</p>
+<table><thead><tr><th>Chính sách</th><th>Cách áp dụng</th></tr></thead><tbody><tr><td>Mọi gói</td><td>Tối đa 5 lượt trong bất kỳ 60 giây liên tiếp</td></tr><tr><td>Free</td><td>20 lượt/ngày</td></tr><tr><td>Pro</td><td>200 lượt/ngày</td></tr><tr><td>Ngày sử dụng</td><td>Theo UTC+7; bắt đầu ngày mới lúc 00:00</td></tr><tr><td>Gói tài khoản</td><td>Đọc từ SubscriptionService phía server</td></tr></tbody></table>
+<h3>5.1. Bảng lưu những gì?</h3>
+<pre><code class="language-sql">CREATE TABLE ai_usage_limits (
+    user_id BIGINT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+    usage_day DATE NOT NULL,
+    day_count INTEGER NOT NULL DEFAULT 0 CHECK(day_count &gt;= 0),
+    recent_calls VARCHAR(128) NOT NULL DEFAULT &#x27;&#x27;
+);
+</code></pre>
+<p><code>recent_calls</code> chứa các mốc thời gian gọi gần đây, không chứa câu hỏi hoặc câu trả lời AI. Bảng được tạo bằng <a href="../backend/src/main/resources/db/migration/V22__persistent_ai_usage_limits.sql">migration V22</a>.</p>
+<h3>5.2. Một yêu cầu chat được kiểm tra thế nào?</h3>
+<ol>
+<li>Xác định tài khoản đang đăng nhập và gói hiện tại từ server.</li>
+<li>Bắt đầu transaction, tạo hàng quota nếu chưa có.</li>
+<li>Đọc hàng của tài khoản bằng <code>SELECT ... FOR UPDATE</code>.</li>
+<li>Nếu <code>usage_day</code> khác hôm nay, xem số lượt ngày mới là 0.</li>
+<li>Nếu đã hết 20 hoặc 200 lượt, trả 429 với thời gian còn lại tới ngày mới.</li>
+<li>Bỏ các mốc gọi đã ra ngoài 60 giây gần nhất; nếu vẫn có 5 mốc thì trả 429.</li>
+<li>Nếu được phép, thêm mốc hiện tại, tăng lượt ngày và lưu lại.</li>
+<li>Commit quota rồi mới gọi phần xử lý AI.</li>
+</ol>
+<p>Không cần cron chạy lúc nửa đêm. Hạn mức ngày được tính lại khi có request tiếp theo. Danh sách mốc 60 giây vẫn được kiểm tra độc lập nên qua 00:00 không tạo quyền gọi thêm ngay khi vừa dùng đủ 5 lượt.</p>
+<h3>5.3. Nhiều request cùng lúc có vượt quota không?</h3>
+<p>Nếu chỉ đọc số lượt rồi ghi lại mà không khóa, hai request có thể cùng thấy còn một lượt và cùng được chấp nhận.</p>
+<p>Bản mới dùng transaction và khóa hàng:</p>
+<pre><code class="language-sql">SELECT usage_day, day_count, recent_calls
+FROM ai_usage_limits
+WHERE user_id = ?
+FOR UPDATE;
+</code></pre>
+<p>Request giữ khóa được kiểm tra và cập nhật trước; request cùng tài khoản còn lại phải chờ rồi đọc trạng thái mới. Trong kiểm tra PostgreSQL thực tế, 8 request đồng thời chỉ có 5 được chấp nhận, 3 bị từ chối.</p>
+<h3>5.4. Chặn trước hay sau khi gọi AI?</h3>
+<pre><code class="language-java">limits.beginChat(userId);
+try {
+    usage.consume(userId); // Kiểm tra/lưu quota trước
+    return copilotService.processMessage(...);
+} finally {
+    limits.endChat(userId);
+}
+</code></pre>
+<p>Quota không đạt thì không gọi tiếp <code>processMessage</code>. <code>finally</code> giải phóng suất xử lý đồng thời kể cả khi quota hoặc dịch vụ AI báo lỗi.</p>
+<p>Lượt đã được chấp nhận để xử lý vẫn tính quota nếu dịch vụ AI phía sau thất bại. Request bị quota PostgreSQL từ chối không tăng <code>day_count</code>. Đây là hạn mức lượt gọi, không phải chỉ đếm câu trả lời thành công.</p>
+<p>Xem <a href="../backend/src/main/java/com/equifolio/copilot/AiUsageLimiter.java">AiUsageLimiter.java</a> và <a href="../backend/src/main/java/com/equifolio/copilot/CopilotController.java">CopilotController.java</a>.</p>
+<h2>6. IP qua Cloudflare được sửa thế nào?</h2>
+<pre><code class="language-nginx"># Các dải IP Cloudflare chính thức được khai báo riêng
+set_real_ip_from ...;
+real_ip_header CF-Connecting-IP;
+real_ip_recursive off;
+</code></pre>
+<p>Nginx chỉ dùng header để thay địa chỉ client khi bên kết nối thuộc danh sách tin cậy. Với kết nối trực tiếp không thuộc danh sách, tự gửi <code>CF-Connecting-IP</code> không làm đổi danh tính IP. Nginx tiếp tục ghi đè <code>X-Real-IP</code> trước khi gửi tới backend.</p>
+<p>Không cấu hình tin cậy <code>0.0.0.0/0</code> và không tin mọi <code>X-Forwarded-For</code> do người gọi gửi. Cách thiết lập nguồn tin cậy được mô tả trong <a href="https://nginx.org/en/docs/http/ngx_http_realip_module.html">tài liệu Nginx realip</a>.</p>
+<p>Danh sách hiện tại ở <a href="../frontend/cloudflare-realip.conf">cloudflare-realip.conf</a>, lấy từ nguồn chính thức ngày 27/10/2026. Có <a href="../ops/update_cloudflare_realip.py">helper cập nhật</a>; cập nhật file nguồn xong vẫn cần review và triển khai cấu hình mới.</p>
+<h2>7. Bằng chứng cho thấy bản mới thực sự chặn</h2>
+<h3>7.1. Thử tải trên container preview</h3>
+<p>Các nhóm được thử riêng, mỗi nhóm khởi động lại preview để không dùng chung dư lượng giới hạn của nhóm trước. Đây là request tuần tự gửi rất nhanh, không phải đo sức tải tối đa của production.</p>
+<table><thead><tr><th>Đường dẫn</th><th style="text-align:right">Tổng request</th><th style="text-align:right">Chưa bị chặn</th><th style="text-align:right">HTTP 429</th></tr></thead><tbody><tr><td><code>/</code></td><td style="text-align:right">220</td><td style="text-align:right">123 trả 200</td><td style="text-align:right">97</td></tr><tr><td>File JavaScript</td><td style="text-align:right">220</td><td style="text-align:right">123 trả 200</td><td style="text-align:right">97</td></tr><tr><td><code>/index.html</code></td><td style="text-align:right">220</td><td style="text-align:right">123 trả 308</td><td style="text-align:right">97</td></tr><tr><td>API không tồn tại, chưa đăng nhập</td><td style="text-align:right">85</td><td style="text-align:right">42 trả 401</td><td style="text-align:right">43</td></tr><tr><td><code>/api/v1/research/models</code>, chưa đăng nhập</td><td style="text-align:right">25</td><td style="text-align:right">9 trả 401</td><td style="text-align:right">16</td></tr></tbody></table>
+<p>Tất cả 429 tại lớp này có <code>Retry-After: 5</code>. Số request được chấp nhận không nhất thiết bằng đúng burst do vẫn có tốc độ xử lý/nạp lại trong thời gian thử. Thay đổi liên tục header IP giả vẫn không lách được giới hạn.</p>
+<p>Nguồn số liệu: <a href="security/rate-limit-edge-2026-10-27.json">rate-limit-edge-2026-10-27.json</a>.</p>
+<h3>7.2. 22 kiểm tra backend/quota đều qua</h3>
+<table><thead><tr><th>Nhóm kiểm tra</th><th style="text-align:right">Số lượng</th></tr></thead><tbody><tr><td>Token bucket: nạp lại, đổi IP, nhóm nặng, thao tác ghi</td><td style="text-align:right">3</td></tr><tr><td>Filter chặn trước handler, trả 429 và Retry-After</td><td style="text-align:right">1</td></tr><tr><td>Bảo vệ trình duyệt, đăng nhập, proxy header</td><td style="text-align:right">4</td></tr><tr><td>Quyền truy cập các route</td><td style="text-align:right">5</td></tr><tr><td>Luồng CSRF</td><td style="text-align:right">2</td></tr><tr><td>Xử lý lỗi và Retry-After</td><td style="text-align:right">3</td></tr><tr><td>Quota AI trên PostgreSQL thực</td><td style="text-align:right">4</td></tr><tr><td><strong>Tổng</strong></td><td style="text-align:right"><strong>22</strong></td></tr></tbody></table>
+<p>Bốn kiểm tra database xác minh: lượt thứ 6 bị chặn; Free hết 20 lượt vẫn bị chặn khi khởi tạo lại limiter; đổi ngày không xóa giới hạn 60 giây; 8 request đồng thời chỉ chấp nhận 5. Việc đổi Pro/Free cũng không xóa lượt đã dùng.</p>
+<p>Test quyền truy cập dùng mock bucket để không bị ngân sách request của chính bộ test che lấp kết quả 401/403/404. Hành vi limiter thật được kiểm tra riêng bằng test bucket/filter, test PostgreSQL và Nginx preview. Không dùng kết quả test quyền truy cập để tự nhận đã kiểm tra mọi lớp limiter trong cùng một request end-to-end.</p>
+<p>Nguồn: <a href="security/rate-limit-tests-2026-10-27.json">rate-limit-tests-2026-10-27.json</a>. Không gửi câu hỏi AI thật, không tạo tài khoản hoặc giao dịch thật để thử hạn mức.</p>
+<h3>7.3. Sau triển khai</h3>
+<p>Trang chủ, HTML ứng dụng và API công khai trả 200. <code>/auth/me</code> không có cookie trả 401 như thiết kế. API qua tên miền công khai trả 200 và <code>nginx -t</code> hợp lệ. Không thử dồn request trên production đang phục vụ người dùng.</p>
+<p>Image đang chạy đã đối chiếu khi lập báo cáo:</p>
+<pre><code class="language-text">Backend:  equifolio-backend:global-rate-20261027
+Frontend: equifolio-global-rate-frontend:20261027
+</code></pre>
+<h2>8. Những giới hạn cần hiểu đúng</h2>
+<ul>
+<li><strong>Bucket API chung vẫn ở RAM theo instance.</strong> Nó reset khi backend restart. Quota AI PostgreSQL mới là phần được lưu bền vững; không nên nói mọi bộ đếm đều bền vững hoặc đã dùng Redis.</li>
+<li><strong>Lớp AI cũ vẫn tồn tại:</strong> 2 cuộc gọi đồng thời/backend, 5/phút và 200/24 giờ trong RAM. Lớp PostgreSQL là giới hạn bổ sung. Vì còn cửa sổ 24 giờ cũ, Pro có thể bị chặn trước mức 200 của ngày mới ngay sau ranh giới ngày.</li>
+<li><strong>Giới hạn Nginx áp dụng tại origin.</strong> Báo cáo không khẳng định đã cấu hình rule rate limit trong tài khoản Cloudflare. File được CDN trả thẳng từ cache không đi tới origin.</li>
+<li><strong>Không phải mọi request đều tới đủ mọi lớp.</strong> Request đã bị Nginx, CORS hoặc CSRF từ chối sẽ dừng sớm. Điều quan trọng là nó không đi tiếp vào nghiệp vụ mà không qua lớp bảo vệ phù hợp.</li>
+<li><strong>Không sửa cơ chế tài chính để thực hiện rate limit.</strong> Không đổi JWT secret, công thức danh mục, model, trạng thái Pro giả lập hoặc các giao dịch của người dùng.</li>
+</ul>
+<h2>9. Có phải đã thêm Spring Cloud Gateway không?</h2>
+<p><strong>Chưa thêm Gateway riêng.</strong> Ứng dụng hiện là Spring Boot MVC với một backend sau Nginx. Cơ chế đang triển khai là filter chung của Spring Security kết hợp Bucket4j và quota JDBC/PostgreSQL.</p>
+<p>Spring Cloud Gateway có <code>RequestRateLimiter</code> riêng, có thể dùng cơ chế token bucket và kho chia sẻ như Redis. Đó là một lựa chọn khác khi kiến trúc cần gateway; không phải dependency tự xuất hiện trong Spring MVC khi chỉ đặt tên class là <code>RequestRateLimiter</code>. <a href="https://docs.spring.io/spring-cloud-gateway/reference/spring-cloud-gateway-server-webflux/gatewayfilter-factories/requestratelimiter-factory.html">Tài liệu Spring Cloud Gateway</a>.</p>
+<p><strong>Điểm khác biệt quyết định:</strong> trước đây controller nào nhớ gọi hàm kiểm tra thì mới được chặn; hiện nay Nginx bảo vệ request tới máy chủ, filter buộc API đi qua chính sách chung, còn quota AI được kiểm tra nguyên tử theo tài khoản trước khi gọi dịch vụ AI.</p></main></body></html>

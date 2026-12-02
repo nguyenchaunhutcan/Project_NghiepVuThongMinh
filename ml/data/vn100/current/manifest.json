@@ -1,0 +1,2887 @@
+{
+  "schema_version": 1,
+  "state": "COMPLETE",
+  "requested_start": "2006-01-01",
+  "requested_end": "2026-10-27",
+  "catalogue_sha256": "ecbf086b6ca6b6737afe04ef64f76e178ba6c012c8f6661689e4a05d4854f361",
+  "membership": {
+    "universe": "VN100",
+    "as_of": "2026-10-26",
+    "effective_from": null,
+    "verification": "PROVIDER_REPORTED",
+    "source_url": "https://www.iwinstock.com/index/vn100/",
+    "source_sha256": "35da11c17d0ea41f33e79d96b942883ff559cd95019298b0d35767083f7b0c00",
+    "notes": [
+      "Provider-reported membership snapshot, not independently certified official HOSE constituent history",
+      "HOSE original notice download timed out; effective date not inferred",
+      "50 visible symbols on HODL VN100 agree; IPAAM ETF basket is a subset, not a complete index constituent list",
+      "Fixed current membership is subject to survivorship bias in backtests"
+    ],
+    "members": [
+      {
+        "ticker": "ACB",
+        "name": "Ngân hàng Thương mại Cổ phần Á Châu"
+      },
+      {
+        "ticker": "ANV",
+        "name": "Công ty Cổ phần Nam Việt"
+      },
+      {
+        "ticker": "BAF",
+        "name": "Công ty Cổ phần Nông nghiệp BAF Việt Nam"
+      },
+      {
+        "ticker": "BCM",
+        "name": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP"
+      },
+      {
+        "ticker": "BID",
+        "name": "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam"
+      },
+      {
+        "ticker": "BMP",
+        "name": "Công ty Cổ phần Nhựa Bình Minh"
+      },
+      {
+        "ticker": "BSI",
+        "name": "Công ty Cổ phần Chứng khoán BIDV"
+      },
+      {
+        "ticker": "BSR",
+        "name": "Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam"
+      },
+      {
+        "ticker": "BVH",
+        "name": "Tập đoàn Bảo Việt"
+      },
+      {
+        "ticker": "BWE",
+        "name": "Công ty Cổ phần - Tổng công ty Nước - Môi trường Bình Dương"
+      },
+      {
+        "ticker": "CII",
+        "name": "Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh"
+      },
+      {
+        "ticker": "CMG",
+        "name": "Công ty Cổ phần Tập đoàn Công nghệ CMC"
+      },
+      {
+        "ticker": "CTD",
+        "name": "Công ty Cổ phần Xây dựng Coteccons"
+      },
+      {
+        "ticker": "CTG",
+        "name": "Ngân hàng Thương mại Cổ phần Công thương Việt Nam"
+      },
+      {
+        "ticker": "CTR",
+        "name": "Tổng Công ty Cổ phần Công trình Viettel"
+      },
+      {
+        "ticker": "CTS",
+        "name": "Công ty Cổ phần Chứng khoán Vietinbank"
+      },
+      {
+        "ticker": "DBC",
+        "name": "Công ty Cổ phần Tập đoàn Dabaco Việt Nam"
+      },
+      {
+        "ticker": "DCM",
+        "name": "Công ty Cổ phần - Tổng Công ty Phân bón Dầu Khí Cà Mau"
+      },
+      {
+        "ticker": "DGW",
+        "name": "Công ty Cổ phần Thế Giới Số"
+      },
+      {
+        "ticker": "DIG",
+        "name": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng"
+      },
+      {
+        "ticker": "DPM",
+        "name": "Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần"
+      },
+      {
+        "ticker": "DSE",
+        "name": "Công ty Cổ phần Chứng khoán DNSE"
+      },
+      {
+        "ticker": "DXG",
+        "name": "Công ty Cổ phần Bluemarq Group"
+      },
+      {
+        "ticker": "EIB",
+        "name": "Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam"
+      },
+      {
+        "ticker": "EVF",
+        "name": "Công ty Tài chính Tổng hợp Cổ phần Điện Lực"
+      },
+      {
+        "ticker": "FPT",
+        "name": "Công ty Cổ phần FPT"
+      },
+      {
+        "ticker": "FRT",
+        "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT"
+      },
+      {
+        "ticker": "FTS",
+        "name": "Công ty Cổ phần Chứng khoán FPT"
+      },
+      {
+        "ticker": "GAS",
+        "name": "Tổng Công ty Khí Việt Nam - Công ty Cổ phần"
+      },
+      {
+        "ticker": "GEE",
+        "name": "Công ty Cổ phần Điện lực Gelex"
+      },
+      {
+        "ticker": "GEX",
+        "name": "Công ty Cổ phần Tập đoàn Gelex"
+      },
+      {
+        "ticker": "GMD",
+        "name": "Công ty Cổ phần Tập đoàn Gemadept"
+      },
+      {
+        "ticker": "GVR",
+        "name": "Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần"
+      },
+      {
+        "ticker": "HAG",
+        "name": "Công ty Cổ phần Hoàng Anh Gia Lai"
+      },
+      {
+        "ticker": "HCM",
+        "name": "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh"
+      },
+      {
+        "ticker": "HDB",
+        "name": "Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh"
+      },
+      {
+        "ticker": "HDG",
+        "name": "Công ty Cổ phần Tập đoàn Hà Đô"
+      },
+      {
+        "ticker": "HHV",
+        "name": "Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả"
+      },
+      {
+        "ticker": "HPG",
+        "name": "Công ty Cổ phần Tập đoàn Hòa Phát"
+      },
+      {
+        "ticker": "HSG",
+        "name": "Công ty Cổ phần Tập đoàn Hoa Sen"
+      },
+      {
+        "ticker": "HT1",
+        "name": "Công ty Cổ phần Xi măng VICEM Hà Tiên"
+      },
+      {
+        "ticker": "KBC",
+        "name": "Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP"
+      },
+      {
+        "ticker": "KDC",
+        "name": "Công ty Cổ phần Tập đoàn KIDO"
+      },
+      {
+        "ticker": "KDH",
+        "name": "Công ty Cổ phần Đầu tư và Kinh doanh nhà Khang Điền"
+      },
+      {
+        "ticker": "KOS",
+        "name": "Công ty Cổ phần KOSY"
+      },
+      {
+        "ticker": "LPB",
+        "name": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam"
+      },
+      {
+        "ticker": "MBB",
+        "name": "Ngân hàng Thương mại Cổ phần Quân đội"
+      },
+      {
+        "ticker": "MCH",
+        "name": "Công ty Cổ phần Hàng Tiêu Dùng MaSan"
+      },
+      {
+        "ticker": "MSB",
+        "name": "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam"
+      },
+      {
+        "ticker": "MSN",
+        "name": "Công ty Cổ phần Tập đoàn Masan"
+      },
+      {
+        "ticker": "MWG",
+        "name": "Tập đoàn Thế Giới Di Động"
+      },
+      {
+        "ticker": "NAB",
+        "name": "Ngân hàng Thương mại Cổ phần Nam Á"
+      },
+      {
+        "ticker": "NKG",
+        "name": "Công ty Cổ phần Thép Nam Kim"
+      },
+      {
+        "ticker": "NLG",
+        "name": "Công ty Cổ phần Đầu tư Nam Long"
+      },
+      {
+        "ticker": "NT2",
+        "name": "Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2"
+      },
+      {
+        "ticker": "NVL",
+        "name": "Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va"
+      },
+      {
+        "ticker": "OCB",
+        "name": "Ngân hàng Thương mại Cổ phần Phương Đông"
+      },
+      {
+        "ticker": "PAN",
+        "name": "Công ty Cổ phần Tập đoàn PAN"
+      },
+      {
+        "ticker": "PC1",
+        "name": "Công ty Cổ phần Tập đoàn PC1"
+      },
+      {
+        "ticker": "PDR",
+        "name": "Công ty Cổ phần Phát triển Bất động sản Phát Đạt"
+      },
+      {
+        "ticker": "PHR",
+        "name": "Công ty Cổ phần Cao su Phước Hòa"
+      },
+      {
+        "ticker": "PLX",
+        "name": "Tập đoàn Xăng dầu Việt Nam"
+      },
+      {
+        "ticker": "PNJ",
+        "name": "Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận"
+      },
+      {
+        "ticker": "POW",
+        "name": "Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP"
+      },
+      {
+        "ticker": "PVD",
+        "name": "Tổng Công ty Cổ phần Khoan và Dịch vụ khoan Dầu khí"
+      },
+      {
+        "ticker": "PVT",
+        "name": "Tổng Công ty Cổ phần Vận tải Dầu khí"
+      },
+      {
+        "ticker": "REE",
+        "name": "Công ty Cổ phần Cơ điện Lạnh"
+      },
+      {
+        "ticker": "SAB",
+        "name": "Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn"
+      },
+      {
+        "ticker": "SBT",
+        "name": "Công ty Cổ phần Thành Thành Công - Biên Hòa"
+      },
+      {
+        "ticker": "SHB",
+        "name": "Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội"
+      },
+      {
+        "ticker": "SIP",
+        "name": "Công ty Cổ phần Đầu tư Sài Gòn VRG"
+      },
+      {
+        "ticker": "SJS",
+        "name": "Công ty Cổ phần SJ Group"
+      },
+      {
+        "ticker": "SSB",
+        "name": "Ngân hàng Thương mại Cổ phần Đông Nam Á"
+      },
+      {
+        "ticker": "SSI",
+        "name": "Công ty Cổ phần Chứng khoán SSI"
+      },
+      {
+        "ticker": "STB",
+        "name": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc"
+      },
+      {
+        "ticker": "TAL",
+        "name": "Công Ty Cổ Phần Đầu Tư Bất Động Sản Taseco"
+      },
+      {
+        "ticker": "TCB",
+        "name": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam"
+      },
+      {
+        "ticker": "TCH",
+        "name": "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy"
+      },
+      {
+        "ticker": "TCX",
+        "name": "Công ty Cổ phần Chứng khoán Kỹ Thương"
+      },
+      {
+        "ticker": "TPB",
+        "name": "Ngân hàng Thương mại Cổ phần Tiên Phong"
+      },
+      {
+        "ticker": "VCB",
+        "name": "Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam"
+      },
+      {
+        "ticker": "VCG",
+        "name": "Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam"
+      },
+      {
+        "ticker": "VCI",
+        "name": "Công ty Cổ phần Chứng khoán Vietcap"
+      },
+      {
+        "ticker": "VCK",
+        "name": "Công ty Cổ phần Chứng Khoán VPS"
+      },
+      {
+        "ticker": "VGC",
+        "name": "Tổng Công ty Viglacera - Công ty Cổ phần"
+      },
+      {
+        "ticker": "VHC",
+        "name": "Công ty Cổ phần Vĩnh Hoàn"
+      },
+      {
+        "ticker": "VHM",
+        "name": "Công ty Cổ phần Vinhomes"
+      },
+      {
+        "ticker": "VIB",
+        "name": "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam"
+      },
+      {
+        "ticker": "VIC",
+        "name": "Tập đoàn Vingroup - Công ty CP"
+      },
+      {
+        "ticker": "VIX",
+        "name": "Công ty Cổ phần Chứng khoán VIX"
+      },
+      {
+        "ticker": "VJC",
+        "name": "Công ty Cổ phần Hàng không Vietjet"
+      },
+      {
+        "ticker": "VND",
+        "name": "Công ty Cổ phần Chứng khoán VNDIRECT"
+      },
+      {
+        "ticker": "VNM",
+        "name": "Công ty Cổ phần Sữa Việt Nam"
+      },
+      {
+        "ticker": "VPB",
+        "name": "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng"
+      },
+      {
+        "ticker": "VPI",
+        "name": "Công ty Cổ phần Phát triển Bất động sản Văn Phú"
+      },
+      {
+        "ticker": "VPL",
+        "name": "Công ty Cổ phần Vinpearl"
+      },
+      {
+        "ticker": "VPX",
+        "name": "Công ty Cổ phần Chứng khoán VPBank"
+      },
+      {
+        "ticker": "VRE",
+        "name": "Công ty Cổ phần Vincom Retail"
+      },
+      {
+        "ticker": "VSC",
+        "name": "Công ty Cổ phần Container Việt Nam"
+      },
+      {
+        "ticker": "VTP",
+        "name": "Tổng Công ty Cổ phần Bưu chính Viettel"
+      }
+    ]
+  },
+  "symbols": {
+    "ACB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:15.011078+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/ACB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=ACB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4965,
+      "first": "2006-11-21",
+      "last": "2026-10-27",
+      "dnse_rows": 3640,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 113,
+      "sha256": {
+        "nmquan.json.gz": "72387e7af9c50fcb52e642971e3e3e897b14667532645405310be27c284887bb",
+        "dnse.json.gz": "5ce6195d49cea1d29fa557942004f9a86d18f3ae354c59d42fb13985218dfbb9",
+        "ohlcv.csv.gz": "2712776a4a7e33695087662dfd62e89e1082f465532ad7f3af98e269d1060f32",
+        "dnse.csv.gz": "0a2af7143da32296f32dd2351f1b448055cba84a5613775fa98435f404ae7b1f",
+        "audit.json": "7e7d018675898828a6dd039cf880fff500413111f1159b3e660ac9073e13b54c",
+        "quarantine.json.gz": "ec61785ebd352043e4c91dcb3bd7f02198b293ad16848e5cdeabe2d9cf6aaef4"
+      }
+    },
+    "ANV": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:15.011717+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/ANV.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=ANV&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4704,
+      "first": "2007-12-07",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 229,
+      "sha256": {
+        "nmquan.json.gz": "44c6b8f249acd94a1d2142a8b5fd81a64624685c3c1cedd0764c667bd7d3ab66",
+        "dnse.json.gz": "2d6364cea9506b3a0025aa2766b89e244382f1286ecad5eb7a5d0b554eb73689",
+        "ohlcv.csv.gz": "c5177918007ef17e9970c0824bbf1d9afd024ef7eb587d03ece3c534c4334498",
+        "dnse.csv.gz": "e40d21ea017f449d5242de911414e69855fee9a25de17ce6766db94c82029922",
+        "audit.json": "ab3e34e36bcbb73ec0972f1f0cc4605a2020765b42c112ae608b680e4b9390cf",
+        "quarantine.json.gz": "74f0e16305590932a0c8c4ace5dc27ca848a7afc6e01f6dd5a489b59a61013ce"
+      }
+    },
+    "BAF": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:16.499353+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BAF.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BAF&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1219,
+      "first": "2021-12-03",
+      "last": "2026-10-27",
+      "dnse_rows": 1218,
+      "dnse_first": "2021-12-03",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "8ff04ed7a17badec4290e3cfb5b8ce52ad32c0e86427809b87eb5d4120f888f3",
+        "dnse.json.gz": "3b9c4519c938d222145ad1081babf0fda2602f04ecd8ed58c4af8bd32cc0ffdf",
+        "ohlcv.csv.gz": "620cffa1de72af752d3f9dbf74be2d008a0a0e8f16cd6840453c6e8315fec39e",
+        "dnse.csv.gz": "548144ee3be02065b7bd664af3fdfaced95ded37cef4fc3053ad35f48427b114",
+        "audit.json": "17bfff7b0569ab90ecedda9bdc7c4db3c10f2a94d1d4f55957464c545342fc96",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "BCM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:16.831847+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BCM.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BCM&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2162,
+      "first": "2018-02-21",
+      "last": "2026-10-27",
+      "dnse_rows": 2154,
+      "dnse_first": "2018-02-21",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "7ea70f6d1000bb80c780b3ceecaf009274c997dd4120344096f626ed26e61d80",
+        "dnse.json.gz": "100b216fa35a70919996c9cca63d50c9035d0601ac637cba40f51fcaadd2d404",
+        "ohlcv.csv.gz": "edd285dd268419f77a4db31d4f3cde9a0acfc5aabbf4daecd4688aede0e5225c",
+        "dnse.csv.gz": "cd6a8ac9915acc393d5a76342f69e76e936cf336af363a9af31581ab63ae7537",
+        "audit.json": "d6188bbf120baf3baf642a30642fbae7c5bf602c8a6bcb9563f367cbaea43f0c",
+        "quarantine.json.gz": "c929d43ce4278de4ac9af49248ca2aef659e5679fde8d0f5c958335ac7bd0491"
+      }
+    },
+    "BID": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:18.743732+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BID.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BID&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3178,
+      "first": "2014-01-24",
+      "last": "2026-10-27",
+      "dnse_rows": 3177,
+      "dnse_first": "2014-01-24",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 13,
+      "sha256": {
+        "nmquan.json.gz": "ade8f5c5d0cff7fe80f4f2f430bb77afafc3a77d212b5945f2412fe71d1348ea",
+        "dnse.json.gz": "c7b76f43c00d9acf21f62d7a45e133a5f7c9d0855ceaa5601a1173ab2a206e08",
+        "ohlcv.csv.gz": "63c797509069b9647a79934db1f917043a71719087049104af4d906135030af0",
+        "dnse.csv.gz": "2475d194024c25ce798536ed209c32992324ca9be4e51d682abe139f3153a917",
+        "audit.json": "e9724bdc5e1abbd242347d0ed39aead7dcf29bc9a0f29a3d37b6f7659fc33edb",
+        "quarantine.json.gz": "ef0aeecde32733208c390f144f4da7a98f1af2cb1f85f5d32dd1833bacd3a351"
+      }
+    },
+    "BMP": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:21.014240+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BMP.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BMP&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5059,
+      "first": "2006-07-11",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "9f3116c73f8daf5867ebfa5c60828851ae0c17ff84a8da28c4707cbd967e39e3",
+        "dnse.json.gz": "6beb90de0ed3fbfd9ebd9a76dab3702d73d5f8fa5db82652d1a364f65f59ba62",
+        "ohlcv.csv.gz": "78b0143ea332fc649978bb85be6166e646652bc14d38c6562f12ffa58e898d39",
+        "dnse.csv.gz": "f393f0114c8cb97e2965c0b1a1db2b208900c6afe42ea79ff856bc38de4d84c8",
+        "audit.json": "ed4a74425c40282f5b417fa116f7501de3844bbae3ca268ec122126740d0f137",
+        "quarantine.json.gz": "dc17eb4de28a520fc93c470945c5a097173afd879131b574a68e258a6b6c2138"
+      }
+    },
+    "BSI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:20.533811+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BSI.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BSI&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3806,
+      "first": "2011-07-19",
+      "last": "2026-10-27",
+      "dnse_rows": 3636,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 163,
+      "sha256": {
+        "nmquan.json.gz": "93d3933ae26b8f5f0473f56185d0a7c6edbb1e08780fdc68580116c66eae2e3b",
+        "dnse.json.gz": "d3643e33d6c0ae78f3935b7ea7be99149a56152f5a0e932e2b7e8823e164da9a",
+        "ohlcv.csv.gz": "8087903968fe9bd6f2a7fd146313a061c48aa334326b5a6e87d6f17e4e7c5219",
+        "dnse.csv.gz": "f999edf25c1c0ed4ae2b3133342661fbef1ccd172d225bd809f535b9b078675b",
+        "audit.json": "a4b335d08c8a846a999702a56d36c890fa1f14b6b7f0087f6b40460367a90301",
+        "quarantine.json.gz": "c0ba2e90b56fb8e2b932c4a35502c0f450f1735757d80f2803b7a8b3e63443c1"
+      }
+    },
+    "BSR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:22.131747+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BSR.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BSR&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2155,
+      "first": "2018-03-01",
+      "last": "2026-10-27",
+      "dnse_rows": 2152,
+      "dnse_first": "2018-03-01",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 38,
+      "sha256": {
+        "nmquan.json.gz": "f9091539a61ac635010960231dd7e5d2fc0d3af26eb5c0f9812a592454f7bd2a",
+        "dnse.json.gz": "121982a6fe695653abed2b32ea8ba311373fc8dbb7999748d45c6a08b0c4ea2a",
+        "ohlcv.csv.gz": "af9e780531d7740415c9e565366857ae8510e947208ef975b9b35525da2cbf27",
+        "dnse.csv.gz": "98ec9336ecb6e95f34dfbd3c8e47d41a94a1e9bb7a887242f41d0a4195a4b313",
+        "audit.json": "16cf7f38103ae7054b841c3d47b8251c3b89f503b1f5b81aa8cca6ed46191970",
+        "quarantine.json.gz": "a0cd99620974508175e818f297d1c1e222b2368a61f476e3f6428e62d3f873b1"
+      }
+    },
+    "BVH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:23.525741+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BVH.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BVH&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4328,
+      "first": "2009-06-24",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 20,
+      "sha256": {
+        "nmquan.json.gz": "760690d5f90a938f08b033ed910a76a5af151f7bbc13a293f9a6ea8b1fe8d3dd",
+        "dnse.json.gz": "d3ed19a5101c0b86e3a4a8687e391ed0b2e5c89f8f261426765f47b16371ff1b",
+        "ohlcv.csv.gz": "13c668c036a4d8e76f24eaa2e6be7178336e11a37c1eefb0a588d08ea6f48793",
+        "dnse.csv.gz": "30830b28049d99584dc5da39474e54f6417958deffddcf60c4eee9ae2b15a5c9",
+        "audit.json": "39cf0fe580132f9be49ff4c1195564311bae5784690b7c1c53d6ff6ccd3c267c",
+        "quarantine.json.gz": "04e9b03949645a811d9df85e0b82c33aaa4039df02b812102b297a4f1bf43ea6"
+      }
+    },
+    "BWE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:24.250633+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BWE.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BWE&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2314,
+      "first": "2017-07-20",
+      "last": "2026-10-27",
+      "dnse_rows": 2312,
+      "dnse_first": "2017-07-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 22,
+      "sha256": {
+        "nmquan.json.gz": "98399855c25d21e334430c5ab13837bdd09744a0b05691877ff53480b1680497",
+        "dnse.json.gz": "509f7de4197d6af8c2d7bf4684be23e672511d36d260843c0ce43107a6930ab1",
+        "ohlcv.csv.gz": "893ffa72db868dd76c32bf23fe0c465a21e7731597fad1aec3f664354244cf4c",
+        "dnse.csv.gz": "c6aa1f34750e9894861c4a64e7e7ec5bca4ece360fd6d6c46ecc5ded674dc8c3",
+        "audit.json": "98bb4132d378058836417275de7b0ec9faf5e9b86443d113713cbe93ee22f000",
+        "quarantine.json.gz": "bb65ff6d07046f231423532a1be753ddcd168055e3c89dcc6d62d07da00aeb88"
+      }
+    },
+    "CII": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:26.298553+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CII.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CII&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5097,
+      "first": "2006-05-18",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "f9e7721b8cfbb1fd5c7423b46ba3340a1a491306409dd11056ef1bc6f11cada5",
+        "dnse.json.gz": "3b6d37f0fed09de42c4444be4a4ee6fbfbee02d91b8ae396787e20ea14a5b013",
+        "ohlcv.csv.gz": "c824fa8552143491a26473e758c1aeb983719a4ae75b012ec87283e47b805a6c",
+        "dnse.csv.gz": "ac1f5c05daa31bd51e9b6f886ac568e2d50877664c1f09fb721c42fc8c3a8a35",
+        "audit.json": "0214873ecf41d2a18a82d8ab9882d58b420633ccbffc3752ed27a37e3428d3b3",
+        "quarantine.json.gz": "2f0acc23c1cdbd515741883c1b7325db8f523a0a7cf2a9eb17ae0c2a9b79cb09"
+      }
+    },
+    "CMG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:26.537948+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CMG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CMG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4178,
+      "first": "2010-01-22",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 130,
+      "sha256": {
+        "nmquan.json.gz": "31cca3e13bf7f7bb66fd655b9a65637dfee3f531310be90051b5c22119970520",
+        "dnse.json.gz": "19988b14939129eed08aa409ec4be4e6f9dc1a0c22f304995c710f789765ba44",
+        "ohlcv.csv.gz": "5708691a2b933ee1cf4ad004aeb020e87bcf34a811dd02bf2eff4588078d5569",
+        "dnse.csv.gz": "630dae03b07df41aaec0ecb55d3ed2009c8a74b6396551f641f75ce9a81cf220",
+        "audit.json": "a3e58d65b83fd458412f0d6c38ca7116989590422820cc911186192375a94342",
+        "quarantine.json.gz": "b364a9f44c6bbd0871b09a17edb9d3625a370747aaef448dda28a351d37cd88e"
+      }
+    },
+    "CTD": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:27.912151+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTD.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTD&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4180,
+      "first": "2010-01-20",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 33,
+      "sha256": {
+        "nmquan.json.gz": "b5c9552e0be7f2d9dd01251895c444c34aa86f95ff070ada99a76382b4996d02",
+        "dnse.json.gz": "5da9c61a407661dc768dacb37f974886a6b5064b299fc8d33733875b2cc5a283",
+        "ohlcv.csv.gz": "9df8ee1b860e1203d652c0f9a6811fa251ca64aaff0c36cf1a04701f3daad09d",
+        "dnse.csv.gz": "5920006988940bf5cc5f5f6d1d64ee4c7dd93efbf6ca41d02dd52647280ab7c5",
+        "audit.json": "9dd2e5d1d92d74d43f045cbb24bf7a4fd55ee0beb0cd25c444496c93a63e7c36",
+        "quarantine.json.gz": "df08a0b2f2a7b4067d633a32f5feaa9bd1a0f8d46a3fa96cd18451840e57c72d"
+      }
+    },
+    "CTG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:28.815583+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4312,
+      "first": "2009-07-16",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "54aa8382f775a0fdfcdaa67936bc3b75069419ed9df8b900a35ec78bafc3814c",
+        "dnse.json.gz": "111899f3177eb20e755dd71b911cacc8cdf4b5bfd5b38389f013a13abf838392",
+        "ohlcv.csv.gz": "e8f7f2a76db6421eedc176b7bf149bb95993611bad65665089b13fcd891fd6e0",
+        "dnse.csv.gz": "5d7e057b02efe934f52326bd428195fd1dd530f2188f6702450736e2cce1f181",
+        "audit.json": "220ad1eb9919f8459627fa79a69ac4e50a1c4e0c2657111c92f3d29202ff9b0f",
+        "quarantine.json.gz": "9e8144ab872d85fcea22210bc52f5e64e822f3b9a6244b9bcbcfb5d79e0ffa79"
+      }
+    },
+    "CTR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:29.904791+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTR.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTR&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2238,
+      "first": "2017-10-31",
+      "last": "2026-10-27",
+      "dnse_rows": 2233,
+      "dnse_first": "2017-10-31",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 34,
+      "sha256": {
+        "nmquan.json.gz": "faeac73ac586e08fefb1315808532b7e1e34ecd6ed176fb0ac978e8fe35a0c91",
+        "dnse.json.gz": "0312eb88af28e9899a32f680690a81b76c3efa94c8b75fc6242460e2a1e25095",
+        "ohlcv.csv.gz": "293d4a9896465658bdabafa0901338db3808b07f55f6f20ba286824414cd4b87",
+        "dnse.csv.gz": "1b43daa32491bab9dbbd96302ba7d0b2148bd341fd5375b3f4a4abfa87ca7857",
+        "audit.json": "68366054e59d0dcbaef9b2470f05694ed71769e491180f9b59de4b386b90a20d",
+        "quarantine.json.gz": "71447cb36cf414dd7226ed94e70fa54099b130ea528884d955f840f5a0044e84"
+      }
+    },
+    "CTS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:30.312653+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTS.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTS&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4298,
+      "first": "2009-07-31",
+      "last": "2026-10-27",
+      "dnse_rows": 3597,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 303,
+      "sha256": {
+        "nmquan.json.gz": "c6bcfd9871be38eb78d33f04e5af999df7ae1f5ef780d970cdfb6ccd0a864f59",
+        "dnse.json.gz": "8d3520796cdf3a27294556f76a304e41f3a83160796cb40b723a2992d5a88d90",
+        "ohlcv.csv.gz": "09955d90b6de581226e51cf59acad7fc3cebecb9052ed36fdf5fadcdec9156b9",
+        "dnse.csv.gz": "833dd68dc0bf19b6de354545efd6641a5220b1e8e7d128f383aea816f6d20446",
+        "audit.json": "f1668e42e9ecbb2ef9743862abd3eeff6990a3c12a956d77bf16b3c9f9715259",
+        "quarantine.json.gz": "0c44b0e6e2fa84d1ea05751788bcb287fe2a3c6dee02f50826d5689d270bc7c3"
+      }
+    },
+    "DBC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:32.114785+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DBC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DBC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4639,
+      "first": "2008-03-18",
+      "last": "2026-10-27",
+      "dnse_rows": 3636,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 78,
+      "sha256": {
+        "nmquan.json.gz": "23e21106d911a7563d9af7601a3e7d3bc594382558418c5f251d2b5fc7509c85",
+        "dnse.json.gz": "4f173c4ef28fb46c5b2bfe399f8a9976865ecf8495ce22a3d151a7446cd7c241",
+        "ohlcv.csv.gz": "f7a7d03a2a6381b81fb5552122bad68eb78c4f2b52e8636c5283f87c3e56c9a8",
+        "dnse.csv.gz": "bd93a1538ca92a99c4c21a204b89c567cbfda6f9767a6e54f118dcf73d94a046",
+        "audit.json": "df059d76ab7c68e9f634b49dea392fb37ec667ffae098ab276747d99046e31fb",
+        "quarantine.json.gz": "96c3c91426772d7db1beb1ff9867615e1fc7547e69303b4a9e0982aa20d4ec7d"
+      }
+    },
+    "DCM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:32.397374+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DCM.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DCM&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2892,
+      "first": "2015-03-31",
+      "last": "2026-10-27",
+      "dnse_rows": 2891,
+      "dnse_first": "2015-03-31",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "2a796b217449959ee88bb9721c800c264bc7da087b455426bed4af4278816478",
+        "dnse.json.gz": "2e9942169034fa02f21e8bddac40372c6a1bc70336bb343b52d6dc9a894ae80a",
+        "ohlcv.csv.gz": "e632e822ac6d5862f6c8044c9eb50dfe4c78ba95708346c97b9efd6996ad8914",
+        "dnse.csv.gz": "b7d1cdee829d52137e50147fdb16dd99b9aa1a9159db66d46598815faad03c9d",
+        "audit.json": "1fa68749e5e6e132117a0b753047c4e0368ae4370af42067c91ea46a8171c3d6",
+        "quarantine.json.gz": "943bc7f85f5105bd0952a60a7a3a23246d4a172421e84438d2b38cad5aeb9641"
+      }
+    },
+    "DGW": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:34.124257+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DGW.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DGW&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2807,
+      "first": "2015-08-03",
+      "last": "2026-10-27",
+      "dnse_rows": 2806,
+      "dnse_first": "2015-08-03",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 43,
+      "sha256": {
+        "nmquan.json.gz": "0b25efc1284e39c47881ef0f36b57ab3c93a0650009f8e68fca7993e5f4ccc1f",
+        "dnse.json.gz": "5c8f31d193815801e53dbaeaa34325e32da5e35b40625e9e55e86f030472968e",
+        "ohlcv.csv.gz": "d9b6249f5c5a681b4f0416b04cb578b106a29cf78988a954d95cd110f18a217d",
+        "dnse.csv.gz": "9871df96c7755ae0212314f1695a3531600b234a20e43eed4a2b7b8ce5238949",
+        "audit.json": "c3c411e2fa1ad3c2a667f3e692e0ae958e13ec2a8fc501a04169c4fc1a0f82d2",
+        "quarantine.json.gz": "0c9b6aced5b9364a5c96905955d8738bbc57c3e1601cbb605e4aa2e7b2d9c55e"
+      }
+    },
+    "DIG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:34.615274+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DIG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DIG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4288,
+      "first": "2009-08-19",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 53,
+      "sha256": {
+        "nmquan.json.gz": "f759085d8b6366c77ead24f9b9a1a80c0701107a1fcb0e597323e31eedb7e45d",
+        "dnse.json.gz": "94a1f4b20aada19c634d4b770e6ac54da1df73cca56889567e9de531125959aa",
+        "ohlcv.csv.gz": "0330d7a90b0a4a730005c98a5961a42b1d25128eaec24ea5dd7d350ea656598b",
+        "dnse.csv.gz": "6330fc9823d116d3d06c43ff9d7dd9cb7eb22573d0088d24a5442f05ca01de9b",
+        "audit.json": "99c978043af7ba2e79fd135737496e6b3f53c18916ca1df9eb45df50b0c1b337",
+        "quarantine.json.gz": "6d5f02be39f16dbd32a3ed3e167a3190d2cd76169e559b0af564bee86507fe41"
+      }
+    },
+    "DPM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:36.129138+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DPM.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DPM&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4728,
+      "first": "2007-11-05",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "f478b014c0f2f58a09983b80a43591154f6ec19d91f8723dfce9d7bad62d5d97",
+        "dnse.json.gz": "7e27be566432bea2fb2d8d686128d779b76142aa5e89a91aff5d3ae8cc91a37a",
+        "ohlcv.csv.gz": "73f0251f76af98c64e5247f3f28464edbc40fa3080fb73848ad105467d7c3a2c",
+        "dnse.csv.gz": "c29af424afb5471618cab8e020be5109555f7c3e14f16a2ff54e07245a71efd3",
+        "audit.json": "1e29609e413cbee65ed55f0f3e326136a29945ca71ef5c9f07857a098898b0d3",
+        "quarantine.json.gz": "c0ab7b9eab8c2a93e75bdc5945b6f25025d799ada90062d9b97a88f5aea2187c"
+      }
+    },
+    "DSE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:35.382099+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DSE.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DSE&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 580,
+      "first": "2024-07-01",
+      "last": "2026-10-27",
+      "dnse_rows": 580,
+      "dnse_first": "2024-07-01",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "38debe335e6257561e4762156eafbe74c84f744356f78a118a2074313e4b0cd1",
+        "dnse.json.gz": "98807e909fd6848fd5d4ec6339db0f9cd19b7c8ae49e7b96ba70318693e5f8e6",
+        "ohlcv.csv.gz": "173dc7153d13dae8b6eec0eaaa67c9979ca8f95e66e754742a440c0ab4cd3c93",
+        "dnse.csv.gz": "61039d5f981f475014c029ead3d00bc000103a7c29630dc20f096fd9a77b3231",
+        "audit.json": "fa083ed63527a3fb0cf1f8830053cd6e381fb31166a45cc15f603e7833f78826",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "DXG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:43.808631+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DXG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DXG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4200,
+      "first": "2009-12-22",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 92,
+      "sha256": {
+        "nmquan.json.gz": "3a6d68b2c0497cd11ebd9b384b32db0e27062c72af846732029e85dba124ef38",
+        "dnse.json.gz": "48808d473f0424f180d80b5f69fbd437092d489b4d9eaf6348428accd48a4bff",
+        "ohlcv.csv.gz": "b4dcf4634584602138e532693084ecb0cbb3874313bd1ba1b2e7d734d56f66fd",
+        "dnse.csv.gz": "4a2d6b02e7e3044784710e1340c6e5e60544da95a8382d9f225d1114372db229",
+        "audit.json": "6322a4a03fadb6692b3a2836a37d30c6e494ca5618ec1a936b881d08d3449c10",
+        "quarantine.json.gz": "7d9f80b325427bad43388788872af9c54c928808c884a638a7f6cd2387610ba0"
+      }
+    },
+    "EIB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:44.830346+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/EIB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=EIB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4240,
+      "first": "2009-10-27",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 11,
+      "sha256": {
+        "nmquan.json.gz": "f54fa91130fa19ac0c9118af8ea052f0240678cf4a4527005aeaf6fa1af53771",
+        "dnse.json.gz": "8d0b47320f76d493273b41d735dd4151ef1fbeebef7547d6b611c6ccbef30925",
+        "ohlcv.csv.gz": "9568506047ab3c7956f25224fb9e713ca44e6bece90ffb590e1ea6482190f7a2",
+        "dnse.csv.gz": "29bf6e28ea5d61b67d25e2128076f2aac55dcc72dcfaed4fd0c6b4cc63855cb0",
+        "audit.json": "2684fe0998246363d4ab9d8a022f8f2abbbd9c36c01d4fbf93481a697f99cde8",
+        "quarantine.json.gz": "c4daa1fa77d4231730b4eed10e846186985a3b9156a060a6f4db160b7dbafba5"
+      }
+    },
+    "EVF": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:47.105540+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/EVF.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=EVF&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2045,
+      "first": "2018-08-07",
+      "last": "2026-10-27",
+      "dnse_rows": 2038,
+      "dnse_first": "2018-08-07",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 29,
+      "sha256": {
+        "nmquan.json.gz": "9f07c8b03f77c31f605d10bc22259a71f52371404283806ce9b8003a57a14ccd",
+        "dnse.json.gz": "2d9f5f9e1440fddd98e89ba9c29a7c3c67c72ef638fd0b8737816333802bcf77",
+        "ohlcv.csv.gz": "2928803ffb60f912b11964b8e6cdce7c85c5efd58251dcc9b05a514472a71b06",
+        "dnse.csv.gz": "79f771d30a06bf667682b4b238b0f6152499906272093b257c612af22a2562be",
+        "audit.json": "8c3047866d3bdda7f443bdb0894a58e4bd6c6a22c85009f7cba4faa20bb3ce3e",
+        "quarantine.json.gz": "69ddd35e274d7a1ae53ce9ebcb09b4f4ba3fc9385fde68de831d188959c22b11"
+      }
+    },
+    "FPT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:47.230818+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/FPT.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=FPT&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4949,
+      "first": "2006-12-13",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "93e95e6920cbfac91a6c7a4bf923afa4a775aeaf1d4a3dd294d9a70c03eed7ac",
+        "dnse.json.gz": "0e5cbba258f96a70e5c1ad7720911b0e0b32fe6b1f026661ad62a940c351293b",
+        "ohlcv.csv.gz": "a58fccea144d9a39a7007f1feb6c3d1f7053a451256dbb609020bd9dcb34333c",
+        "dnse.csv.gz": "fa2f3a40e13950552406a04c4468adccd4b10f04320a02f79792605af12a54b8",
+        "audit.json": "718df41ac6585554f872e3edbf1cad3daa312181d4158318997d7595aeb5bf62",
+        "quarantine.json.gz": "2b28823df4863c02065d22708bca6460accd41f5f6af34a627a6248d949496cf"
+      }
+    },
+    "FRT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:48.335594+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/FRT.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=FRT&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2124,
+      "first": "2018-04-26",
+      "last": "2026-10-27",
+      "dnse_rows": 2121,
+      "dnse_first": "2018-04-26",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 8,
+      "sha256": {
+        "nmquan.json.gz": "da5f5d10e5abf6f6c701690c44942556ab27a51be3cc3fd8db9e37066db0ebde",
+        "dnse.json.gz": "c9a5f9a6df823c9d3313d0c5a717f5085e2804af701b86c74182f760361a796b",
+        "ohlcv.csv.gz": "70be40501b607c5aa83b8cf6e0c47b436a9b16e9bd587a7610ccfd5fcab1cde9",
+        "dnse.csv.gz": "1db80965b95dd1392eaf933e86235438072c3e9b6d2e84f3d6d18acf2409aa64",
+        "audit.json": "c05fe9456e368a8cf32634b5292f005b74a60a1e503f600096a814911eff367b",
+        "quarantine.json.gz": "eafb1abd8d8c8339b8d029751c0b2a5249cd8ec3b55adfd796225f17447d5575"
+      }
+    },
+    "FTS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:48.802471+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/FTS.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=FTS&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2440,
+      "first": "2017-01-13",
+      "last": "2026-10-27",
+      "dnse_rows": 2437,
+      "dnse_first": "2017-01-13",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 35,
+      "sha256": {
+        "nmquan.json.gz": "f213fe59729e601b44aeb91786f8d39bd9abcb4abd54f1a84b47e4b774986739",
+        "dnse.json.gz": "d8f44795bab57bd53555986c911279a15d91522977cbd270225775cdf298e23d",
+        "ohlcv.csv.gz": "5f60a5027a5d8e14fe315a8a3c01e6309516ef16a3d2e67c92a973b9863e9b7c",
+        "dnse.csv.gz": "ee069bc15ff39b7d73320776d82b252081255282ffefadb38cd8e697c718bbe4",
+        "audit.json": "1912d4b979eb2518dc6a9ee398aa38bd836227b3b1e1bc4c3b98979bec37c375",
+        "quarantine.json.gz": "4a5acf2489e6b01353831900be00870c9f98cb1ba5726c67a4036021c119d003"
+      }
+    },
+    "GAS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:50.608800+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GAS.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GAS&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3603,
+      "first": "2012-05-21",
+      "last": "2026-10-27",
+      "dnse_rows": 3601,
+      "dnse_first": "2012-05-21",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "495fe2efbae33030a36c48cde9a741dcbed20cfbb89d2cda75ff3965edb9c1bc",
+        "dnse.json.gz": "cdac5c6e4de17a34180fcec7bbbc19eb9da78e8a9182bffcc0d76146fadc1baf",
+        "ohlcv.csv.gz": "1a633f3b996da3c8d147597c347d5d32f0db4510fef3ac8e94a5ad25e17c251b",
+        "dnse.csv.gz": "63ed5e1495887473222ef7ed3840f77fcb8fda7c984f9f13186b6e2e84d2cd83",
+        "audit.json": "8d2dfb5d3ab11e463f3d7f44df0374b3e04bfe7565a6c12a25559382528968a4",
+        "quarantine.json.gz": "6cfce3c6199fa5af9edd7ed8bdfa78ebea680269990d35742feb6948c6910b24"
+      }
+    },
+    "GEE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:50.609166+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GEE.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GEE&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1140,
+      "first": "2022-03-08",
+      "last": "2026-10-27",
+      "dnse_rows": 1123,
+      "dnse_first": "2022-03-08",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 28,
+      "sha256": {
+        "nmquan.json.gz": "490de46a66be2408977931504c4cc319df4235cf8d4f8b3623078ce71758453d",
+        "dnse.json.gz": "541a26d40e1ddd1bf4fa923392e57da38880704c019dd670e635dddab79b91eb",
+        "ohlcv.csv.gz": "1e1d685a57508d7c94001be882044097837ed25c6d07268d61bc67eb1531d086",
+        "dnse.csv.gz": "64cfc53d07f846be88ab7a24392de930f8dcdc9bf8e26cd442e511624000d278",
+        "audit.json": "6fc68e7f03c27196b62635d4d09dfee30d8ced8486892b32390f934347c64792",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "GEX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:52.617466+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GEX.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GEX&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2745,
+      "first": "2015-10-26",
+      "last": "2026-10-27",
+      "dnse_rows": 2742,
+      "dnse_first": "2015-10-26",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 301,
+      "sha256": {
+        "nmquan.json.gz": "3a60f61d604fe51fe15593d18548ba17e8fcd97ba0aa503af7f3afae5b5b3cd5",
+        "dnse.json.gz": "2fe7bfa2ec38d705edc856844a31bfe25e73cc0c5a9cfa4df63be96c241e18d0",
+        "ohlcv.csv.gz": "ef16401dc46d2a10fb9adce18be00731666bf8285f00b80ac0e1352c1259e5d5",
+        "dnse.csv.gz": "14b726b6a1583a63923f4ace6cd863a7c2ba128eb3df93ad33a6f323d8d70989",
+        "audit.json": "45415331722e8ec13c2d9c9a05af7ef31fcee561fa4cf47dddd4a668ab6c2016",
+        "quarantine.json.gz": "a89b85fe5746302ed032fa8e837c9751f1b24e33cbf13f3266aeff5dc885dd9e"
+      }
+    },
+    "GMD": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:52.313695+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GMD.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GMD&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5186,
+      "first": "2006-01-03",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 16,
+      "sha256": {
+        "nmquan.json.gz": "0578be1e7d1e78bbfb3e485f3d1df6e32964d8f77f0e51aab7066abe99875e5d",
+        "dnse.json.gz": "50c36b96345c28509b1f3dcd26bbcfde99b09413a86bf02291fe62b4a5477da8",
+        "ohlcv.csv.gz": "8fe3e8ab9a68e39088455ec5dbaa02939a33e981934eb59dcab63bdc69814a01",
+        "dnse.csv.gz": "9aecf7ed5b8008da897936da668fcdd3b62ca0c8f04e5875a901aea1139b97c2",
+        "audit.json": "8d0fa14f6b731344fc3d240d08464c9a44eda7cbd342ea0eb653556a47531862",
+        "quarantine.json.gz": "6ca27f4244dfc10eac92d074aef327aab8e5e8fbb8713dfd7fd0cf486b83c4b5"
+      }
+    },
+    "GVR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:54.406431+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GVR.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GVR&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2142,
+      "first": "2018-03-21",
+      "last": "2026-10-27",
+      "dnse_rows": 2142,
+      "dnse_first": "2018-03-21",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 26,
+      "sha256": {
+        "nmquan.json.gz": "2394d112f6572d026f6e97ea3e3a8b4c228cd1d7b00c62028f312230b8bb40e2",
+        "dnse.json.gz": "44530fe4d9c3ad7aa4be14f30ad68f786aaffbfb9edb2ec433ae01b71ad9d08d",
+        "ohlcv.csv.gz": "916da0f299a983e6477b49491433d5294ad8bac62c6b27bf9e026c21f88e0566",
+        "dnse.csv.gz": "a62bb2138484587aae38840fd9ba9e0b4b45859b6edc1b2001a3ac86955feb9f",
+        "audit.json": "78eb67a461756d574965e70aac28878b78b01693e78852465454ab81eb4dba34",
+        "quarantine.json.gz": "f1d5d86afa09c20b3a47acb781c0cfb4a32748d81f1e957fa0b9fb1e8eec091f"
+      }
+    },
+    "HAG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:54.838828+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HAG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HAG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4451,
+      "first": "2008-12-22",
+      "last": "2026-10-27",
+      "dnse_rows": 3640,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 13,
+      "sha256": {
+        "nmquan.json.gz": "4fccad7ff677a26e6c50d79f0b4557e43bf4a35b86f240faf27fbd136e99f897",
+        "dnse.json.gz": "f6baa2627724b34c748ea84346283b346991e046d8969cd5e055b13273561080",
+        "ohlcv.csv.gz": "43d46ce4ca05be1ba04916489efbe0342a69d99a4b9aa04e7731b4f4e3026e16",
+        "dnse.csv.gz": "a8203a187e83269ec5d8b89d98647e8febfb67bc76b2fec04d57aaa7c96e5866",
+        "audit.json": "257f97971ef95f19a4b9e2d170f257548413d444336db01772e6669c00f50d34",
+        "quarantine.json.gz": "f1afa8eb35e70eb387614aad4143fc182573248c534d732d9ed847d1b3a0c562"
+      }
+    },
+    "HCM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:56.906982+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HCM.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HCM&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4354,
+      "first": "2009-05-19",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 154,
+      "sha256": {
+        "nmquan.json.gz": "71c8b8878e84f90a35eee96ab3ac20e7467720424a2c6e356109b74ef4e7ea52",
+        "dnse.json.gz": "fcdd79c94a8956a2ce90cba10cb116e630267b8bf6eeb9b6eed2668758c92561",
+        "ohlcv.csv.gz": "570177f4862de13f643462710f563ac7cd57b4a0a728a7bca8345a78c4a23c55",
+        "dnse.csv.gz": "d04d0b9090987ccf30211f89f4eeefdcf76ad5171d367ef365e8a0856da9c509",
+        "audit.json": "3333ea358fbebd67799ed25ee4e138485b13e6936e0376ffda0555cb7d6f9269",
+        "quarantine.json.gz": "6aaeef394b16b84785f02aa473aef01bbd000343c99b718938e89aae9df144c2"
+      }
+    },
+    "HDB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:56.439229+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HDB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HDB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2195,
+      "first": "2018-01-05",
+      "last": "2026-10-27",
+      "dnse_rows": 2192,
+      "dnse_first": "2018-01-05",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 18,
+      "sha256": {
+        "nmquan.json.gz": "b767ff8564b1a94986e66e7060f508e118dd21526c5bd03112edb95f0ff4ff85",
+        "dnse.json.gz": "a2b1e1a4c3dde174c250917a3412e8b0cb4fb323e476f69a0aca99154b15095d",
+        "ohlcv.csv.gz": "42dc100d22f6eaf227073092ac7c31cf321bf8af93a31c9e4ea727cb9720917b",
+        "dnse.csv.gz": "78ea9ba03d8cd30214a9b3bb2a04c4f88ffdce7256c380ca0b8d781c272cd465",
+        "audit.json": "d912f67f8bca568ec03d30ee5ed6d28fcd8f86580f391ff5254cb3169c5ab2ca",
+        "quarantine.json.gz": "d13cfa93d20713ac47997ea51a1dad4a30794a4cf6db4ef3e5d7ee75ebf6ad05"
+      }
+    },
+    "HDG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:58.139162+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HDG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HDG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4171,
+      "first": "2010-02-02",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 180,
+      "sha256": {
+        "nmquan.json.gz": "5070ec144d013c982360f4b30a4fcdc53a5cbc08af2604b76e1c7315dd1515f2",
+        "dnse.json.gz": "5eae25c52ec411d4c4f707473f86c63ffdbf75b5543fdd0400005169d046aba6",
+        "ohlcv.csv.gz": "0724b9d379ecf2d8a0b80a3ca26d07c5d3b6fa93faaf7705b77b0197a68d29e8",
+        "dnse.csv.gz": "62950581a4ce0e4df5323bbbfcc246767957c579d57ad5604740288b3e80e8e0",
+        "audit.json": "ba965e50c051c4cf959cd9f1acd9bb83071363fb676335b5829b3b8dbbd50ee8",
+        "quarantine.json.gz": "5afbac33c4292c5a32b34db83acd4003265733fdff4500a526364ab4ed66d395"
+      }
+    },
+    "HHV": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:21:59.508556+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HHV.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HHV&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2702,
+      "first": "2015-12-18",
+      "last": "2026-10-27",
+      "dnse_rows": 2694,
+      "dnse_first": "2015-12-18",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "a5b493678fb46c2f7e3eef5718d471c974c7805c1eea32bf2f0fb15d6aaddd6b",
+        "dnse.json.gz": "6db14f9a158020bb4e148036c82b5968f9d010338ae9d0ddecb5c3d3df630c10",
+        "ohlcv.csv.gz": "6f78fbffea300305767a218f711c7206283ef741f5e212468231e40e42eb2db8",
+        "dnse.csv.gz": "6cfe72a53ca32e884743546d35468f4cd4b0aa094c0d37e59a401ab32d360821",
+        "audit.json": "8d14798bd7135591c8a64139236d7abae8ddbc3f8e7b46a9f94e6e973995b5ce",
+        "quarantine.json.gz": "0549b3301a8654d9b34d765b1f977beb2c3fe60d3e08ef27bf8202b5a36ba0e2"
+      }
+    },
+    "HPG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:00.741112+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HPG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HPG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4720,
+      "first": "2007-11-15",
+      "last": "2026-10-27",
+      "dnse_rows": 3637,
+      "dnse_first": "2012-03-26",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 201,
+      "sha256": {
+        "nmquan.json.gz": "014888ead5add530e3bb5c1fe22baf6065e8cfe4d1da920e89dbad70d7be82a2",
+        "dnse.json.gz": "5091b36fd5dfb33d6168fca73d12ec396595d201a28e375b1c291e8a8558b504",
+        "ohlcv.csv.gz": "e659385a164f4d956503275b86f7f74bfe6b4ca12033dd965da1e2a163e0f1cd",
+        "dnse.csv.gz": "e851ee572d1866a41f98ca47e0a4d9c85f14b99f23777184bee8efd439ee8f73",
+        "audit.json": "133f4c9159133b3d3d6ceb44bcbedb2d5271c84280320fc05de2ffb6bb72f06b",
+        "quarantine.json.gz": "cd59a72500b00bec5b928f89430cd68cd406d605facc92c0a3f6100c3427284f"
+      }
+    },
+    "HSG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:01.732263+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HSG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HSG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4462,
+      "first": "2008-12-05",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 99,
+      "sha256": {
+        "nmquan.json.gz": "64552b3da2299b96e797f8535ecc0d8a050b9c6d53a499930d45dc7777e2c7e3",
+        "dnse.json.gz": "0f2ac0538558a7c7277072e7452e91a8294435d05a2da186dbcd803e989d0501",
+        "ohlcv.csv.gz": "c2884500e8a1e44e7f9d37a4d6dafc229e22f20e6a044972f6a76c444241501c",
+        "dnse.csv.gz": "6a7564cb9e2f02694da979ce5274bb5a03ef086040a8047368453e2d764b0d0c",
+        "audit.json": "5f259bba3957f08b2a616d6aa14d50be20dd47e169c53c2fac5cffec0313ce93",
+        "quarantine.json.gz": "4eff76f8d1377a14065f2e799b816a6b5aca44a7ced8ff27b72874c47a1ec750"
+      }
+    },
+    "HT1": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:03.706369+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HT1.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HT1&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4722,
+      "first": "2007-11-13",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 106,
+      "sha256": {
+        "nmquan.json.gz": "d19c41eaaa0978b87e9ff84509565080fd05046c926ecab898ad76fb5a28d804",
+        "dnse.json.gz": "a6ee8f5357c17c9abcaa1efffd9f5629eb1b7a62ad41da478893fb5d560d830f",
+        "ohlcv.csv.gz": "3e7eb6fb6237845ed6a7ce12eef9a95371d6a7eb05eae261c69a2472cda2d7d6",
+        "dnse.csv.gz": "5b172cde5baf545464e9fdb984d0e55acb5745cf223a67db69ee29c3e031d58f",
+        "audit.json": "c81fbe9d04cb0c17dd045ac5dfe0344e3943f9c80bfb6cb42701b3a0b82eb7d6",
+        "quarantine.json.gz": "4d80efc90cdd0eef5be1ddac7daa38178f306e047bc5a76a17195327bfc582e0"
+      }
+    },
+    "KBC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:05.309462+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KBC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KBC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4693,
+      "first": "2007-12-18",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "f1d49dfcbf53cf0c1d46629f9b41061cf8cafbf4763203735cd167e261e323f0",
+        "dnse.json.gz": "4c0122b3e5f682046bb21589d01d5ab7e19cefaab5928251fd8065372e482489",
+        "ohlcv.csv.gz": "a5036c33217aa4bf6ca243ec36094462fbe9b7768bc1c7233a0a0c146384d43a",
+        "dnse.csv.gz": "be31eece9041556fe9e1c373df54e35d7f1e7d3cd388774949537d3b3b5f398f",
+        "audit.json": "67f9d4c4cbaf0088a9e62f13f215ca2789ba548ed24e88e82a7a170790b7468a",
+        "quarantine.json.gz": "cdc4aee2e89441dd97d3d07d9ec52b6a44773e2a227e5da53e2041bf7d791aa1"
+      }
+    },
+    "KDC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:09.914416+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KDC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KDC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5186,
+      "first": "2006-01-03",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 14,
+      "sha256": {
+        "nmquan.json.gz": "cb662f49ede4a40f9952723e045fba6b727b273c9045cdfc40dacc7103f9174e",
+        "dnse.json.gz": "6ff8b421f344e25e56c245d76adb46e66cf13c321c6c6f8e0caf67a5d6e4a724",
+        "ohlcv.csv.gz": "cb38ad297fc1a78664115c9a658e0ca86550ad5781c0d9677183acc62f61fc33",
+        "dnse.csv.gz": "25ebbcc94508bb8f66e6549747d89261fc570aa6b7a1276599becb3228dc560b",
+        "audit.json": "24caa5ff17d4aa8ab7078abe4b2b03752cc65d651131c618d03913a54188b1fa",
+        "quarantine.json.gz": "469dbc90b4587a32aee87211204bc03cd9bf2a1af8a972930de12d11c1178019"
+      }
+    },
+    "KDH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:09.511187+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KDH.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KDH&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4172,
+      "first": "2010-02-01",
+      "last": "2026-10-27",
+      "dnse_rows": 3640,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 88,
+      "sha256": {
+        "nmquan.json.gz": "f2454c7eb262a92c028da2593adb5f21e31d897efc6b532983a94ffab1e28266",
+        "dnse.json.gz": "ca5129c833a85441961237c84c23876860f48d0d9cde85fe963c5d09202b5e36",
+        "ohlcv.csv.gz": "8366dbbb43a7505dd3e64a589fb746d1a507943055da1b027145ca5a5c97cebd",
+        "dnse.csv.gz": "96316cd68659866515507db69b977ca115a63d74b6441299b1015ee27dd1705b",
+        "audit.json": "381d55a72b2c780314ae2f9507fb7e3c5941d8e8cac95cdc02592a9f78028bd1",
+        "quarantine.json.gz": "c21e01657dfe8f1eae74a93ec9c23a4bf53907844009924063a465164d94a29e"
+      }
+    },
+    "KOS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:11.903834+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KOS.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KOS&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2211,
+      "first": "2017-12-08",
+      "last": "2026-10-27",
+      "dnse_rows": 2207,
+      "dnse_first": "2017-12-08",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "a2642efcbdab6259eeed311c78f891b632873ed2b4e67de4f4d69215cfb9bf7e",
+        "dnse.json.gz": "5c429df8a9d6424d4e4970f30ea40adf10bf5847446bd47f20285e076e8d789e",
+        "ohlcv.csv.gz": "3e85157109a0c6179c52eaf7a4c90a7febc517d0406e4f11ee67be8ced6ea0a9",
+        "dnse.csv.gz": "e968fd06935598105cca04f75ef9667e005bef668e84202e1f93867569e6ef2c",
+        "audit.json": "e7c86b2189fcaef82083695a9594d7812b4a138154ba4999bf2c610538f677aa",
+        "quarantine.json.gz": "fe73794a3d2b29ec33d8ea2bb88e5edc730145f497533473fd972e54cc62262a"
+      }
+    },
+    "LPB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:11.903579+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/LPB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=LPB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2252,
+      "first": "2017-10-05",
+      "last": "2026-10-27",
+      "dnse_rows": 2250,
+      "dnse_first": "2017-10-05",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 92,
+      "sha256": {
+        "nmquan.json.gz": "d38925eb725a10ba3f18e93d591c367e32a27c907036df6ea84c229f6a4bc518",
+        "dnse.json.gz": "98ed5bb74e6e6b3460c9cd24c3826b981388cc08e6c0d0dddc39a7f197ab12a5",
+        "ohlcv.csv.gz": "e4a277d1e7b7773318c895db3dee76a26cb3323657e554ffcbea994cda854ed2",
+        "dnse.csv.gz": "38f9030fb35aa8b991c752ea797a504b7d081717ad877485e9d0b46766e8cb33",
+        "audit.json": "03589ff08ebf1aed2a283f5c754b3fdc961a86d70d5f49a6ab361b0fc321e1af",
+        "quarantine.json.gz": "23f1185229d14cee7abf81e06042643751bafe0148d41d30a847c376e2304cf4"
+      }
+    },
+    "MBB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:14.030142+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MBB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MBB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3738,
+      "first": "2011-11-01",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 185,
+      "sha256": {
+        "nmquan.json.gz": "8546a67bf1889702a422e258c7f185902584c2f9c6cb7d0b8d6f9a3d7d0dcf45",
+        "dnse.json.gz": "adfdd1f7f68bc1bb835d1394b50fe0996f37d9bea0fac1a4ec564fc84bc623c8",
+        "ohlcv.csv.gz": "349bcdc594b6e9e6d07cefdc53fb7d7795dec5269de61df822dfa3f9e3dd45a2",
+        "dnse.csv.gz": "a67c944f8796d207b97bf0be82e32dd5885f8d59cd9919ef29507e14eaecbac5",
+        "audit.json": "cf267f3bfda4ab3258edd292137a22c5d26b9bc06572f171c2b5945b86dbd3d5",
+        "quarantine.json.gz": "e1c32f0655513b6cd3ab8b222faad2081cf5db6909457ae92f917b601301e653"
+      }
+    },
+    "MCH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:13.541740+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MCH.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MCH&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2443,
+      "first": "2017-01-05",
+      "last": "2026-10-27",
+      "dnse_rows": 2427,
+      "dnse_first": "2017-01-05",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 27,
+      "sha256": {
+        "nmquan.json.gz": "b2a141d75fa07a72fa5ccb84f0b8b7863817c0a5d9fba457671f11009e6e637e",
+        "dnse.json.gz": "f6ca83f66e22114d42eb0d174d0b0baf10ec12c8ad6c68ce01e7915396ef762f",
+        "ohlcv.csv.gz": "d141188e2990043d331d9919988e95ea377cad6a6011383ef9569158d053c3cd",
+        "dnse.csv.gz": "97e959956f117de8a3043456f5c1e8f21c0e68d9ef596b9878b9392adba72155",
+        "audit.json": "93b85f07c4e733ef5837312d564a61a2fc55e8957fc733e9e9f211e8c67f933b",
+        "quarantine.json.gz": "647b7dec761d603faa3af6f3d8eed94ee7f7b1fb8401ecd4b96035c124053033"
+      }
+    },
+    "MSB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:15.502560+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MSB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MSB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1455,
+      "first": "2020-12-23",
+      "last": "2026-10-27",
+      "dnse_rows": 1454,
+      "dnse_first": "2020-12-23",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "e9d6de719642fcdfe738ca5ca2f4c16f9155d7a1fc93150cc38e9dfae3e7adab",
+        "dnse.json.gz": "85eb251e24f9560fd30a25cb8d9fd99857b194015a5f5eb8deb45348422e714e",
+        "ohlcv.csv.gz": "c5d85d454b03add1370fcfa5dacb55ec1b1ca681f13e55bf0574bec07a00bb1c",
+        "dnse.csv.gz": "f117eb28b2cfa54f6116ca8c26254a0c6dfe603d4b024073865dc7a4f992798e",
+        "audit.json": "dcf0977c127b320bd3ae4c2811c9ae0435440749c12765bbc47bf050499f7ded",
+        "quarantine.json.gz": "ddc1c3a2a37f07d0235bc875b634257ee79e4b77fc372bf65957afd8a5d37dd4"
+      }
+    },
+    "MSN": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:16.834585+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MSN.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MSN&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4233,
+      "first": "2009-11-05",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 27,
+      "sha256": {
+        "nmquan.json.gz": "789d5ffd0421e55d59942091d75b9a726f6ceac96effacb77f540402f40237a7",
+        "dnse.json.gz": "abde41bab14e21ecdddd758973acd90a0e5827f570e8baaf98a963b4a7796013",
+        "ohlcv.csv.gz": "addeb52606843a9f99725a5f14db5082cae653a0ca44967efa1069f576be2e05",
+        "dnse.csv.gz": "b4d7827c06d0b9473b342f42425e03900c5cd0fbe1cb080b6781f3fb041580f3",
+        "audit.json": "26ad3da962c4ffd084eaa674e5f45df227de2ea2a782f433ac90e35710b66d1d",
+        "quarantine.json.gz": "dff9b623131ea6c3588e361700e521881c1e7ba4c281214b89ca77a7f25f2367"
+      }
+    },
+    "MWG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:20.728036+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MWG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MWG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3068,
+      "first": "2014-07-14",
+      "last": "2026-10-27",
+      "dnse_rows": 3065,
+      "dnse_first": "2014-07-14",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "71ef4a47fc5519c7b3b0b5b31da5c08ed3e9d6ec32ec79188b5142c50b3dbcba",
+        "dnse.json.gz": "bdf28a128960aa687d93ed9dd13a87169ce1f7132b14d44a8a33febbc15588a6",
+        "ohlcv.csv.gz": "26d7326534b38a02704ed7ae59aa22cb71f2eab7e028b5890f49ce363301b6c2",
+        "dnse.csv.gz": "7a15761d39fef0e6e6ab310ce224185cf833946f3bf070ceeb334ab93af634f3",
+        "audit.json": "875872585d1f449ab7550e9cd4a959e4f89abc60c803fc0a99de2d464397834c",
+        "quarantine.json.gz": "8b30cca2e9dae1c54920a95d8dd48f8baf28f0f6328f6679febceed11d9c15ac"
+      }
+    },
+    "NAB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:20.243856+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NAB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NAB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1502,
+      "first": "2020-10-09",
+      "last": "2026-10-27",
+      "dnse_rows": 1500,
+      "dnse_first": "2020-10-09",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "37e4fe9eb9db8f1d85f2312109955040d2111327a3977c403139cdbfd7f99bc1",
+        "dnse.json.gz": "e56b0d555c360f144c7b94176470f1302dff4ebe51fb4e9b92bb036776eaa0e8",
+        "ohlcv.csv.gz": "11868304d0c427507422c4141e4a6379ec25b0eda95e47df8461fde87fbe7f47",
+        "dnse.csv.gz": "4059cf87c98dee74d0f0cb49e66b74c8d2b1aad01d22875ad9bf74f0215c48ea",
+        "audit.json": "4ea43cb4c4f137838ba9416b18979b32d1412ee2fd06fb84d97987d80201e62d",
+        "quarantine.json.gz": "9c1f730f2c675908612d662a0d08e8911f6470bd5e3f49380e3cc62bfdcaf8a0"
+      }
+    },
+    "NKG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:25.197780+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NKG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NKG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3934,
+      "first": "2011-01-14",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 101,
+      "sha256": {
+        "nmquan.json.gz": "14de971d1acf2dd39caa3a3dbf3eaca1e74f933b2c81c27d201b7a152eacc2af",
+        "dnse.json.gz": "7af1bb676ae474522abe9ca1b0b021375e3a1c2dcf739d9d7a22b72ffa84ead8",
+        "ohlcv.csv.gz": "4ec48e5d94252b78d4cb26e579e46fb5ed2118c321c6a73a06141f8af5cb2917",
+        "dnse.csv.gz": "28a1b9356841bbf76e418bb90080eb90dfb8ee97f819f9d24e634453a5e2e58d",
+        "audit.json": "76465f351bca41414c98f75e72c8c2eeb77a6f97db91781b18d45bc9c8a0f985",
+        "quarantine.json.gz": "1a978f7551b5d9654624758ab997c45490fd0085e12555fcbcc91bc5762a0e50"
+      }
+    },
+    "NLG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:23.343774+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NLG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NLG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3381,
+      "first": "2013-04-08",
+      "last": "2026-10-27",
+      "dnse_rows": 3378,
+      "dnse_first": "2013-04-08",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 32,
+      "sha256": {
+        "nmquan.json.gz": "e7145138c2e72868eef25587583e31ca9cf8efe938701f3376b630b02a7c7f77",
+        "dnse.json.gz": "1e4d1759fcfb37ec43b6be5ccaa01fa85bbd1b79761e7af81dd77969142fa99a",
+        "ohlcv.csv.gz": "4b6f1f184e70b35d6ba61caf1dae822e0c3b2185b25c8b808ea651aa5d1ff01b",
+        "dnse.csv.gz": "f89b138acc31608b367f9c07209d5ff09e8907bdb9599cb55146d7d41964e273",
+        "audit.json": "975d0838960c044dd2673ed2e1ebd244a24d7f0217edaeff4ec01f690ffc980b",
+        "quarantine.json.gz": "a233f46d08a2faf02c50e36562761be2c91bbeb25b756fd079f4160e3f05898c"
+      }
+    },
+    "NT2": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:25.616598+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NT2.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NT2&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4169,
+      "first": "2010-01-22",
+      "last": "2026-10-27",
+      "dnse_rows": 3550,
+      "dnse_first": "2012-03-19",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 247,
+      "sha256": {
+        "nmquan.json.gz": "cb693d42d56a018aae7cda3b4230547baab249d3a7b6d66b5c95ecc30761674d",
+        "dnse.json.gz": "7e1c3d849a8ec40d8a75a2183a11e7eeaaab3d1f1b44a2770a39174183d52490",
+        "ohlcv.csv.gz": "c756b353606f303512059d6419903909201456bbe93831d95d009ff41908ca76",
+        "dnse.csv.gz": "2df27f3baf283f9332587de175af3e813b27adfb4bd7fa1f38e8bc113cad630e",
+        "audit.json": "08d9bcdc5c4a6b177381f0be95236ca04c1e8e15463d8300555b62215dde2dd9",
+        "quarantine.json.gz": "31a4d552150caf716bf9e8ad090c2c61eb6dfb41863945d461b1917ab12b42ef"
+      }
+    },
+    "NVL": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:26.645261+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NVL.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NVL&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2451,
+      "first": "2016-12-28",
+      "last": "2026-10-27",
+      "dnse_rows": 2449,
+      "dnse_first": "2016-12-28",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "ebc18774e4c0f01359b0ca1c6d94e491a58efe23be8b8e4364609be5be911c3e",
+        "dnse.json.gz": "41b9a4f771dc31d6e9da335f3e69970256afdf60fb7079d1cffa1414bfa28204",
+        "ohlcv.csv.gz": "56b4d25bd10d905e23ffb85313e613e0453687b670c741df311818b5f7ce4049",
+        "dnse.csv.gz": "d4f656ca687cc948fcf551563cb60538cbf614eced288aaa0a46aba5c84fcdc2",
+        "audit.json": "a6b96fdf41af5f90f4020a3c608cfc68e65052447a70e4779220e2f1dc6533f6",
+        "quarantine.json.gz": "9b88aca423b48cd503759e2428bccc2ee7e0c3be3be52416afed9146587c8df1"
+      }
+    },
+    "OCB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:27.207503+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/OCB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=OCB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1430,
+      "first": "2021-01-28",
+      "last": "2026-10-27",
+      "dnse_rows": 1429,
+      "dnse_first": "2021-01-28",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "2613b7777cbb8dc79542e5d20ec95f74dde00e06035d2e52cd0b545c641b5992",
+        "dnse.json.gz": "d4d91c8e844628fce4f5ff41dcf67d2c0b82ae2858eecb5f6a43bee431c0b790",
+        "ohlcv.csv.gz": "4c8ab765d3dac4790a9568b775c35ac8863ded5b23a6b1e45ef0048892f6170a",
+        "dnse.csv.gz": "6d856e745a900e417a2574e2207298742d7b4d8cdc96141b61cac1d3ec2b3f60",
+        "audit.json": "f9d02a3f7e370909785543263c575a786e8e2f8eccb334f55a92344b04232f7c",
+        "quarantine.json.gz": "219c8e1250a41d57fae3a0f1dfc89bab532f9573b764ffb041f69b02bca5d9ae"
+      }
+    },
+    "PAN": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:28.719509+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PAN.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PAN&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4925,
+      "first": "2006-12-22",
+      "last": "2026-10-27",
+      "dnse_rows": 3635,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 18,
+      "sha256": {
+        "nmquan.json.gz": "3681399ab41ff2cee4c1362460b6c6e9d1a00162dbea049f1775bb0d804467f1",
+        "dnse.json.gz": "aa52750c077810269ca3f0c4bef970aa0006725de5132e326ca90f1d9f81f7e7",
+        "ohlcv.csv.gz": "ccffdde779c25eefbca53d5ee9d7c2a066ff89a61a5c16415f3663c986cf1bed",
+        "dnse.csv.gz": "ae425445d4c26bba2503237d3a035c8769ad3b2f5225b8b067bc697c57789d55",
+        "audit.json": "912c576e09a59306d504f36afe27981b0c18d269b84a9b40f8c4bbb7d010fe19",
+        "quarantine.json.gz": "b31d0f296c748dfd1feba9c9064eca366b755138b459f7105aa61584c520fcb0"
+      }
+    },
+    "PC1": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:29.007959+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PC1.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PC1&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2481,
+      "first": "2016-11-16",
+      "last": "2026-10-27",
+      "dnse_rows": 2479,
+      "dnse_first": "2016-11-16",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 22,
+      "sha256": {
+        "nmquan.json.gz": "c49da19bde2bc329f5485a1108f3b6b174c524ccc932665fca278675d07198e3",
+        "dnse.json.gz": "802d035d724a93f27a4ab615598b8b31eda2f445de2848a532e08e80aae50f5b",
+        "ohlcv.csv.gz": "c01cd46cc1c66167d39cf58d7a413698f7e22bd2fc8076c4d6fa41be36535f45",
+        "dnse.csv.gz": "be8e3f8ed4538d31cf819c336e16fb5bcf786fecc2ff9e67ae5feb898651006b",
+        "audit.json": "64d02e35d7fb23532c175e69ded9c29e207617914843529f0e19e69bc00b5a06",
+        "quarantine.json.gz": "bd973c01195022c13ab5d3f915fa6745689b9cb6be2d7bbb982251031292718a"
+      }
+    },
+    "PDR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:30.809545+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PDR.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PDR&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4051,
+      "first": "2010-07-30",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 60,
+      "sha256": {
+        "nmquan.json.gz": "3694824ba3cde5b066ff6a02720126a656d9cc9b2a02a63d3aef548a610e1340",
+        "dnse.json.gz": "acafdff40a0ca982996c73a8a2865a9b72b4a0a325d91db637269dbb743e773a",
+        "ohlcv.csv.gz": "ef5fdd385651a02abf28c8b2115103d323623555e508d444060551bbc39b7ce5",
+        "dnse.csv.gz": "19bc08d68fcdf2c3a79f9a411d97e165bae3dbb631b483553d0e43b550c886d9",
+        "audit.json": "dd731e91dcc63e8ca6d0a5eac4afdabe5afef1406b5faf94f737dac33a289eb5",
+        "quarantine.json.gz": "5c1a7c65308ab4213426d8a1d5a5e4e0fc9b1bb3eb11284c22b083f1d53c47d2"
+      }
+    },
+    "PHR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:31.199007+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PHR.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PHR&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4289,
+      "first": "2009-08-18",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "aee279513fea119aad0fc6fd1d26926a3238293ff15da06160b8b5b350744536",
+        "dnse.json.gz": "ff4ca0dd0607a571d192009448920861cecb4b016926e5b9aca9305229a53825",
+        "ohlcv.csv.gz": "cdf359147b21dfa5915252b2675b35533831a496f5435bf0d9f7100e2242a1d1",
+        "dnse.csv.gz": "9a6b34361e27bdaf6e1bd5de0293339e255c96eec60c72aecf2088b2c3fae8a4",
+        "audit.json": "21832034d1b82f2fc6caa18dab50d6897d3afc3e384ec6c678a9b67865daab75",
+        "quarantine.json.gz": "ab6f21bced70c14dcdcb5f85dbefe1e56c613b4cc02673527c58f00c51800eb1"
+      }
+    },
+    "PLX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:32.229731+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PLX.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PLX&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2376,
+      "first": "2017-04-21",
+      "last": "2026-10-27",
+      "dnse_rows": 2374,
+      "dnse_first": "2017-04-21",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "addd79bb06a96b9747e4913b6f2a6f0d626e793f649a4a54128fd66ffa5629d5",
+        "dnse.json.gz": "92cf576c1991bf3b2679f0916893af8143d59bbccd0eb2a6973ea23962fd9608",
+        "ohlcv.csv.gz": "c4ace6d9b87ae6af2d9330b29427fff84785eb89e02c94864ca6f04860ddc933",
+        "dnse.csv.gz": "a91a767df11deadbedaee08a162536e655a42e93e06cf310dc0cbdf1c14a233b",
+        "audit.json": "a2c7e2bc5242c20526d5f2967e113863a312875b6f8acacce5e2c3a7f7cfc2ad",
+        "quarantine.json.gz": "feffca6740542bd647010a539dfc64f3720a92fe90c8fad08150fab47ecec64d"
+      }
+    },
+    "PNJ": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:33.109186+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PNJ.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PNJ&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4392,
+      "first": "2009-03-23",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 20,
+      "sha256": {
+        "nmquan.json.gz": "6aa7ac332c2329ef57c24af295019c6ca86d9021c12bfe809d7bcf3f60be0ad0",
+        "dnse.json.gz": "23b32171ac36d163f02d234909b7360352300ab9c4b60dc2a738f9d70a2ae1a0",
+        "ohlcv.csv.gz": "eb1e50c5b18a80cc0fef2393b46e175f8053ca3e6e8cedc502bb5ca057b10b1d",
+        "dnse.csv.gz": "746c12868a1a74e19b4812adc17754d4d1cb1c27d17425c6e281aa7761f632b6",
+        "audit.json": "4c37cbb2d459b5872b2609fa84cbf5d8d31d3f02ffe281786e8d7b325088025a",
+        "quarantine.json.gz": "801820d12aacb1fa6bd8a54a73e73f3795deafd4931c4d104218617157df9a78"
+      }
+    },
+    "POW": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:36.145769+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/POW.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=POW&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2151,
+      "first": "2018-03-06",
+      "last": "2026-10-27",
+      "dnse_rows": 2149,
+      "dnse_first": "2018-03-06",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 21,
+      "sha256": {
+        "nmquan.json.gz": "3b27e6dab13089c9f0093006849453b37367fee50101065f2d39a82b5bed634d",
+        "dnse.json.gz": "9b9d2b9cd445cf6eb41d9d90cd776dd20ae2702da8a441b2321d0dd96bf954d1",
+        "ohlcv.csv.gz": "42e1b506759ddef6599fe7b324069296b097adff013e30d14348cbcf8aa4ea7d",
+        "dnse.csv.gz": "7d025691f86d976f97be8c14f59becb0c54385a15839790744529ff31d1d66d8",
+        "audit.json": "baa38d687119818da5bf9090719da22cb00b425f7ac9e5755d98f67e69a0e394",
+        "quarantine.json.gz": "b43de290a95b75435906c1646a06c5462f52fa9364b473e8f4096d93a85d510b"
+      }
+    },
+    "PVD": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:36.011454+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PVD.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PVD&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4955,
+      "first": "2006-12-05",
+      "last": "2026-10-27",
+      "dnse_rows": 3640,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "14d0197f564836d062fd087e3300a061793bd90184ffce72cc169c482bc06a65",
+        "dnse.json.gz": "834f5ffadd771aef566bb2fb0be35b54c4dc5976639ae6adb97d02d2bcbbed55",
+        "ohlcv.csv.gz": "897385a1f58f3a0ff51acee0b131d58babff985ce4a1bb0d713cad6a40321cc4",
+        "dnse.csv.gz": "a4176108f414c14b97240d4fd6385428b3005f6bad501eeaf696658966cc6ee9",
+        "audit.json": "3fbf58cc9baeca41ed3648a89e6a4a6511b68a6e2cd87bef58dbe65abc236e97",
+        "quarantine.json.gz": "2cb7342af70e5f7b7ae6fce4cc4b51d88625114c560e08aa85ed5a7df45d25fa"
+      }
+    },
+    "PVT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:38.211914+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PVT.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PVT&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4703,
+      "first": "2007-12-10",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 69,
+      "sha256": {
+        "nmquan.json.gz": "40c3904efb02dbaa94936353d24685b20998f3ebbfc28d2838611725c76ffe43",
+        "dnse.json.gz": "238996c863549f88cf163a43f28b8d0d87531d44f48b7c1644cccc9a83b7a406",
+        "ohlcv.csv.gz": "fc4a8a8f684111eb8457bbf769fea65b757eec952ec9537244e4924494565914",
+        "dnse.csv.gz": "4e2a2139f35da625f63014d8b24bbd279f6d1e66149ab04db3427f6b5f2baa28",
+        "audit.json": "1d16abc71b26f2d6023363391b2355ef0ae43cdbd01d7d2fc23302792000eafd",
+        "quarantine.json.gz": "011e10bf38884983f6833c6105dd003b725a70b26d4be9c44422b521cc6ab9ca"
+      }
+    },
+    "REE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:39.327464+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/REE.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=REE&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5186,
+      "first": "2006-01-03",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "5d4bb88141e5c84c9679612159dcfd23f3b4bfd2487b47a5b6ae27c9b10d4119",
+        "dnse.json.gz": "e9b03e48be7edded19aa9bc67213ba56d91b3f60a41b1a9f2617887d05fd6e3e",
+        "ohlcv.csv.gz": "5babb736026adf28b8e994f19c81ac706b86b8e8555255261f6a8089034b31c3",
+        "dnse.csv.gz": "0c8193b617ff447cd594adeb21021bf633836a4d8e521fca3b9cfed3f59e204b",
+        "audit.json": "10375b949ab802a3812387bc5927817730218a9c7c97ce17e66a711ddd21d808",
+        "quarantine.json.gz": "0fadca7dd1545ce22ff00499152437984134ccc9b4b8d2c23182033adc0e439d"
+      }
+    },
+    "SAB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:39.607286+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SAB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SAB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2467,
+      "first": "2016-12-06",
+      "last": "2026-10-27",
+      "dnse_rows": 2466,
+      "dnse_first": "2016-12-06",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "04ac4b97266d882197f6481cc68a8123d5907ecc595c0fb04b6dcc6e0935a1ad",
+        "dnse.json.gz": "599f30558acabaeb976e5fb2f67249efa7edd249d1295013284ed4a103f882df",
+        "ohlcv.csv.gz": "c0231d38fb4a4688fad557dafd22cc9be504e1f1076dee76b235966ae85ff789",
+        "dnse.csv.gz": "5ce4dccb21d092b12085cc9fad42bbcac257b099301ce70c114031280c7b1de5",
+        "audit.json": "accce54f6b1211789fdecebc23e5fcca7116109dcdf21d79804b34885f55b8b4",
+        "quarantine.json.gz": "4201d8ec74081b97d9f3b0f50e2c4e400f0351cc1236977523c112a83c832a19"
+      }
+    },
+    "SBT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:41.227946+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SBT.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SBT&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4656,
+      "first": "2008-02-25",
+      "last": "2026-10-27",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "b4fad11b41367cd72763b4e5e250f5278bc3ec9dd92e27d6da1ebb30206f3949",
+        "dnse.json.gz": "41fb4dd1091a87174259a34090bf82f5489610fbdcf12209fbff96fde593fe08",
+        "ohlcv.csv.gz": "ec209b3e50ac9c0cc25690959a5c75d73d9eade31669c701ca2d811aa90c7e2c",
+        "dnse.csv.gz": "e4582ce57e8715a6b3b984619b65188f61dad3eb11b9edc62c24a249077d9339",
+        "audit.json": "c422035579d0b42e57409fa9a9386e0698b9d2a7a8f758134d09506465341967",
+        "quarantine.json.gz": "57e0ab27ce75951c6c53d368d1ce83a739aa84792db23649e329e9d8f8331387"
+      }
+    },
+    "SHB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:41.641685+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SHB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SHB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4372,
+      "first": "2009-04-20",
+      "last": "2026-10-27",
+      "dnse_rows": 3607,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 460,
+      "sha256": {
+        "nmquan.json.gz": "7bf531f87269ac240dcb668d79210dec05ff6b1e510bccd7a1104d1bfda17995",
+        "dnse.json.gz": "8761a6582133e14b0fbb627c1b2c51190122435fce73bd0faa4490453ce0cb91",
+        "ohlcv.csv.gz": "4c4ce15d46ff1504f23c9d70d325295e1f3801a75edb15e17c7d81b1a120f391",
+        "dnse.csv.gz": "6027e0f0b50f3364222f1cdc488164ac8cd4d42631620d39924fe4195ec3aa07",
+        "audit.json": "ef7c501a8288d8d7e601fc34bb1eb084bbf9698176b67d94342935d30e28ec19",
+        "quarantine.json.gz": "3422484d8864c54ccb63facba59dfb8664a6c8df8b1f9812c6d2b646e7c93d4b"
+      }
+    },
+    "SIP": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:43.099686+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SIP.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SIP&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1843,
+      "first": "2019-06-06",
+      "last": "2026-10-27",
+      "dnse_rows": 1835,
+      "dnse_first": "2019-06-06",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 36,
+      "sha256": {
+        "nmquan.json.gz": "dd92d4d7b1eb1484e239e99c7eefea53ef28e6913c29a51e4f03a8fcdec4f5c8",
+        "dnse.json.gz": "4f25846486952331d65c984e98fd13f44d521954dc5c38737805a001692c7f74",
+        "ohlcv.csv.gz": "41bbec22d23fb28448b45bf75486de858b3bbea41884e893a8a0ddd9300d477e",
+        "dnse.csv.gz": "50ec1602e9725407cf482c5214d6800569834df11ff90a141eb7c0cefc41b0f5",
+        "audit.json": "0a1bab8b5375d1915b7273aefefe1dbf6f317eba7f35d84d6efa98b737974645",
+        "quarantine.json.gz": "663b83f00d99dcae7b69f659597b4645c7b56176b9a50ce90eb013613677e2a6"
+      }
+    },
+    "SJS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:43.733112+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SJS.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SJS&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5062,
+      "first": "2006-07-06",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 33,
+      "sha256": {
+        "nmquan.json.gz": "7ccbbe0d49de7fb7fc63e179355066b0f7ec28b5c886dfbe91422c14afc1eb4f",
+        "dnse.json.gz": "575d8361416fd16edb5317e8d39139414c77dc36079e234216e327a8831a9437",
+        "ohlcv.csv.gz": "345b9646340fd05342fe99c4d688485743538750391753af64c45425f4943b65",
+        "dnse.csv.gz": "be8ce3c0674b222f297e2a63566edfa07e25cfed877d92e1aa74d438ec59092e",
+        "audit.json": "6eedf803e8a975789604a40aaa498a5040ec74cb73ee66c08a144e2ad6adcfd6",
+        "quarantine.json.gz": "dd8ec53dd3ebf79c398d258fec9571a59410d27c3c31934a034c49a7c90f267c"
+      }
+    },
+    "SSB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:44.639451+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SSB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SSB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1396,
+      "first": "2021-03-24",
+      "last": "2026-10-27",
+      "dnse_rows": 1395,
+      "dnse_first": "2021-03-24",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 13,
+      "sha256": {
+        "nmquan.json.gz": "aafb2a1b39c429021e87d7696f03a8a2bb4c2a0c47c4cbaef068ce9d766bd164",
+        "dnse.json.gz": "adb4a059c7e23bd2f4c8a6d1b57abf72fdc9b189fd15858b60ee4307158fa21a",
+        "ohlcv.csv.gz": "36607b647fce7350d1c082e2127f0804cde9689018ca41d0b50829a51f25b7ac",
+        "dnse.csv.gz": "e8d4832e7d27f094e4217f6a3b9cdf6866e9e95bf853240d5164da7ed51164d9",
+        "audit.json": "51fc2585e70a328d5c0349d844f36fd122bce6af3145f384745a379f22017254",
+        "quarantine.json.gz": "ee08469f88d70e1159c6faa2164b02559cadc950b2c933c266914159b3c4798e"
+      }
+    },
+    "SSI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:46.027525+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SSI.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SSI&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4937,
+      "first": "2006-12-15",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 59,
+      "sha256": {
+        "nmquan.json.gz": "be795c7e383f8c77fb5d1910809bf30d3652c9284e12573292453574ba62fc4d",
+        "dnse.json.gz": "7c79567a6b1835c5a91a79322564dc6441a02043367ad396351eaf375c7cc0dc",
+        "ohlcv.csv.gz": "473740a707dccfab8ae880b7653f06ed357382ec500c77e9259ca69071b21011",
+        "dnse.csv.gz": "7f19c5f728b41e496a824d4d9279c5261b6b7c40a5cd5365db92302cae922c48",
+        "audit.json": "e5e391b998ee974647d32ad29bbc7852f94a46caa88696cca31e10d5a86969ad",
+        "quarantine.json.gz": "6c0f4eb5a0ada5c11846524c0647f7421d56540b41aadaeb2da26a48e7201983"
+      }
+    },
+    "STB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:47.106038+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/STB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=STB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5058,
+      "first": "2006-07-12",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 21,
+      "sha256": {
+        "nmquan.json.gz": "deecdef9e555d5df082c12bd23008ae89c7941e2f498083a3b7203c2789501d5",
+        "dnse.json.gz": "7ba91954c4dd832ba866b1aebf8ede69c1f29e22c932ff4c3ebbe188001d4609",
+        "ohlcv.csv.gz": "10139a7e53d984c808c9084a47b03e357ed03afaccd19af2cd0217b64ce234d3",
+        "dnse.csv.gz": "e30cc3e1e5f9dd9a15bb40320cdb946495ca455bdc88332760418e7057ce15dc",
+        "audit.json": "bc579832fbc410b8b50f809b600deb87212514b178c0aa0ca0eacc9be2f117fe",
+        "quarantine.json.gz": "ad01f4b50d7cbc737d6b738b935f197c3e9f4ea18c6e98d4a084ee1dbc705610"
+      }
+    },
+    "TAL": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:47.183223+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TAL.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TAL&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 687,
+      "first": "2024-01-09",
+      "last": "2026-10-27",
+      "dnse_rows": 684,
+      "dnse_first": "2024-01-09",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 2,
+      "sha256": {
+        "nmquan.json.gz": "fca6b5221786e2eb2f5f78c9a73aeaff81e556357f827fd401e1465571e6314f",
+        "dnse.json.gz": "2f39481de5b29308e6063de7e3348a57c9959baab0d444b03e37ee9550dabcce",
+        "ohlcv.csv.gz": "ff6a5a0aec7607a30a67db8c3b8acbe316c35f91883c12608365fa141ae43027",
+        "dnse.csv.gz": "aaf18e51eef1cc94283c5a3d5dfaed0681b2ca3ebd0769625b5a66e4c79fb9ad",
+        "audit.json": "68cb71c92e3ebf57bc1376d7a2e2e6737ee6ba32c6a5723513514fc2bff3dd68",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "TCB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:49.404160+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TCB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TCB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2099,
+      "first": "2018-06-04",
+      "last": "2026-10-27",
+      "dnse_rows": 2097,
+      "dnse_first": "2018-06-04",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 16,
+      "sha256": {
+        "nmquan.json.gz": "d9d4f41e8b070f2ef3f21f5a0f9973736acc3bbc4f3eb8b53b48886c2a5e1a4c",
+        "dnse.json.gz": "47a6b5ae1c93b05984ba52839bd2186890281e1988dc614bb4fb4b8ec1a2973d",
+        "ohlcv.csv.gz": "868a583376cd61e56a680fa13f12c9aea0dd21c85bc09d1b64222c96b50fba7e",
+        "dnse.csv.gz": "f0983029649d3d1dabbdfd25fad1fcc06d54516db6eab8961d96f70a487d4a22",
+        "audit.json": "a04b5336af7f5c88057fc8db9e83a13e01f2a3e0621d89e5f3ee4e1ee34ebb78",
+        "quarantine.json.gz": "f321b3a59f5bbc0b232345caee42663cbfce2cc0c5f084b70b1f62530af3cf23"
+      }
+    },
+    "TCH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:49.212471+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TCH.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TCH&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2511,
+      "first": "2016-10-05",
+      "last": "2026-10-27",
+      "dnse_rows": 2507,
+      "dnse_first": "2016-10-05",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "4937fc38e800a207e59171d2d285df8ca827e8ae588b2a5e9d12b4ca3e08c38b",
+        "dnse.json.gz": "429fed294e58625267855cdd19f72ee3117567c442b39d8a2834d7da90ffb32d",
+        "ohlcv.csv.gz": "a3676c463a9be37343df7a86416926a588fe4599cc39813715e841d06ccdb873",
+        "dnse.csv.gz": "76a2e480364e9f69c6f1980908216594183835e5e4fec8a62a126e64a5a79a04",
+        "audit.json": "8cfc0be9fca2d7688d3e42a8a94cab1b7958124cdedc50197423c393d7760645",
+        "quarantine.json.gz": "8563f87f52de7adb0800272d154839c57788b55911ee850b0cff642d2d2ad677"
+      }
+    },
+    "TCX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:50.554032+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TCX.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TCX&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 253,
+      "first": "2025-10-21",
+      "last": "2026-10-27",
+      "dnse_rows": 253,
+      "dnse_first": "2025-10-21",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "e9c34a6ca3820a70380274ce22d8e85c24e092439a15257adabb098ee7f4ffcd",
+        "dnse.json.gz": "07b728bb49de46f2afb2b825bf515ac464beb12bfd34538850c3fa425fc95b39",
+        "ohlcv.csv.gz": "88e5756f1463d1d6d1a5c1c5225ee5f8d3d1a57a4d2e1bb2f1e7cd4d695445b7",
+        "dnse.csv.gz": "63dfdb2eac903298a10e407ef8c7bb894844924ff3d1d5e2297bd3d85324f1c3",
+        "audit.json": "1b86691b116ed251823405ff9992b30cbb942ff68ccbead18d197f702e85fa87",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "TPB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:51.412138+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TPB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TPB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2128,
+      "first": "2018-04-19",
+      "last": "2026-10-27",
+      "dnse_rows": 2124,
+      "dnse_first": "2018-04-19",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "a8b1466f1ed1b0a3e8f8a41ab50b323c11970103c65c2f23967f944424bcbaee",
+        "dnse.json.gz": "60616f8be004518b82a0480e4b3f40fd878654900d4909391609cc8a4d76c570",
+        "ohlcv.csv.gz": "4802981f1c4a8b33d93262cf8bd2950bf8bf53055ed2749ec2897f96d17b19c5",
+        "dnse.csv.gz": "134a88751f6ff785c7eda5a4db018fa367658a02bb0ec1dfe1b633d4f57ba55f",
+        "audit.json": "fbf8cd30802e7b9274ea4607e61c7f52e0337a4bb302a7d0b850a03b29352b58",
+        "quarantine.json.gz": "ddd9a240687fdaad5ad0d968ec23897f071544681a134eb3938cd83c3e035f01"
+      }
+    },
+    "VCB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:56.920242+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4324,
+      "first": "2009-06-30",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 22,
+      "sha256": {
+        "nmquan.json.gz": "a1442a957adb84a8edd279d552d468949e6bdd137e263ff14c859dd4e01b7dc4",
+        "dnse.json.gz": "8e677ecfae8298ab287a081c621481ef7b5f56caa053d49903f8469d19572cc0",
+        "ohlcv.csv.gz": "0da8e23679e226645ce2644018004ac0dc9ac0d29c9b77e5102cde65a3d0f8f7",
+        "dnse.csv.gz": "c2c32af00851ac7575cb14fb278771d9fa34f0441c99140c512283cd2ca0a99b",
+        "audit.json": "d572c443653beaf1651395f3dd0b19c2e0fa26eedbd2c58fe727757b6a4dcd3f",
+        "quarantine.json.gz": "a88941e1776d8e3239928ceaaf2a779068d4dcde4e2aad3d8f4709797e1c5957"
+      }
+    },
+    "VCG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:54.519373+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCG.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCG&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4524,
+      "first": "2008-09-05",
+      "last": "2026-10-27",
+      "dnse_rows": 3412,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 29,
+      "sha256": {
+        "nmquan.json.gz": "e5ed8fd0d71b7b94bfd15eda0f6b0352d1051438057ce76e84f660af3b6fe53c",
+        "dnse.json.gz": "aeb0a35da05aedef2337c787300421c305518ef3973b1d684b290788a6abe0f2",
+        "ohlcv.csv.gz": "7fc7d5060e3a6101af2ce09176a42d3e9cbbdc3d647d8b69d0fada9aa1e427df",
+        "dnse.csv.gz": "a95a842a04e7edda5c2be451303413a4c6e0c1f9fbfcbc1d3713e39dfed8306a",
+        "audit.json": "d46bdd4f89398c4b7f0b4b02097d801c7e79a99198ef726645a609c09b123289",
+        "quarantine.json.gz": "6722f2cc4bad9e93eec2105dbfee82a633e65d990a0132aab290d155abca7137"
+      }
+    },
+    "VCI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:56.632334+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCI.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCI&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2323,
+      "first": "2017-07-07",
+      "last": "2026-10-27",
+      "dnse_rows": 2320,
+      "dnse_first": "2017-07-07",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "d639c924cd063cbd7ac3fd68820ea09a4fe3dc4964e75aba1e87d6bd3f0513ba",
+        "dnse.json.gz": "9af69ee1e139a9fb2f31a6bd03845947311512de6361ff0ae218df84a5475011",
+        "ohlcv.csv.gz": "40efce7d21e11e8971adb8a3d782c0bebcd98849c05367439256af835c1bf481",
+        "dnse.csv.gz": "33ecc92cfe1ba93321a32c0a4f6d1b4d10a9b12052a0fe463256690f0856b2e0",
+        "audit.json": "92ccf0371119c79f9bd6f7c9a147bb25ebe9860b390bab0e6fdb8db4e1e5a3e7",
+        "quarantine.json.gz": "52b921285c30f5683433227b49a068047d547b2c8fb7684cc4757408512cec65"
+      }
+    },
+    "VCK": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:57.815502+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCK.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCK&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 213,
+      "first": "2025-12-16",
+      "last": "2026-10-27",
+      "dnse_rows": 213,
+      "dnse_first": "2025-12-16",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "4de7983ed6fca2f503f968c1286349dc4a2d8621f86e33f6ca36b5f09cb54759",
+        "dnse.json.gz": "4d63bb4a98fa0f04743ae20a24b3a2c342d0f42a416b29da2a3a95d0be6f6b11",
+        "ohlcv.csv.gz": "54775b6e191ce91881afa0ec3e8d248e7d89acbc9fee1434e914b726f538df8a",
+        "dnse.csv.gz": "b12e42f1dcc7038395dfd31f98c91a485b8397bb0087f2adbb7e628a0409f3d3",
+        "audit.json": "3adbf853b9fe2ad9164786cc1c13f6ba0e51bf93228b3343ce2ea9504c29b830",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "VGC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:59.702377+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VGC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VGC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2746,
+      "first": "2015-10-15",
+      "last": "2026-10-27",
+      "dnse_rows": 2741,
+      "dnse_first": "2015-10-15",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 26,
+      "sha256": {
+        "nmquan.json.gz": "8220080a354e45da4d4067996fabddb55e3574aa53ae29a89ff93769f0d09de1",
+        "dnse.json.gz": "2f01ce0f12c39f703ca90c0908724551af0f93f9a7b6d9b7ff35b0de02c04eb2",
+        "ohlcv.csv.gz": "6b8f5b7889a45dc5fe465933d46ad424e1401b415052918843cc7400a06f6540",
+        "dnse.csv.gz": "2ddc5bb4c288bbb3267e3efa0504b6bc52d669a0ff16b4bf6821e7ab50a87ca0",
+        "audit.json": "c7221048033b29f224b5a679af60caeb98876771a2d5a5099a6256fbad341878",
+        "quarantine.json.gz": "729192d326c69943ec100298e7ac64a4ab77035274bbd1f654675dd909628200"
+      }
+    },
+    "VHC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:22:59.513294+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VHC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VHC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4692,
+      "first": "2007-12-24",
+      "last": "2026-10-27",
+      "dnse_rows": 3640,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 31,
+      "sha256": {
+        "nmquan.json.gz": "cc08f434bf2ae19bc61e60b6040eb80ce4040b7519c3531bf85463f8d9938ec1",
+        "dnse.json.gz": "7f33f634db3b9b1544fedeaf8be00d7ee4ea319a34c8de3daa8a176ebf70d520",
+        "ohlcv.csv.gz": "33905eda14016dc0839923d5b61dbcf8c73b84c8376f70ed7f7a7cdb32a9b8e4",
+        "dnse.csv.gz": "20029f6760cae4f23323d21228d82e588b7a1cdb37fcb892e9ec9646ddfd71b8",
+        "audit.json": "bab89421c490717cae04cf0ad70262fbfd9c101f8e954f99ed0e8913892db5e3",
+        "quarantine.json.gz": "e070a3cb405b7422260e905cf59df1c7024423a0ec19924d0d834e47166c191c"
+      }
+    },
+    "VHM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:01.636144+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VHM.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VHM&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2111,
+      "first": "2018-05-17",
+      "last": "2026-10-27",
+      "dnse_rows": 2108,
+      "dnse_first": "2018-05-17",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "f91af3a7a79f0a7ac0054f746bea1fd62e1837d81a3cc034678bda48521f948a",
+        "dnse.json.gz": "6f40bbeece8801c144641509ffed14058030977899629d6611da5fe13818420c",
+        "ohlcv.csv.gz": "222359ee755a8dd3cc24beaa1aff407145b90216606922fbe80a7a353fbcd283",
+        "dnse.csv.gz": "62d7120ed444bc5a1d99249447e738d0de8da5eebc4b9142dddd52a03e073eef",
+        "audit.json": "ee88116968a7257d1f14fc1611fbd945cc04e3f8d300c42669cc3bfc197b84df",
+        "quarantine.json.gz": "e38167838602dfe2dd0cbae0b5ff0dee5ea5a5f04f5a6dce5f528219dd860347"
+      }
+    },
+    "VIB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:01.110662+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VIB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VIB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2439,
+      "first": "2017-01-09",
+      "last": "2026-10-27",
+      "dnse_rows": 2436,
+      "dnse_first": "2017-01-09",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 137,
+      "sha256": {
+        "nmquan.json.gz": "96390b59b41b01ce2e50c4ed26f773297d5252bf4349c4805f6a7dde0b5628f7",
+        "dnse.json.gz": "b1980dc31455c3125248243d1f9f438ba4beeac113a25055f7543d08a33f20a6",
+        "ohlcv.csv.gz": "c1361067ec492e4920b90a1b027ac062d50b930f1e904d18832f7f98130292d8",
+        "dnse.csv.gz": "2f1262f692d66927e7c2ffff953f404e749742a4e072b78e7f3835a15dc4b2a6",
+        "audit.json": "08bd6f39f1cff28bb0186ab146e2b9f551a461f39c646776054529c007d56a26",
+        "quarantine.json.gz": "6da65cfc453e22edc74991ddcd63c858bfeced314857e8d3003cfb5e1a619971"
+      }
+    },
+    "VIC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:07.012413+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VIC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VIC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4761,
+      "first": "2007-09-19",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "016ac044a8a170efcb64abd5a1f10e23b2a73f1e8d0a1a6af213b8dadc10b05c",
+        "dnse.json.gz": "00f40df71deca90ffaeb5cf1d3ec27789006c2dfe4cbfde40ee55f8bb7ffb462",
+        "ohlcv.csv.gz": "d49dacafd0ca91d1be8a14365cc3792f7a0a3ca181af932889397025da60e4cc",
+        "dnse.csv.gz": "07335a512f7fae186eec330e8657622d2d42e8f6d5a17539bd3a1ce2933b30d6",
+        "audit.json": "cf7c6e9f32257a28dc6f9160561bca9dd21437c75b8a73819401e3d12d6e23cd",
+        "quarantine.json.gz": "a50188e4b684d21c7e56a6ee4227d451938ada60ea7899558c90399e8257eb4e"
+      }
+    },
+    "VIX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:04.743796+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VIX.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VIX&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4190,
+      "first": "2009-12-29",
+      "last": "2026-10-27",
+      "dnse_rows": 3349,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 597,
+      "sha256": {
+        "nmquan.json.gz": "2c51264dcb5fcb4dd99fded2027e157f2ab200ae0b68948d6664e180636418bc",
+        "dnse.json.gz": "a4f85363ea76f2fb54710a2a8ef427bd5a025e2e951da602a80acbdca9d11dfb",
+        "ohlcv.csv.gz": "e04dd62d2d490a777c0220c3462233652f5e0dd4bbf6d795b7a61abde7a7dac2",
+        "dnse.csv.gz": "01fea843fb7b209b1ba788da4cfdd5ab4858ab473bd14ce10ec57cb8794c33a3",
+        "audit.json": "d010e92ec5e50eb1789d451d1a7d7f2d086dd6aabb1eb0f74b86bba447b92966",
+        "quarantine.json.gz": "25d16cc1ecb0e5f69ec96f575a321710369b3f29df7a94ca2ee9ad2830263fd7"
+      }
+    },
+    "VJC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:06.603225+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VJC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VJC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2413,
+      "first": "2017-02-28",
+      "last": "2026-10-27",
+      "dnse_rows": 2410,
+      "dnse_first": "2017-02-28",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "466618caff9947136a378c8c45cb0680e6f8d05a57dd2aa9d5f54412f92d66ee",
+        "dnse.json.gz": "a1b3f9367ecd6e6c25cb16bf2f333c9b1d76feb626856b5d3933789a4465bdaf",
+        "ohlcv.csv.gz": "8b6b8bf1e5d275ca9c579469d98e29864e3be881a04e6ab86e9fc90765836bbb",
+        "dnse.csv.gz": "a44bfa96a8f4aa987b387ec751dcf0c2d814c42de474d9c7eb9a080a24decc42",
+        "audit.json": "445541967957127b8d0d112609c789b2090c290be5046bef69f5b27d48edfa2a",
+        "quarantine.json.gz": "49ea7d067f099dc78ff225db165ff805c05e0ea6dd871383f48f2941557b0224"
+      }
+    },
+    "VND": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:08.933461+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VND.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VND&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4132,
+      "first": "2010-03-30",
+      "last": "2026-10-27",
+      "dnse_rows": 3630,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 441,
+      "sha256": {
+        "nmquan.json.gz": "71d7804cd231abf08fddfb5bb6eb0a92bf41d16bb762fb75a3239045eb0de552",
+        "dnse.json.gz": "a13873e785a04ffc9b18605d5dad555e2fd63186852bcc0850f2e8c35a5e4d46",
+        "ohlcv.csv.gz": "0e8c118d5589d2251b9920234925436d6041764805af10c733eedf0d6033e862",
+        "dnse.csv.gz": "53412cd31dd35120e3b872532ef886696dd1f71b0998b2b867f5e6e0be6ccadc",
+        "audit.json": "e4dc56715836635f3ec5b87a2d350ea8729988472324b8cabc9627b436105752",
+        "quarantine.json.gz": "2478954ddc63b8051ac3e331efc6997baa4349b69e94fda811c0f839f479fea3"
+      }
+    },
+    "VNM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:09.745923+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VNM.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VNM&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5175,
+      "first": "2006-01-19",
+      "last": "2026-10-27",
+      "dnse_rows": 3641,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "9783942186e53d74c9dacc21cbeb3015d8e39f3170a2d5d05d0e134b57d9ce23",
+        "dnse.json.gz": "ba232661969a3f0af517f0ea57dff8af0408e7fc3a0039e10abf4c09fa779b8f",
+        "ohlcv.csv.gz": "c9460297dde5f03e49918d10d2f51673b88b0687c8898df0aec0c024a8e69e5f",
+        "dnse.csv.gz": "ccd80fd215832dbb2794205f2dc391a8bdfbd24ccaaf3258c8de5a62f118bec7",
+        "audit.json": "1db60a0b2ba0c362072f9e7a72ec7fefcb4e5746fa16c4c1b5da57070c3d30d4",
+        "quarantine.json.gz": "1b755deacedfd1b73c37474a7acac9758c1b1dc0fe4ff22fccc6a703763909ce"
+      }
+    },
+    "VPB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:10.321118+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPB.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPB&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2294,
+      "first": "2017-08-17",
+      "last": "2026-10-27",
+      "dnse_rows": 2293,
+      "dnse_first": "2017-08-17",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 16,
+      "sha256": {
+        "nmquan.json.gz": "16ab617b57065d59b7e40eb3793ac3dfcddb60db318465e1ac75d1245d95e334",
+        "dnse.json.gz": "4d52d4dfe22a15ce7522d31440afb0ccbf05045498119b487c8a6f420dabe122",
+        "ohlcv.csv.gz": "06d973a7a1a86d87a1247892dcc4ae697dea11b106bc6c27086f582a09c111eb",
+        "dnse.csv.gz": "6d81761ddfa46fd40e8adb1e0e0ace0ada1780a9fb18ba3c3d2d2350057e2f08",
+        "audit.json": "185f167492ff47553945e3adad916684070039abb76231011d65dd733cbbfa05",
+        "quarantine.json.gz": "44ce870c657dd71ee46f2ea341b1a3c46a801911afa667a6e9d48edbfc354b89"
+      }
+    },
+    "VPI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:11.239783+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPI.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPI&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2217,
+      "first": "2017-11-28",
+      "last": "2026-10-27",
+      "dnse_rows": 2215,
+      "dnse_first": "2017-11-28",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 11,
+      "sha256": {
+        "nmquan.json.gz": "639d6e0f32c79a1c6096b1ff663ac47b6b1899eeee9613452acdb8994c88d078",
+        "dnse.json.gz": "13771d19612932a4bd897ddd9d4cd8e2a633d5b5462c343e52334ab7fe7008d6",
+        "ohlcv.csv.gz": "155aebba55f1b52f6faff20e7383811ed76c0c7c5d2ab25232b0e73e60ae0cd7",
+        "dnse.csv.gz": "c649e5f2722d150f6af4ae58ee216cff41c5e948196331bc01f64c217c2ca782",
+        "audit.json": "6f7c31a610bf9c95b3673c02c0f4fe2a2af5f47a908a02adb77b5faed14327f9",
+        "quarantine.json.gz": "0316862fb4547cda3e2b3403cacf58fa5dd9fec0ae0e310ac0a2d5d56c374449"
+      }
+    },
+    "VPL": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:11.911921+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPL.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPL&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 366,
+      "first": "2025-05-13",
+      "last": "2026-10-27",
+      "dnse_rows": 366,
+      "dnse_first": "2025-05-13",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "156d87b14e4c06b392a79e07216c2e7c3f395b812b7afd225d8b43872fc80e10",
+        "dnse.json.gz": "aa86237a4ed395df45cfb3b9d8865d43505fe569a50ce0dc6682a56758f0836b",
+        "ohlcv.csv.gz": "83bb2e1ae21fd9dec764363d149a3dd8de3bc4b04f0db4f44e41f0cb76e8e0c4",
+        "dnse.csv.gz": "d3072694d09fd88d796a15abc562fede163f2b4b9b2cbb54c8b47013c02ed8f5",
+        "audit.json": "54843d8015cf3fd7bd308a5c5322a5937d676fe3fad71012d8e10ed02a4c205c",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "VPX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:12.420410+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPX.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPX&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 216,
+      "first": "2025-12-11",
+      "last": "2026-10-27",
+      "dnse_rows": 216,
+      "dnse_first": "2025-12-11",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "0f20e908830c1f49dfa6dbe14fbdb6076a509f546eb5c827d49b6541499851e7",
+        "dnse.json.gz": "560171f7a306afd7ef703597c07f244de73a42e29b3178504d494b956ae1ed26",
+        "ohlcv.csv.gz": "5e6be3b6043c48820793c07551c2c19eb194d98a50aeca78d027323f0c27a249",
+        "dnse.csv.gz": "b9eedbc48550b296d0c5217c2755853db09b2636702cb2696e0f0cf65b86bc7a",
+        "audit.json": "36054200cbf600747aadf4126633677fc5457e13b93765197e4fb95f93070b98",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "VRE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:13.443679+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VRE.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VRE&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2238,
+      "first": "2017-11-06",
+      "last": "2026-10-27",
+      "dnse_rows": 2234,
+      "dnse_first": "2017-11-06",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "31afbb1f25a99e5cc6532d0a5e327178bdda2fc93eae075e54563b6f536e535b",
+        "dnse.json.gz": "2326c03c4aa5ab64ba1bae659670f71c2a5639b41f6883e87081539a3ac123c9",
+        "ohlcv.csv.gz": "db534ac58ee70c70f0243f5d058aae06ba4eeb0d66d62d8e3a6d86f7e7ce2de0",
+        "dnse.csv.gz": "ec0d0fcb25e6c9cb4d0af1601a09d02d3e47d836bea7b9092394d652de29c9dd",
+        "audit.json": "f0408c98281a77e96d30687e94b0555112613f703d58d9c90f7d2b1ffbd16261",
+        "quarantine.json.gz": "1ab22610d0c1604f744e3b9b69caab05d6027da54c7a48112255706314e9a0ac"
+      }
+    },
+    "VSC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:14.628492+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VSC.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VSC&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4683,
+      "first": "2008-01-09",
+      "last": "2026-10-27",
+      "dnse_rows": 3642,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 64,
+      "sha256": {
+        "nmquan.json.gz": "57f19f84ea3760aa2c1ffd6edfa327f8171739aa579f6a2108f488bc96de4b21",
+        "dnse.json.gz": "d7e4370e2ea85c37ea6b1e39465d90d3e1aa2080b3af72daf3d5aabee2344541",
+        "ohlcv.csv.gz": "ef8e240e0f9e6856ace8a62820d3da25fe13e50bf3df494d258908bc8266c4d0",
+        "dnse.csv.gz": "95dcd2b64665e8deb7e1f55164a09b1fa7fa37c980550acb6288fd25b059a452",
+        "audit.json": "a5437a01e64b25a92b2efeb6d6ab2b90505791b947cb73f3d95474de8eb7a896",
+        "quarantine.json.gz": "91d34f126d15dcbe82ee3e74f596ae2d4783a239ddce5fe68bf234fcfe7e4d49"
+      }
+    },
+    "VTP": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:14.922022+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VTP.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VTP&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1969,
+      "first": "2018-11-23",
+      "last": "2026-10-27",
+      "dnse_rows": 1960,
+      "dnse_first": "2018-11-23",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "49ad46fc35b084779b950ba76b05b957d6322fddea49a6eeb873a53c828fd573",
+        "dnse.json.gz": "268f27bc19b51c94badf097b8905cced6ce3a22035497a99f25ce6d3365c7ae6",
+        "ohlcv.csv.gz": "4fb94ba458b3f95f9d082b0d72b9d390bc2ced367480003bc8f858a0de0377fb",
+        "dnse.csv.gz": "4978fcaeca1bc7583d78b1cf94b22ba0787a1c8081eb00e992922178c1fa9e1c",
+        "audit.json": "4306c023dc67555ebb3c055d16716e937969a38d1c77b1fb00eb2ab15223591c",
+        "quarantine.json.gz": "a163a6b31e60c76b5e3bc2d27dc5409c3eb79bb9c4e666ba0307940ffe85caa2"
+      }
+    },
+    "VNINDEX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:16.921487+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VNINDEX.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/index?symbol=VNINDEX&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "index points",
+      "adjustments": "UNVERIFIED",
+      "rows": 5186,
+      "first": "2006-01-03",
+      "last": "2026-10-27",
+      "dnse_rows": 5130,
+      "dnse_first": "2006-01-03",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "6b334d30d633226fa49edabcddd7f887b43417dbfb56ef499f17e8bf46c77a2a",
+        "dnse.json.gz": "bebde601840b7f11d2b48d8ffa7e7e452cf898bc72454e6a54c8e0cef4a7c1a1",
+        "ohlcv.csv.gz": "1e0c942fa8e2776b2c4c6a74f993ff7b078714112c4c089a6a99c942a27cf366",
+        "dnse.csv.gz": "beffaf64ec81e06439009bd3bb430ad3aca666b0c3570e72b07806587aaa8bb1",
+        "audit.json": "236d5c9e468c06feb5ad12aaaf23ed4ad1b08be79858d99e132359e952946254",
+        "quarantine.json.gz": "13b2b5189f74f92ae906578c85b8325bda77c67701717a6307d6e8d779e3d174"
+      }
+    },
+    "VN30": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-10-27",
+      "fetched_at": "2026-10-27T09:23:16.241983+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VN30.json",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/index?symbol=VN30&resolution=1D&from=1136048400&to=1793120399",
+      "price_unit": "index points",
+      "adjustments": "UNVERIFIED",
+      "rows": 3674,
+      "first": "2012-02-06",
+      "last": "2026-10-27",
+      "dnse_rows": 1583,
+      "dnse_first": "2020-05-11",
+      "dnse_last": "2026-10-27",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "9753553cb509425821974b5fb5562d88634232aff61495e9e3c77f41254d5365",
+        "dnse.json.gz": "0cbf67982e2db7fb2a74eb133246a51e57a6eb672fb5aabf44ae36439829c9d2",
+        "ohlcv.csv.gz": "62fc74a97ec8b3ae4960e166d697a5611742b19b46024a1b5e43c025b105a0d3",
+        "dnse.csv.gz": "cab3ca607c19fd9bd0c5abbedeb0b46e26e4772a526388227579c2bf4734bdf7",
+        "audit.json": "46037e78ac3a1101394f1ec11b24922e3e468a3312988ea6c7129c34a0fd0313",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    }
+  },
+  "errors": {},
+  "updated_at": "2026-10-27T09:23:16.930289+00:00",
+  "limitations": [
+    "Current members only, not point-in-time constituents",
+    "Survivorship bias; not certified production training data",
+    "Primary adjustment methodology unverified",
+    "DNSE coverage may be truncated; no stitching or filling missing bars",
+    "Current archive is updated in place; freeze/copy and hash the manifest for reproducible training"
+  ],
+  "last_market_import": {
+    "at": "2026-10-27T09:23:16.930289+00:00",
+    "provider": "DNSE only",
+    "result": "BEGIN\nCREATE TABLE\nCOPY 77512\nINSERT 0 899\nINSERT 0 0\nINSERT 0 1\nCOMMIT"
+  }
+}

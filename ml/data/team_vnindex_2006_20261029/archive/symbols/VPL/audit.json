@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "raw_rows": 367,
+    "valid_rows": 367,
+    "first": "2025-05-13",
+    "last": "2026-10-28",
+    "exact_duplicates": 0,
+    "conflicting_dates": [],
+    "quarantined": 0,
+    "zero_volume_rows": 0,
+    "jump_dates": []
+  },
+  "secondary": {
+    "raw_rows": 367,
+    "valid_rows": 367,
+    "first": "2025-05-13",
+    "last": "2026-10-28",
+    "exact_duplicates": 0,
+    "conflicting_dates": [],
+    "quarantined": 0,
+    "zero_volume_rows": 0,
+    "jump_dates": []
+  },
+  "crosscheck": {
+    "comparable_return_days": 366,
+    "return_conflict_dates": [],
+    "tolerance": 0.005
+  }
+}

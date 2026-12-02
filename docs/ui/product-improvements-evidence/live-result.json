@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "checks": [
+    "failed survey stays on survey and never announces a saved profile",
+    "successful survey leads to allocation without executing a trade",
+    "only explicit confirmation executes the mocked plan once; success explains simulation",
+    "price sessions and freshness are explicit; tap-to-read glossary works without mobile overflow",
+    "guest save opens sign-in rather than claiming success"
+  ],
+  "errors": [],
+  "serverMutations": "all intercepted; no real preferences or transactions written"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "sequential_rows": 250,
+  "max_python_onnx_absolute_error": 7.8929763724922e-08,
+  "exact_predicted_class_match": true,
+  "onnxruntime_version": "1.23.2",
+  "sha256": "aa1c8ced690d48a142db28cadf0ba3e2bfa0f1826351cf85e3d12e43f1b1bd31"
+}

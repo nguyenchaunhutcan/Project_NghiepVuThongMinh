@@ -1,0 +1,23 @@
+name: Báo lỗi
+description: Báo hành vi không đúng của hệ thống
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hiện tượng
+      description: Nêu kết quả thực tế và kết quả mong đợi.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Các bước tái hiện
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Môi trường và commit
+      description: Hệ điều hành, trình duyệt, phiên bản và log đã loại dữ liệu nhạy cảm.

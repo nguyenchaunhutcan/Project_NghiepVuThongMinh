@@ -1,0 +1,109 @@
+{
+  "success": true,
+  "checks": [
+    "anonymous forecast still denied",
+    "all three dynamic models forecast former unsupported VN100 symbols and outside-universe QNS with explicit coverage",
+    "unknown ticker does not receive a fabricated forecast",
+    "actual browser accepts arbitrary ticker and displays all three results and support labels",
+    "mobile 390px has no horizontal overflow"
+  ],
+  "outcomes": [
+    {
+      "ticker": "FPT",
+      "model": "logistic",
+      "asOf": "2026-10-26",
+      "score": 0.4515438377857208,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "FPT",
+      "model": "catboost",
+      "asOf": "2026-10-26",
+      "score": 0.42164939641952515,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "FPT",
+      "model": "rbf",
+      "asOf": "2026-10-26",
+      "score": 0.43449488282203674,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "DBC",
+      "model": "logistic",
+      "asOf": "2026-10-26",
+      "score": 0.5004773736000061,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "DBC",
+      "model": "catboost",
+      "asOf": "2026-10-26",
+      "score": 0.44133174419403076,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "DBC",
+      "model": "rbf",
+      "asOf": "2026-10-26",
+      "score": 0.4666833281517029,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "VND",
+      "model": "logistic",
+      "asOf": "2026-10-26",
+      "score": 0.4204930067062378,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "VND",
+      "model": "catboost",
+      "asOf": "2026-10-26",
+      "score": 0.4215744733810425,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "VND",
+      "model": "rbf",
+      "asOf": "2026-10-26",
+      "score": 0.39654815196990967,
+      "coverage": "TRAINING_UNIVERSE",
+      "historySessions": 544
+    },
+    {
+      "ticker": "QNS",
+      "model": "logistic",
+      "asOf": "2026-10-26",
+      "score": 0.5066823959350586,
+      "coverage": "UNSEEN_SYMBOL",
+      "historySessions": 544
+    },
+    {
+      "ticker": "QNS",
+      "model": "catboost",
+      "asOf": "2026-10-26",
+      "score": 0.47425782680511475,
+      "coverage": "UNSEEN_SYMBOL",
+      "historySessions": 544
+    },
+    {
+      "ticker": "QNS",
+      "model": "rbf",
+      "asOf": "2026-10-26",
+      "score": 0.5318916440010071,
+      "coverage": "UNSEEN_SYMBOL",
+      "historySessions": 544
+    }
+  ],
+  "errors": []
+}

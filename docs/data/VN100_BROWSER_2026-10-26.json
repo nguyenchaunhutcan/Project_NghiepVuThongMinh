@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "members": 100,
+  "coverage": 100,
+  "checks": [
+    "unique sourced membership",
+    "all 100 have actual prices",
+    "VN100 filter yields 100",
+    "new company-name search and VCK chart",
+    "ANV watchlist and chart",
+    "390px no overflow",
+    "no page errors"
+  ]
+}

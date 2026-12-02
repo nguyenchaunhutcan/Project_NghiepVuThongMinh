@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "status": "PAPER_RESEARCH_NOT_APPROVED",
+  "issued_at": "2026-10-23T16:52:17.215251+00:00",
+  "feature_date": "2026-10-23",
+  "horizon": 20,
+  "model_sha256": "067344a9fbe092dee4712f9553fed4e9813d75b106a306a6d5f73f07365845a9",
+  "snapshot_sha256": "e52145ec504237c2be47d9085afed7527dd01ea35fbb41db05d441716a657a39",
+  "production_eligible": false,
+  "order_creation_allowed": false,
+  "score_semantics": "ordinal ranking score, NOT probability or expected price return",
+  "forecast_sha256": "78304159bb017ef99c3dc4535dffcc6a134abb8733483b662108abbe2ffe91f4",
+  "predictions": [
+    {
+      "ticker": "ACB",
+      "ordinal_score": 0.0015641599893569946,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "BCM",
+      "ordinal_score": 0.00536235049366951,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "BID",
+      "ordinal_score": 0.07054483890533447,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "BVH",
+      "ordinal_score": -0.027850333601236343,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "CTG",
+      "ordinal_score": 0.005544421263039112,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "E1VFVN30",
+      "ordinal_score": 0.04163379967212677,
+      "asset_type": "ETF"
+    },
+    {
+      "ticker": "FPT",
+      "ordinal_score": 0.08635153621435165,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "FUEVFVND",
+      "ordinal_score": 0.04212859645485878,
+      "asset_type": "ETF"
+    },
+    {
+      "ticker": "FUEVN100",
+      "ordinal_score": -0.016620967537164688,
+      "asset_type": "ETF"
+    },
+    {
+      "ticker": "GAS",
+      "ordinal_score": 0.057161517441272736,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "GVR",
+      "ordinal_score": 0.05290006846189499,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "HDB",
+      "ordinal_score": -0.06982078403234482,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "HPG",
+      "ordinal_score": 0.012800590135157108,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "MBB",
+      "ordinal_score": 0.01648978888988495,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "MSN",
+      "ordinal_score": -0.03511114791035652,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "MWG",
+      "ordinal_score": 0.05029063671827316,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "PLX",
+      "ordinal_score": 0.008384044282138348,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "POW",
+      "ordinal_score": 0.03669993579387665,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "SAB",
+      "ordinal_score": 0.05411410331726074,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "SHB",
+      "ordinal_score": 0.017271317541599274,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "SSB",
+      "ordinal_score": 0.00855572335422039,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "SSI",
+      "ordinal_score": 0.006196365691721439,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "STB",
+      "ordinal_score": 0.0003341417759656906,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "TCB",
+      "ordinal_score": -0.06064840033650398,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "TPB",
+      "ordinal_score": -0.054795268923044205,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VCB",
+      "ordinal_score": 0.06661277264356613,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VHM",
+      "ordinal_score": 0.022126924246549606,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VIB",
+      "ordinal_score": -0.024186328053474426,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VIC",
+      "ordinal_score": -0.009667105041444302,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VJC",
+      "ordinal_score": 0.05386212840676308,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VNM",
+      "ordinal_score": 0.06319914013147354,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VPB",
+      "ordinal_score": -0.036052804440259933,
+      "asset_type": "STOCK"
+    },
+    {
+      "ticker": "VRE",
+      "ordinal_score": 0.05529746040701866,
+      "asset_type": "STOCK"
+    }
+  ]
+}

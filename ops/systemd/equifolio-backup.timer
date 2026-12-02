@@ -1,0 +1,11 @@
+[Unit]
+Description=Schedule Equifolio backup
+
+[Timer]
+OnCalendar=*-*-* 03:10:00 Asia/Bangkok
+Persistent=true
+RandomizedDelaySec=30
+Unit=equifolio-backup.service
+
+[Install]
+WantedBy=timers.target

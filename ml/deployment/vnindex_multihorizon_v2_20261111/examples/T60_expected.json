@@ -1,0 +1,41 @@
+[
+  {
+    "date": "2026-10-26",
+    "horizon_sessions": 60,
+    "prediction": 1,
+    "signal": 0,
+    "class_scores": {
+      "bear": 0.32986228951857716,
+      "sideway": 0.4685097827193217,
+      "bull": 0.20162792776210114
+    },
+    "cold_start": true,
+    "model_sha256": "794b189fb572a312e1d3bd5eae5d1ebdff07b39a1023fc0792f8a0b06332cb28"
+  },
+  {
+    "date": "2026-10-27",
+    "horizon_sessions": 60,
+    "prediction": 0,
+    "signal": -1,
+    "class_scores": {
+      "bear": 0.4837995715191759,
+      "sideway": 0.3522265067587631,
+      "bull": 0.16397392172206104
+    },
+    "cold_start": false,
+    "model_sha256": "794b189fb572a312e1d3bd5eae5d1ebdff07b39a1023fc0792f8a0b06332cb28"
+  },
+  {
+    "date": "2026-10-28",
+    "horizon_sessions": 60,
+    "prediction": 0,
+    "signal": -1,
+    "class_scores": {
+      "bear": 0.48499928401338227,
+      "sideway": 0.3557355559533527,
+      "bull": 0.15926516003326505
+    },
+    "cold_start": false,
+    "model_sha256": "794b189fb572a312e1d3bd5eae5d1ebdff07b39a1023fc0792f8a0b06332cb28"
+  }
+]

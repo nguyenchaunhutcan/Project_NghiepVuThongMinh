@@ -1,0 +1,2096 @@
+{
+  "classification_metrics": [
+    {
+      "model": "1_Legacy_32F_Standalone_All",
+      "stock_days": 126807,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.5396,
+      "macro_f1": 0.5238,
+      "accuracy": 0.5238,
+      "buy_precision_pct": 52.28,
+      "avoid_precision_pct": 52.48,
+      "buy_avg_20d_ret_pct": 1.23,
+      "avoid_avg_20d_ret_pct": -0.03
+    },
+    {
+      "model": "2_New_61F_Standalone_EMA_All",
+      "stock_days": 126807,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.5195,
+      "macro_f1": 0.5379,
+      "accuracy": 0.5444,
+      "buy_precision_pct": 55.64,
+      "avoid_precision_pct": 53.7,
+      "buy_avg_20d_ret_pct": 1.88,
+      "avoid_avg_20d_ret_pct": -0.2
+    },
+    {
+      "model": "3_TopDown_Coupled_All_100pct",
+      "stock_days": 126807,
+      "coverage_pct": 100.0,
+      "roc_auc": 0.5777,
+      "macro_f1": 0.5462,
+      "accuracy": 0.5532,
+      "buy_precision_pct": 56.88,
+      "avoid_precision_pct": 54.38,
+      "buy_avg_20d_ret_pct": 2.09,
+      "avoid_avg_20d_ret_pct": -0.31
+    },
+    {
+      "model": "4_TopDown_NoConflict_Moderate (|p-0.5|>=0.08)",
+      "stock_days": 47899,
+      "coverage_pct": 37.77,
+      "roc_auc": 0.615,
+      "macro_f1": 0.6102,
+      "accuracy": 0.6106,
+      "buy_precision_pct": 64.55,
+      "avoid_precision_pct": 58.22,
+      "buy_avg_20d_ret_pct": 3.5,
+      "avoid_avg_20d_ret_pct": -1.46
+    },
+    {
+      "model": "5_TopDown_High_Conviction (|p-0.5|>=0.13)",
+      "stock_days": 8602,
+      "coverage_pct": 6.78,
+      "roc_auc": 0.5629,
+      "macro_f1": 0.5463,
+      "accuracy": 0.6215,
+      "buy_precision_pct": 62.14,
+      "avoid_precision_pct": 62.17,
+      "buy_avg_20d_ret_pct": 2.9,
+      "avoid_avg_20d_ret_pct": -3.06
+    },
+    {
+      "model": "6_TopDown_Sniper_Conviction (|p-0.5|>=0.17)",
+      "stock_days": 695,
+      "coverage_pct": 0.55,
+      "roc_auc": 0.4472,
+      "macro_f1": 0.3918,
+      "accuracy": 0.5755,
+      "buy_precision_pct": 57.0,
+      "avoid_precision_pct": 100.0,
+      "buy_avg_20d_ret_pct": 2.95,
+      "avoid_avg_20d_ret_pct": -16.48
+    }
+  ],
+  "half_year_rank_ic": [
+    {
+      "half_year": "2022H1",
+      "sessions": 120,
+      "base32_rank_ic": 0.025341196217900742,
+      "alpha61_rank_ic": 0.11559236615869779,
+      "alpha61_ic_ir": 0.42302913077023474
+    },
+    {
+      "half_year": "2022H2",
+      "sessions": 129,
+      "base32_rank_ic": 0.039618250964532475,
+      "alpha61_rank_ic": 0.1251097446038129,
+      "alpha61_ic_ir": 0.7128783989545537
+    },
+    {
+      "half_year": "2023H1",
+      "sessions": 121,
+      "base32_rank_ic": -0.026830897214833126,
+      "alpha61_rank_ic": -0.03479216425647354,
+      "alpha61_ic_ir": -0.1714567075834513
+    },
+    {
+      "half_year": "2023H2",
+      "sessions": 128,
+      "base32_rank_ic": -0.033331786913489994,
+      "alpha61_rank_ic": 0.0011548077813078189,
+      "alpha61_ic_ir": 0.004143456076846418
+    },
+    {
+      "half_year": "2024H1",
+      "sessions": 120,
+      "base32_rank_ic": 0.1231413258612148,
+      "alpha61_rank_ic": 0.12994827223945063,
+      "alpha61_ic_ir": 1.0051287870871037
+    },
+    {
+      "half_year": "2024H2",
+      "sessions": 130,
+      "base32_rank_ic": 0.018157073956353513,
+      "alpha61_rank_ic": -0.03111668951380313,
+      "alpha61_ic_ir": -0.1816496997891861
+    },
+    {
+      "half_year": "2025H1",
+      "sessions": 119,
+      "base32_rank_ic": -0.016650649368550558,
+      "alpha61_rank_ic": 0.02056312411937873,
+      "alpha61_ic_ir": 0.13397546981942185
+    },
+    {
+      "half_year": "2025H2",
+      "sessions": 130,
+      "base32_rank_ic": 0.03871092319659416,
+      "alpha61_rank_ic": 0.042631453388066225,
+      "alpha61_ic_ir": 0.3171107877672495
+    },
+    {
+      "half_year": "2026H1",
+      "sessions": 119,
+      "base32_rank_ic": -0.029587951745883277,
+      "alpha61_rank_ic": 0.1075454710607242,
+      "alpha61_ic_ir": 0.6201903317190738
+    },
+    {
+      "half_year": "2026H2",
+      "sessions": 63,
+      "base32_rank_ic": 0.012617664773794434,
+      "alpha61_rank_ic": 0.004978532808330006,
+      "alpha61_ic_ir": 0.0290292403212901
+    }
+  ],
+  "overall_mean_rank_ic_base32": 0.0154,
+  "overall_mean_rank_ic_alpha61": 0.0497,
+  "backtest_results": [
+    {
+      "strategy": "vnindex_buy_hold",
+      "periods_20d": 59,
+      "active_invested_periods": 59,
+      "total_return_pct": 13.54,
+      "cagr_pct": 2.75,
+      "annualized_vol_pct": 19.89,
+      "sharpe_ratio": 0.24,
+      "max_drawdown_pct": -38.11,
+      "period_win_rate_pct": 54.24,
+      "final_nav_from_100m_vnd": 113.54,
+      "history": [
+        {
+          "Date": "2022-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.948,
+          "mkt_return_pct": -1.948,
+          "nav": 0.9805,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-02-08",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.548,
+          "mkt_return_pct": -1.548,
+          "nav": 0.9653,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-03-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.182,
+          "mkt_return_pct": 2.182,
+          "nav": 0.9864,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-04-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -13.054,
+          "mkt_return_pct": -13.054,
+          "nav": 0.8576,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-05-06",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.785,
+          "mkt_return_pct": -1.785,
+          "nav": 0.8423,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-06-03",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.478,
+          "mkt_return_pct": -6.478,
+          "nav": 0.7878,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-07-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.214,
+          "mkt_return_pct": 0.214,
+          "nav": 0.7895,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-07-29",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.498,
+          "mkt_return_pct": 4.498,
+          "nav": 0.825,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-08-26",
+          "exposure": 1.0,
+          "period_net_return_pct": -8.303,
+          "mkt_return_pct": -8.303,
+          "nav": 0.7565,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-09-27",
+          "exposure": 1.0,
+          "period_net_return_pct": -13.622,
+          "mkt_return_pct": -13.622,
+          "nav": 0.6534,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-10-25",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.286,
+          "mkt_return_pct": -5.286,
+          "nav": 0.6189,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 9.024,
+          "mkt_return_pct": 9.024,
+          "nav": 0.6747,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2022-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.018,
+          "mkt_return_pct": 6.018,
+          "nav": 0.7153,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-01-18",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.795,
+          "mkt_return_pct": -3.795,
+          "nav": 0.6882,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-02-22",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.767,
+          "mkt_return_pct": -1.767,
+          "nav": 0.676,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-03-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.419,
+          "mkt_return_pct": 1.419,
+          "nav": 0.6856,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-04-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.2,
+          "mkt_return_pct": 2.2,
+          "nav": 0.7007,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-05-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.041,
+          "mkt_return_pct": 3.041,
+          "nav": 0.722,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-06-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.103,
+          "mkt_return_pct": 6.103,
+          "nav": 0.7661,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-07-17",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.642,
+          "mkt_return_pct": 5.642,
+          "nav": 0.8093,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-08-14",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.099,
+          "mkt_return_pct": -0.099,
+          "nav": 0.8085,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-09-13",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.709,
+          "mkt_return_pct": -6.709,
+          "nav": 0.7542,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-10-11",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.35,
+          "mkt_return_pct": -3.35,
+          "nav": 0.729,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-11-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.097,
+          "mkt_return_pct": 1.097,
+          "nav": 0.737,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2023-12-06",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.095,
+          "mkt_return_pct": 2.095,
+          "nav": 0.7524,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.875,
+          "mkt_return_pct": 1.875,
+          "nav": 0.7665,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-02-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 8.407,
+          "mkt_return_pct": 8.407,
+          "nav": 0.831,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-03-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.103,
+          "mkt_return_pct": -1.103,
+          "nav": 0.8218,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-04-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.458,
+          "mkt_return_pct": -0.458,
+          "nav": 0.818,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-05-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.872,
+          "mkt_return_pct": 2.872,
+          "nav": 0.8415,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-06-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.77,
+          "mkt_return_pct": -0.77,
+          "nav": 0.835,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-07-03",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.901,
+          "mkt_return_pct": -1.901,
+          "nav": 0.8192,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-07-31",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.111,
+          "mkt_return_pct": 2.111,
+          "nav": 0.8365,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-08-28",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.712,
+          "mkt_return_pct": 0.712,
+          "nav": 0.8424,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-09-27",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.9,
+          "mkt_return_pct": -2.9,
+          "nav": 0.818,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-10-25",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.865,
+          "mkt_return_pct": -1.865,
+          "nav": 0.8027,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.689,
+          "mkt_return_pct": 2.689,
+          "nav": 0.8243,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2024-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.768,
+          "mkt_return_pct": -0.768,
+          "nav": 0.818,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-01-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.319,
+          "mkt_return_pct": 4.319,
+          "nav": 0.8533,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-02-24",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.175,
+          "mkt_return_pct": 2.175,
+          "nav": 0.8719,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-03-24",
+          "exposure": 1.0,
+          "period_net_return_pct": -8.96,
+          "mkt_return_pct": -8.96,
+          "nav": 0.7938,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-04-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 8.338,
+          "mkt_return_pct": 8.338,
+          "nav": 0.8599,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-05-23",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.143,
+          "mkt_return_pct": 2.143,
+          "nav": 0.8784,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-06-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 12.144,
+          "mkt_return_pct": 12.144,
+          "nav": 0.985,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-07-18",
+          "exposure": 1.0,
+          "period_net_return_pct": 8.773,
+          "mkt_return_pct": 8.773,
+          "nav": 1.0715,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-08-15",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.274,
+          "mkt_return_pct": 2.274,
+          "nav": 1.0958,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-09-16",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.235,
+          "mkt_return_pct": 5.235,
+          "nav": 1.1532,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-10-14",
+          "exposure": 1.0,
+          "period_net_return_pct": -9.534,
+          "mkt_return_pct": -9.534,
+          "nav": 1.0432,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-11-11",
+          "exposure": 1.0,
+          "period_net_return_pct": 9.457,
+          "mkt_return_pct": 9.457,
+          "nav": 1.1419,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2025-12-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.541,
+          "mkt_return_pct": 6.541,
+          "nav": 1.2166,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-01-08",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.116,
+          "mkt_return_pct": -5.116,
+          "nav": 1.1543,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-02-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.969,
+          "mkt_return_pct": -3.969,
+          "nav": 1.1085,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-03-12",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.13,
+          "mkt_return_pct": 3.13,
+          "nav": 1.1432,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-04-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 9.001,
+          "mkt_return_pct": 9.001,
+          "nav": 1.2461,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-05-12",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.029,
+          "mkt_return_pct": -6.029,
+          "nav": 1.171,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-06-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.013,
+          "mkt_return_pct": 3.013,
+          "nav": 1.2063,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-07-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.382,
+          "mkt_return_pct": -3.382,
+          "nav": 1.1655,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-08-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.055,
+          "mkt_return_pct": 4.055,
+          "nav": 1.2127,
+          "picks": "VNINDEX"
+        },
+        {
+          "Date": "2026-09-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.375,
+          "mkt_return_pct": -6.375,
+          "nav": 1.1354,
+          "picks": "VNINDEX"
+        }
+      ]
+    },
+    {
+      "strategy": "equal_weight_all",
+      "periods_20d": 59,
+      "active_invested_periods": 59,
+      "total_return_pct": -12.19,
+      "cagr_pct": -2.74,
+      "annualized_vol_pct": 24.25,
+      "sharpe_ratio": 0.01,
+      "max_drawdown_pct": -48.88,
+      "period_win_rate_pct": 57.63,
+      "final_nav_from_100m_vnd": 87.81,
+      "history": [
+        {
+          "Date": "2022-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -7.466,
+          "mkt_return_pct": -1.948,
+          "nav": 0.9253,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-02-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.377,
+          "mkt_return_pct": -1.548,
+          "nav": 0.9658,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-03-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.043,
+          "mkt_return_pct": 2.182,
+          "nav": 0.9759,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-04-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -19.347,
+          "mkt_return_pct": -13.054,
+          "nav": 0.7871,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-05-06",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.03,
+          "mkt_return_pct": -1.785,
+          "nav": 0.779,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-06-03",
+          "exposure": 1.0,
+          "period_net_return_pct": -7.458,
+          "mkt_return_pct": -6.478,
+          "nav": 0.7209,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-07-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.115,
+          "mkt_return_pct": 0.214,
+          "nav": 0.7362,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-07-29",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.154,
+          "mkt_return_pct": 4.498,
+          "nav": 0.7815,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-08-26",
+          "exposure": 1.0,
+          "period_net_return_pct": -10.969,
+          "mkt_return_pct": -8.303,
+          "nav": 0.6957,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-09-27",
+          "exposure": 1.0,
+          "period_net_return_pct": -18.686,
+          "mkt_return_pct": -13.622,
+          "nav": 0.5657,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-10-25",
+          "exposure": 1.0,
+          "period_net_return_pct": -9.634,
+          "mkt_return_pct": -5.286,
+          "nav": 0.5112,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 16.348,
+          "mkt_return_pct": 9.024,
+          "nav": 0.5948,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2022-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.698,
+          "mkt_return_pct": 6.018,
+          "nav": 0.6287,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-01-18",
+          "exposure": 1.0,
+          "period_net_return_pct": -4.776,
+          "mkt_return_pct": -3.795,
+          "nav": 0.5987,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-02-22",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.878,
+          "mkt_return_pct": -1.767,
+          "nav": 0.5814,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-03-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.327,
+          "mkt_return_pct": 1.419,
+          "nav": 0.6124,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-04-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.019,
+          "mkt_return_pct": 2.2,
+          "nav": 0.637,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-05-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.345,
+          "mkt_return_pct": 3.041,
+          "nav": 0.6711,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-06-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 8.625,
+          "mkt_return_pct": 6.103,
+          "nav": 0.7289,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-07-17",
+          "exposure": 1.0,
+          "period_net_return_pct": 7.692,
+          "mkt_return_pct": 5.642,
+          "nav": 0.785,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-08-14",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.855,
+          "mkt_return_pct": -0.099,
+          "nav": 0.8153,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-09-13",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.957,
+          "mkt_return_pct": -6.709,
+          "nav": 0.7667,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-10-11",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.782,
+          "mkt_return_pct": -3.35,
+          "nav": 0.7377,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-11-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.217,
+          "mkt_return_pct": 1.097,
+          "nav": 0.7762,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2023-12-06",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.647,
+          "mkt_return_pct": 2.095,
+          "nav": 0.7812,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.324,
+          "mkt_return_pct": 1.875,
+          "nav": 0.7916,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-02-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.935,
+          "mkt_return_pct": 8.407,
+          "nav": 0.8465,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-03-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.239,
+          "mkt_return_pct": -1.103,
+          "nav": 0.8444,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-04-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.926,
+          "mkt_return_pct": -0.458,
+          "nav": 0.8282,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-05-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.503,
+          "mkt_return_pct": 2.872,
+          "nav": 0.8655,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-06-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.244,
+          "mkt_return_pct": -0.77,
+          "nav": 0.846,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-07-03",
+          "exposure": 1.0,
+          "period_net_return_pct": -4.17,
+          "mkt_return_pct": -1.901,
+          "nav": 0.8108,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-07-31",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.743,
+          "mkt_return_pct": 2.111,
+          "nav": 0.8249,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-08-28",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.751,
+          "mkt_return_pct": 0.712,
+          "nav": 0.8311,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-09-27",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.975,
+          "mkt_return_pct": -2.9,
+          "nav": 0.798,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-10-25",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.322,
+          "mkt_return_pct": -1.865,
+          "nav": 0.7795,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.769,
+          "mkt_return_pct": 2.689,
+          "nav": 0.8011,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2024-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.857,
+          "mkt_return_pct": -0.768,
+          "nav": 0.7862,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-01-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.556,
+          "mkt_return_pct": 4.319,
+          "nav": 0.8299,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-02-24",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.969,
+          "mkt_return_pct": 2.175,
+          "nav": 0.838,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-03-24",
+          "exposure": 1.0,
+          "period_net_return_pct": -10.734,
+          "mkt_return_pct": -8.96,
+          "nav": 0.748,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-04-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 9.266,
+          "mkt_return_pct": 8.338,
+          "nav": 0.8173,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-05-23",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.15,
+          "mkt_return_pct": 2.143,
+          "nav": 0.8431,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-06-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 12.414,
+          "mkt_return_pct": 12.144,
+          "nav": 0.9477,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-07-18",
+          "exposure": 1.0,
+          "period_net_return_pct": 14.849,
+          "mkt_return_pct": 8.773,
+          "nav": 1.0884,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-08-15",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.295,
+          "mkt_return_pct": 2.274,
+          "nav": 1.0916,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-09-16",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.762,
+          "mkt_return_pct": 5.235,
+          "nav": 1.1,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-10-14",
+          "exposure": 1.0,
+          "period_net_return_pct": -9.741,
+          "mkt_return_pct": -9.534,
+          "nav": 0.9928,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-11-11",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.098,
+          "mkt_return_pct": 9.457,
+          "nav": 1.0136,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2025-12-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.403,
+          "mkt_return_pct": 6.541,
+          "nav": 1.0279,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-01-08",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.287,
+          "mkt_return_pct": -5.116,
+          "nav": 1.0249,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-02-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.777,
+          "mkt_return_pct": -3.969,
+          "nav": 0.9965,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-03-12",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.088,
+          "mkt_return_pct": 3.13,
+          "nav": 1.0272,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-04-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.194,
+          "mkt_return_pct": 9.001,
+          "nav": 1.0292,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-05-12",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.556,
+          "mkt_return_pct": -6.029,
+          "nav": 0.972,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-06-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 3.013,
+          "nav": 0.972,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-07-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.546,
+          "mkt_return_pct": -3.382,
+          "nav": 0.9181,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-08-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.483,
+          "mkt_return_pct": 4.055,
+          "nav": 0.9317,
+          "picks": "ALL_LIQUID"
+        },
+        {
+          "Date": "2026-09-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.762,
+          "mkt_return_pct": -6.375,
+          "nav": 0.8781,
+          "picks": "ALL_LIQUID"
+        }
+      ]
+    },
+    {
+      "strategy": "standalone_stock_top5",
+      "periods_20d": 59,
+      "active_invested_periods": 59,
+      "total_return_pct": 0.42,
+      "cagr_pct": 0.09,
+      "annualized_vol_pct": 30.27,
+      "sharpe_ratio": 0.16,
+      "max_drawdown_pct": -43.03,
+      "period_win_rate_pct": 52.54,
+      "final_nav_from_100m_vnd": 100.42,
+      "history": [
+        {
+          "Date": "2022-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.309,
+          "mkt_return_pct": -1.948,
+          "nav": 0.9669,
+          "picks": "BCM,PC1,SSB,CTD,DXG"
+        },
+        {
+          "Date": "2022-02-08",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.932,
+          "mkt_return_pct": -1.548,
+          "nav": 0.9579,
+          "picks": "VIB,VPI,BID,OCB,DGC"
+        },
+        {
+          "Date": "2022-03-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.37,
+          "mkt_return_pct": 2.182,
+          "nav": 0.971,
+          "picks": "VPI,VHC,HDG,PVD,PVT"
+        },
+        {
+          "Date": "2022-04-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -4.337,
+          "mkt_return_pct": -13.054,
+          "nav": 0.9289,
+          "picks": "VHC,PNJ,FPT,BVH,GMD"
+        },
+        {
+          "Date": "2022-05-06",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.558,
+          "mkt_return_pct": -1.785,
+          "nav": 0.9434,
+          "picks": "HCM,CTD,VCI,VCG,VIX"
+        },
+        {
+          "Date": "2022-06-03",
+          "exposure": 1.0,
+          "period_net_return_pct": -13.065,
+          "mkt_return_pct": -6.478,
+          "nav": 0.8201,
+          "picks": "HNG,TCH,GVR,VCG,LPB"
+        },
+        {
+          "Date": "2022-07-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 11.66,
+          "mkt_return_pct": 0.214,
+          "nav": 0.9157,
+          "picks": "ITA,TCH,DBC,VCG,VIB"
+        },
+        {
+          "Date": "2022-07-29",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.239,
+          "mkt_return_pct": 4.498,
+          "nav": 0.9637,
+          "picks": "VIC,PVD,KDC,TCH,GVR"
+        },
+        {
+          "Date": "2022-08-26",
+          "exposure": 1.0,
+          "period_net_return_pct": -11.697,
+          "mkt_return_pct": -8.303,
+          "nav": 0.851,
+          "picks": "VGC,HDG,SSB,HDB,TCH"
+        },
+        {
+          "Date": "2022-09-27",
+          "exposure": 1.0,
+          "period_net_return_pct": -32.222,
+          "mkt_return_pct": -13.622,
+          "nav": 0.5768,
+          "picks": "KDH,NLG,PET,VIX,OGC"
+        },
+        {
+          "Date": "2022-10-25",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.233,
+          "mkt_return_pct": -5.286,
+          "nav": 0.5697,
+          "picks": "GVR,HNG,KDH,PLX,HDG"
+        },
+        {
+          "Date": "2022-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 18.285,
+          "mkt_return_pct": 9.024,
+          "nav": 0.6738,
+          "picks": "PC1,GVR,VGC,BAF,PLX"
+        },
+        {
+          "Date": "2022-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 11.042,
+          "mkt_return_pct": 6.018,
+          "nav": 0.7482,
+          "picks": "BAF,BSR,DGW,HHV,HNG"
+        },
+        {
+          "Date": "2023-01-18",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.091,
+          "mkt_return_pct": -3.795,
+          "nav": 0.7401,
+          "picks": "SSB,VCB,PNJ,PLX,GAS"
+        },
+        {
+          "Date": "2023-02-22",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.719,
+          "mkt_return_pct": -1.767,
+          "nav": 0.7126,
+          "picks": "GMD,SSB,FPT,BVH,VCB"
+        },
+        {
+          "Date": "2023-03-22",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.634,
+          "mkt_return_pct": 1.419,
+          "nav": 0.708,
+          "picks": "SSB,KOS,VPI,NT2,VCB"
+        },
+        {
+          "Date": "2023-04-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.071,
+          "mkt_return_pct": 2.2,
+          "nav": 0.7156,
+          "picks": "HDB,FPT,PAN,TPB,VPI"
+        },
+        {
+          "Date": "2023-05-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.285,
+          "mkt_return_pct": 3.041,
+          "nav": 0.732,
+          "picks": "BMP,FPT,VHM,PC1,HDG"
+        },
+        {
+          "Date": "2023-06-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.246,
+          "mkt_return_pct": 6.103,
+          "nav": 0.7704,
+          "picks": "HDG,FPT,MBB,VCB,TPB"
+        },
+        {
+          "Date": "2023-07-17",
+          "exposure": 1.0,
+          "period_net_return_pct": 7.085,
+          "mkt_return_pct": 5.642,
+          "nav": 0.825,
+          "picks": "FPT,FRT,VHC,PLX,TCH"
+        },
+        {
+          "Date": "2023-08-14",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.0,
+          "mkt_return_pct": -0.099,
+          "nav": 0.8497,
+          "picks": "LPB,KDH,MBB,VGC,TCH"
+        },
+        {
+          "Date": "2023-09-13",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.589,
+          "mkt_return_pct": -6.709,
+          "nav": 0.8277,
+          "picks": "VHC,HHV,LPB,FPT,MBB"
+        },
+        {
+          "Date": "2023-10-11",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.479,
+          "mkt_return_pct": -3.35,
+          "nav": 0.7741,
+          "picks": "VTP,GAS,DPM,VPI,PVD"
+        },
+        {
+          "Date": "2023-11-08",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.512,
+          "mkt_return_pct": 1.097,
+          "nav": 0.7546,
+          "picks": "ACB,VCB,MBB,HDB,VIB"
+        },
+        {
+          "Date": "2023-12-06",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.216,
+          "mkt_return_pct": 2.095,
+          "nav": 0.7714,
+          "picks": "BAF,VPI,PNJ,KDH,ACB"
+        },
+        {
+          "Date": "2024-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.429,
+          "mkt_return_pct": 1.875,
+          "nav": 0.7747,
+          "picks": "GEX,VIX,NVL,PDR,HSG"
+        },
+        {
+          "Date": "2024-02-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.783,
+          "mkt_return_pct": 8.407,
+          "nav": 0.804,
+          "picks": "HCM,HAG,VIX,DBC,PDR"
+        },
+        {
+          "Date": "2024-03-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.337,
+          "mkt_return_pct": -1.103,
+          "nav": 0.8013,
+          "picks": "TCB,FRT,FTS,CTG,HCM"
+        },
+        {
+          "Date": "2024-04-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.73,
+          "mkt_return_pct": -0.458,
+          "nav": 0.8151,
+          "picks": "FTS,FRT,CTR,VHC,BID"
+        },
+        {
+          "Date": "2024-05-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 7.679,
+          "mkt_return_pct": 2.872,
+          "nav": 0.8777,
+          "picks": "CTS,FTS,CTR,DGW,GVR"
+        },
+        {
+          "Date": "2024-06-05",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.133,
+          "mkt_return_pct": -0.77,
+          "nav": 0.8327,
+          "picks": "TCH,CMG,GMD,KDC,KDH"
+        },
+        {
+          "Date": "2024-07-03",
+          "exposure": 1.0,
+          "period_net_return_pct": -4.413,
+          "mkt_return_pct": -1.901,
+          "nav": 0.7959,
+          "picks": "FTS,PLX,GMD,CTR,PVT"
+        },
+        {
+          "Date": "2024-07-31",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.168,
+          "mkt_return_pct": 2.111,
+          "nav": 0.7707,
+          "picks": "VPI,BCM,CMG,CTR,REE"
+        },
+        {
+          "Date": "2024-08-28",
+          "exposure": 1.0,
+          "period_net_return_pct": -1.323,
+          "mkt_return_pct": 0.712,
+          "nav": 0.7605,
+          "picks": "GVR,NTL,CMG,LPB,FRT"
+        },
+        {
+          "Date": "2024-09-27",
+          "exposure": 1.0,
+          "period_net_return_pct": -7.195,
+          "mkt_return_pct": -2.9,
+          "nav": 0.7058,
+          "picks": "NAB,FTS,GVR,HCM,NTL"
+        },
+        {
+          "Date": "2024-10-25",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.242,
+          "mkt_return_pct": -1.865,
+          "nav": 0.6829,
+          "picks": "VHM,TPB,DPM,CTR,LPB"
+        },
+        {
+          "Date": "2024-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.234,
+          "mkt_return_pct": 2.689,
+          "nav": 0.7255,
+          "picks": "VTP,DXG,EIB,BAF,VHM"
+        },
+        {
+          "Date": "2024-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.576,
+          "mkt_return_pct": -0.768,
+          "nav": 0.7369,
+          "picks": "ANV,VTP,KDC,BAF,BVH"
+        },
+        {
+          "Date": "2025-01-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 9.158,
+          "mkt_return_pct": 4.319,
+          "nav": 0.8044,
+          "picks": "NVL,BVH,FRT,SIP,EVF"
+        },
+        {
+          "Date": "2025-02-24",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.194,
+          "mkt_return_pct": 2.175,
+          "nav": 0.7546,
+          "picks": "BAF,VGC,LPB,BVH,CTD"
+        },
+        {
+          "Date": "2025-03-24",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.277,
+          "mkt_return_pct": -8.96,
+          "nav": 0.7642,
+          "picks": "VIC,LPB,BAF,SHB,SSB"
+        },
+        {
+          "Date": "2025-04-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 10.639,
+          "mkt_return_pct": 8.338,
+          "nav": 0.8455,
+          "picks": "VTP,CTD,DIG,HHS,PVD"
+        },
+        {
+          "Date": "2025-05-23",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.452,
+          "mkt_return_pct": 2.143,
+          "nav": 0.8747,
+          "picks": "SBT,SHB,GEE,HHS,DIG"
+        },
+        {
+          "Date": "2025-06-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 19.272,
+          "mkt_return_pct": 12.144,
+          "nav": 1.0433,
+          "picks": "GEE,DGW,TCB,VHM,HHS"
+        },
+        {
+          "Date": "2025-07-18",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.599,
+          "mkt_return_pct": 8.773,
+          "nav": 1.0913,
+          "picks": "HHS,NTL,DXG,VRE,NLG"
+        },
+        {
+          "Date": "2025-08-15",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.022,
+          "mkt_return_pct": 2.274,
+          "nav": 1.1242,
+          "picks": "DPM,VHM,MSB,HHS,ANV"
+        },
+        {
+          "Date": "2025-09-16",
+          "exposure": 1.0,
+          "period_net_return_pct": 14.537,
+          "mkt_return_pct": 5.235,
+          "nav": 1.2877,
+          "picks": "ANV,VHM,DPM,VRE,CTS"
+        },
+        {
+          "Date": "2025-10-14",
+          "exposure": 1.0,
+          "period_net_return_pct": -18.457,
+          "mkt_return_pct": -9.534,
+          "nav": 1.05,
+          "picks": "LPB,SHB,VRE,MBB,VHM"
+        },
+        {
+          "Date": "2025-11-11",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.818,
+          "mkt_return_pct": 9.457,
+          "nav": 1.0691,
+          "picks": "HHS,MCH,LPB,ANV,VHM"
+        },
+        {
+          "Date": "2025-12-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.203,
+          "mkt_return_pct": 6.541,
+          "nav": 1.1354,
+          "picks": "VPL,SBT,BAF,GEE,GAS"
+        },
+        {
+          "Date": "2026-01-08",
+          "exposure": 1.0,
+          "period_net_return_pct": 12.841,
+          "mkt_return_pct": -5.116,
+          "nav": 1.2812,
+          "picks": "PNJ,GAS,SBT,BAF,PLX"
+        },
+        {
+          "Date": "2026-02-05",
+          "exposure": 1.0,
+          "period_net_return_pct": 8.25,
+          "mkt_return_pct": -3.969,
+          "nav": 1.3869,
+          "picks": "TCX,BAF,BSR,BVH,PNJ"
+        },
+        {
+          "Date": "2026-03-12",
+          "exposure": 1.0,
+          "period_net_return_pct": -12.363,
+          "mkt_return_pct": 3.13,
+          "nav": 1.2155,
+          "picks": "PVD,DPM,PVT,DCM,DIG"
+        },
+        {
+          "Date": "2026-04-09",
+          "exposure": 1.0,
+          "period_net_return_pct": -5.282,
+          "mkt_return_pct": 9.001,
+          "nav": 1.1513,
+          "picks": "PVD,BAF,BVH,GAS,PLX"
+        },
+        {
+          "Date": "2026-05-12",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.426,
+          "mkt_return_pct": -6.029,
+          "nav": 1.1233,
+          "picks": "LPB,BVH,MCH,PC1,VPI"
+        },
+        {
+          "Date": "2026-06-09",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.45,
+          "mkt_return_pct": 3.013,
+          "nav": 1.1958,
+          "picks": "DGC,MSB,SSB,BAF,VPI"
+        },
+        {
+          "Date": "2026-07-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -7.143,
+          "mkt_return_pct": -3.382,
+          "nav": 1.1104,
+          "picks": "NAB,MSB,SSB,SAB,CTS"
+        },
+        {
+          "Date": "2026-08-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -2.027,
+          "mkt_return_pct": 4.055,
+          "nav": 1.0879,
+          "picks": "VSC,DIG,GEE,TCH,PDR"
+        },
+        {
+          "Date": "2026-09-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -7.69,
+          "mkt_return_pct": -6.375,
+          "nav": 1.0042,
+          "picks": "BAF,KDH,PDR,EIB,VPI"
+        }
+      ]
+    },
+    {
+      "strategy": "coupled_topdown_sniper",
+      "periods_20d": 59,
+      "active_invested_periods": 23,
+      "total_return_pct": 104.49,
+      "cagr_pct": 16.51,
+      "annualized_vol_pct": 15.18,
+      "sharpe_ratio": 1.08,
+      "max_drawdown_pct": -14.17,
+      "period_win_rate_pct": 78.26,
+      "final_nav_from_100m_vnd": 204.49,
+      "history": [
+        {
+          "Date": "2022-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": -3.309,
+          "mkt_return_pct": -1.948,
+          "nav": 0.9669,
+          "picks": "BCM,PC1,SSB,CTD,DXG"
+        },
+        {
+          "Date": "2022-02-08",
+          "exposure": 0.65,
+          "period_net_return_pct": -3.78,
+          "mkt_return_pct": -1.548,
+          "nav": 0.9304,
+          "picks": "VIB,VPI,BID"
+        },
+        {
+          "Date": "2022-03-08",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 2.182,
+          "nav": 0.9304,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2022-04-05",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -13.054,
+          "nav": 0.9304,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2022-05-06",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -1.785,
+          "nav": 0.9304,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2022-06-03",
+          "exposure": 0.65,
+          "period_net_return_pct": -7.741,
+          "mkt_return_pct": -6.478,
+          "nav": 0.8583,
+          "picks": "HNG,TCH,GVR"
+        },
+        {
+          "Date": "2022-07-01",
+          "exposure": 0.65,
+          "period_net_return_pct": 4.628,
+          "mkt_return_pct": 0.214,
+          "nav": 0.8981,
+          "picks": "ITA,TCH,DBC"
+        },
+        {
+          "Date": "2022-07-29",
+          "exposure": 1.0,
+          "period_net_return_pct": 6.923,
+          "mkt_return_pct": 4.498,
+          "nav": 0.9602,
+          "picks": "VIC,TCH,GVR,TPB,PVD"
+        },
+        {
+          "Date": "2022-08-26",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -8.303,
+          "nav": 0.9602,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2022-09-27",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -13.622,
+          "nav": 0.9602,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2022-10-25",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -5.286,
+          "nav": 0.9602,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2022-11-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 18.285,
+          "mkt_return_pct": 9.024,
+          "nav": 1.1358,
+          "picks": "PC1,PLX,BAF,VGC,GVR"
+        },
+        {
+          "Date": "2022-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.263,
+          "mkt_return_pct": 6.018,
+          "nav": 1.1842,
+          "picks": "BAF,HNG,BSR,DGW,PAN"
+        },
+        {
+          "Date": "2023-01-18",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -3.795,
+          "nav": 1.1842,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2023-02-22",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -1.767,
+          "nav": 1.1842,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2023-03-22",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 1.419,
+          "nav": 1.1842,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2023-04-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.503,
+          "mkt_return_pct": 2.2,
+          "nav": 1.202,
+          "picks": "HDB,FPT,PAN,BID,TPB"
+        },
+        {
+          "Date": "2023-05-22",
+          "exposure": 1.0,
+          "period_net_return_pct": 2.285,
+          "mkt_return_pct": 3.041,
+          "nav": 1.2295,
+          "picks": "BMP,FPT,PC1,HDG,VHM"
+        },
+        {
+          "Date": "2023-06-19",
+          "exposure": 1.0,
+          "period_net_return_pct": 5.246,
+          "mkt_return_pct": 6.103,
+          "nav": 1.294,
+          "picks": "HDG,FPT,MBB,VCB,TPB"
+        },
+        {
+          "Date": "2023-07-17",
+          "exposure": 1.0,
+          "period_net_return_pct": 7.085,
+          "mkt_return_pct": 5.642,
+          "nav": 1.3857,
+          "picks": "FPT,FRT,VHC,TCH,PLX"
+        },
+        {
+          "Date": "2023-08-14",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.033,
+          "mkt_return_pct": -0.099,
+          "nav": 1.4,
+          "picks": "KDH,LPB,MBB,PAN,TCH"
+        },
+        {
+          "Date": "2023-09-13",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -6.709,
+          "nav": 1.4,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2023-10-11",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -3.35,
+          "nav": 1.4,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2023-11-08",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 1.097,
+          "nav": 1.4,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2023-12-06",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 2.095,
+          "nav": 1.4,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2024-01-04",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.31,
+          "mkt_return_pct": 1.875,
+          "nav": 1.4183,
+          "picks": "GEX,VIX,NVL,HSG,HAG"
+        },
+        {
+          "Date": "2024-02-01",
+          "exposure": 1.0,
+          "period_net_return_pct": 3.783,
+          "mkt_return_pct": 8.407,
+          "nav": 1.472,
+          "picks": "HAG,HCM,VIX,PDR,DBC"
+        },
+        {
+          "Date": "2024-03-07",
+          "exposure": 1.0,
+          "period_net_return_pct": -0.337,
+          "mkt_return_pct": -1.103,
+          "nav": 1.467,
+          "picks": "TCB,CTG,FRT,HCM,FTS"
+        },
+        {
+          "Date": "2024-04-04",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -0.458,
+          "nav": 1.467,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2024-05-08",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 2.872,
+          "nav": 1.467,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2024-06-05",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -0.77,
+          "nav": 1.467,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2024-07-03",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -1.901,
+          "nav": 1.467,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2024-07-31",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 2.111,
+          "nav": 1.467,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2024-08-28",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 0.712,
+          "nav": 1.467,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2024-09-27",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -2.9,
+          "nav": 1.467,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2024-10-25",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -1.865,
+          "nav": 1.467,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2024-11-22",
+          "exposure": 0.65,
+          "period_net_return_pct": 5.764,
+          "mkt_return_pct": 2.689,
+          "nav": 1.5516,
+          "picks": "VTP,DXG,EIB"
+        },
+        {
+          "Date": "2024-12-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 0.597,
+          "mkt_return_pct": -0.768,
+          "nav": 1.5608,
+          "picks": "ANV,VTP,KDC,BAF,EIB"
+        },
+        {
+          "Date": "2025-01-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 9.158,
+          "mkt_return_pct": 4.319,
+          "nav": 1.7038,
+          "picks": "BVH,NVL,SIP,EVF,FRT"
+        },
+        {
+          "Date": "2025-02-24",
+          "exposure": 1.0,
+          "period_net_return_pct": -6.194,
+          "mkt_return_pct": 2.175,
+          "nav": 1.5982,
+          "picks": "BAF,VGC,LPB,BVH,CTD"
+        },
+        {
+          "Date": "2025-03-24",
+          "exposure": 1.0,
+          "period_net_return_pct": 1.277,
+          "mkt_return_pct": -8.96,
+          "nav": 1.6187,
+          "picks": "LPB,BAF,VIC,SHB,SSB"
+        },
+        {
+          "Date": "2025-04-22",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 8.338,
+          "nav": 1.6187,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2025-05-23",
+          "exposure": 0.65,
+          "period_net_return_pct": 1.264,
+          "mkt_return_pct": 2.143,
+          "nav": 1.6391,
+          "picks": "SBT,SHB,HHS"
+        },
+        {
+          "Date": "2025-06-20",
+          "exposure": 1.0,
+          "period_net_return_pct": 19.272,
+          "mkt_return_pct": 12.144,
+          "nav": 1.955,
+          "picks": "GEE,DGW,TCB,VHM,HHS"
+        },
+        {
+          "Date": "2025-07-18",
+          "exposure": 1.0,
+          "period_net_return_pct": 4.599,
+          "mkt_return_pct": 8.773,
+          "nav": 2.0449,
+          "picks": "HHS,NTL,DXG,VRE,NLG"
+        },
+        {
+          "Date": "2025-08-15",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 2.274,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2025-09-16",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 5.235,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2025-10-14",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -9.534,
+          "nav": 2.0449,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2025-11-11",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 9.457,
+          "nav": 2.0449,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2025-12-09",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 6.541,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2026-01-08",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -5.116,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2026-02-05",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -3.969,
+          "nav": 2.0449,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2026-03-12",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 3.13,
+          "nav": 2.0449,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2026-04-09",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 9.001,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2026-05-12",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -6.029,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2026-06-09",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 3.013,
+          "nav": 2.0449,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2026-07-07",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -3.382,
+          "nav": 2.0449,
+          "picks": "CASH_PROTECTION"
+        },
+        {
+          "Date": "2026-08-04",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": 4.055,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        },
+        {
+          "Date": "2026-09-04",
+          "exposure": 0.0,
+          "period_net_return_pct": 0.0,
+          "mkt_return_pct": -6.375,
+          "nav": 2.0449,
+          "picks": "CASH_SELECTIVE"
+        }
+      ]
+    }
+  ]
+}

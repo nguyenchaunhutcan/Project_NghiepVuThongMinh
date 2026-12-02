@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily VN100 archive refresh after the Vietnam market session
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 16:20:00 Asia/Ho_Chi_Minh
+Persistent=true
+RandomizedDelaySec=60
+Unit=equifolio-vn100-sync.service
+
+[Install]
+WantedBy=timers.target

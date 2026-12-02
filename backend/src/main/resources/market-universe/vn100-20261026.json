@@ -1,0 +1,416 @@
+{
+  "universe": "VN100",
+  "as_of": "2026-10-26",
+  "effective_from": null,
+  "verification": "PROVIDER_REPORTED",
+  "source_url": "https://www.iwinstock.com/index/vn100/",
+  "source_sha256": "35da11c17d0ea41f33e79d96b942883ff559cd95019298b0d35767083f7b0c00",
+  "notes": [
+    "Provider-reported membership snapshot, not independently certified official HOSE constituent history",
+    "HOSE original notice download timed out; effective date not inferred",
+    "50 visible symbols on HODL VN100 agree; IPAAM ETF basket is a subset, not a complete index constituent list",
+    "Fixed current membership is subject to survivorship bias in backtests"
+  ],
+  "members": [
+    {
+      "ticker": "ACB",
+      "name": "Ngân hàng Thương mại Cổ phần Á Châu"
+    },
+    {
+      "ticker": "ANV",
+      "name": "Công ty Cổ phần Nam Việt"
+    },
+    {
+      "ticker": "BAF",
+      "name": "Công ty Cổ phần Nông nghiệp BAF Việt Nam"
+    },
+    {
+      "ticker": "BCM",
+      "name": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP"
+    },
+    {
+      "ticker": "BID",
+      "name": "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam"
+    },
+    {
+      "ticker": "BMP",
+      "name": "Công ty Cổ phần Nhựa Bình Minh"
+    },
+    {
+      "ticker": "BSI",
+      "name": "Công ty Cổ phần Chứng khoán BIDV"
+    },
+    {
+      "ticker": "BSR",
+      "name": "Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam"
+    },
+    {
+      "ticker": "BVH",
+      "name": "Tập đoàn Bảo Việt"
+    },
+    {
+      "ticker": "BWE",
+      "name": "Công ty Cổ phần - Tổng công ty Nước - Môi trường Bình Dương"
+    },
+    {
+      "ticker": "CII",
+      "name": "Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh"
+    },
+    {
+      "ticker": "CMG",
+      "name": "Công ty Cổ phần Tập đoàn Công nghệ CMC"
+    },
+    {
+      "ticker": "CTD",
+      "name": "Công ty Cổ phần Xây dựng Coteccons"
+    },
+    {
+      "ticker": "CTG",
+      "name": "Ngân hàng Thương mại Cổ phần Công thương Việt Nam"
+    },
+    {
+      "ticker": "CTR",
+      "name": "Tổng Công ty Cổ phần Công trình Viettel"
+    },
+    {
+      "ticker": "CTS",
+      "name": "Công ty Cổ phần Chứng khoán Vietinbank"
+    },
+    {
+      "ticker": "DBC",
+      "name": "Công ty Cổ phần Tập đoàn Dabaco Việt Nam"
+    },
+    {
+      "ticker": "DCM",
+      "name": "Công ty Cổ phần - Tổng Công ty Phân bón Dầu Khí Cà Mau"
+    },
+    {
+      "ticker": "DGW",
+      "name": "Công ty Cổ phần Thế Giới Số"
+    },
+    {
+      "ticker": "DIG",
+      "name": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng"
+    },
+    {
+      "ticker": "DPM",
+      "name": "Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần"
+    },
+    {
+      "ticker": "DSE",
+      "name": "Công ty Cổ phần Chứng khoán DNSE"
+    },
+    {
+      "ticker": "DXG",
+      "name": "Công ty Cổ phần Bluemarq Group"
+    },
+    {
+      "ticker": "EIB",
+      "name": "Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam"
+    },
+    {
+      "ticker": "EVF",
+      "name": "Công ty Tài chính Tổng hợp Cổ phần Điện Lực"
+    },
+    {
+      "ticker": "FPT",
+      "name": "Công ty Cổ phần FPT"
+    },
+    {
+      "ticker": "FRT",
+      "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT"
+    },
+    {
+      "ticker": "FTS",
+      "name": "Công ty Cổ phần Chứng khoán FPT"
+    },
+    {
+      "ticker": "GAS",
+      "name": "Tổng Công ty Khí Việt Nam - Công ty Cổ phần"
+    },
+    {
+      "ticker": "GEE",
+      "name": "Công ty Cổ phần Điện lực Gelex"
+    },
+    {
+      "ticker": "GEX",
+      "name": "Công ty Cổ phần Tập đoàn Gelex"
+    },
+    {
+      "ticker": "GMD",
+      "name": "Công ty Cổ phần Tập đoàn Gemadept"
+    },
+    {
+      "ticker": "GVR",
+      "name": "Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần"
+    },
+    {
+      "ticker": "HAG",
+      "name": "Công ty Cổ phần Hoàng Anh Gia Lai"
+    },
+    {
+      "ticker": "HCM",
+      "name": "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh"
+    },
+    {
+      "ticker": "HDB",
+      "name": "Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh"
+    },
+    {
+      "ticker": "HDG",
+      "name": "Công ty Cổ phần Tập đoàn Hà Đô"
+    },
+    {
+      "ticker": "HHV",
+      "name": "Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả"
+    },
+    {
+      "ticker": "HPG",
+      "name": "Công ty Cổ phần Tập đoàn Hòa Phát"
+    },
+    {
+      "ticker": "HSG",
+      "name": "Công ty Cổ phần Tập đoàn Hoa Sen"
+    },
+    {
+      "ticker": "HT1",
+      "name": "Công ty Cổ phần Xi măng VICEM Hà Tiên"
+    },
+    {
+      "ticker": "KBC",
+      "name": "Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP"
+    },
+    {
+      "ticker": "KDC",
+      "name": "Công ty Cổ phần Tập đoàn KIDO"
+    },
+    {
+      "ticker": "KDH",
+      "name": "Công ty Cổ phần Đầu tư và Kinh doanh nhà Khang Điền"
+    },
+    {
+      "ticker": "KOS",
+      "name": "Công ty Cổ phần KOSY"
+    },
+    {
+      "ticker": "LPB",
+      "name": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam"
+    },
+    {
+      "ticker": "MBB",
+      "name": "Ngân hàng Thương mại Cổ phần Quân đội"
+    },
+    {
+      "ticker": "MCH",
+      "name": "Công ty Cổ phần Hàng Tiêu Dùng MaSan"
+    },
+    {
+      "ticker": "MSB",
+      "name": "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam"
+    },
+    {
+      "ticker": "MSN",
+      "name": "Công ty Cổ phần Tập đoàn Masan"
+    },
+    {
+      "ticker": "MWG",
+      "name": "Tập đoàn Thế Giới Di Động"
+    },
+    {
+      "ticker": "NAB",
+      "name": "Ngân hàng Thương mại Cổ phần Nam Á"
+    },
+    {
+      "ticker": "NKG",
+      "name": "Công ty Cổ phần Thép Nam Kim"
+    },
+    {
+      "ticker": "NLG",
+      "name": "Công ty Cổ phần Đầu tư Nam Long"
+    },
+    {
+      "ticker": "NT2",
+      "name": "Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2"
+    },
+    {
+      "ticker": "NVL",
+      "name": "Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va"
+    },
+    {
+      "ticker": "OCB",
+      "name": "Ngân hàng Thương mại Cổ phần Phương Đông"
+    },
+    {
+      "ticker": "PAN",
+      "name": "Công ty Cổ phần Tập đoàn PAN"
+    },
+    {
+      "ticker": "PC1",
+      "name": "Công ty Cổ phần Tập đoàn PC1"
+    },
+    {
+      "ticker": "PDR",
+      "name": "Công ty Cổ phần Phát triển Bất động sản Phát Đạt"
+    },
+    {
+      "ticker": "PHR",
+      "name": "Công ty Cổ phần Cao su Phước Hòa"
+    },
+    {
+      "ticker": "PLX",
+      "name": "Tập đoàn Xăng dầu Việt Nam"
+    },
+    {
+      "ticker": "PNJ",
+      "name": "Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận"
+    },
+    {
+      "ticker": "POW",
+      "name": "Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP"
+    },
+    {
+      "ticker": "PVD",
+      "name": "Tổng Công ty Cổ phần Khoan và Dịch vụ khoan Dầu khí"
+    },
+    {
+      "ticker": "PVT",
+      "name": "Tổng Công ty Cổ phần Vận tải Dầu khí"
+    },
+    {
+      "ticker": "REE",
+      "name": "Công ty Cổ phần Cơ điện Lạnh"
+    },
+    {
+      "ticker": "SAB",
+      "name": "Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn"
+    },
+    {
+      "ticker": "SBT",
+      "name": "Công ty Cổ phần Thành Thành Công - Biên Hòa"
+    },
+    {
+      "ticker": "SHB",
+      "name": "Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội"
+    },
+    {
+      "ticker": "SIP",
+      "name": "Công ty Cổ phần Đầu tư Sài Gòn VRG"
+    },
+    {
+      "ticker": "SJS",
+      "name": "Công ty Cổ phần SJ Group"
+    },
+    {
+      "ticker": "SSB",
+      "name": "Ngân hàng Thương mại Cổ phần Đông Nam Á"
+    },
+    {
+      "ticker": "SSI",
+      "name": "Công ty Cổ phần Chứng khoán SSI"
+    },
+    {
+      "ticker": "STB",
+      "name": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc"
+    },
+    {
+      "ticker": "TAL",
+      "name": "Công Ty Cổ Phần Đầu Tư Bất Động Sản Taseco"
+    },
+    {
+      "ticker": "TCB",
+      "name": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam"
+    },
+    {
+      "ticker": "TCH",
+      "name": "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy"
+    },
+    {
+      "ticker": "TCX",
+      "name": "Công ty Cổ phần Chứng khoán Kỹ Thương"
+    },
+    {
+      "ticker": "TPB",
+      "name": "Ngân hàng Thương mại Cổ phần Tiên Phong"
+    },
+    {
+      "ticker": "VCB",
+      "name": "Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam"
+    },
+    {
+      "ticker": "VCG",
+      "name": "Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam"
+    },
+    {
+      "ticker": "VCI",
+      "name": "Công ty Cổ phần Chứng khoán Vietcap"
+    },
+    {
+      "ticker": "VCK",
+      "name": "Công ty Cổ phần Chứng Khoán VPS"
+    },
+    {
+      "ticker": "VGC",
+      "name": "Tổng Công ty Viglacera - Công ty Cổ phần"
+    },
+    {
+      "ticker": "VHC",
+      "name": "Công ty Cổ phần Vĩnh Hoàn"
+    },
+    {
+      "ticker": "VHM",
+      "name": "Công ty Cổ phần Vinhomes"
+    },
+    {
+      "ticker": "VIB",
+      "name": "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam"
+    },
+    {
+      "ticker": "VIC",
+      "name": "Tập đoàn Vingroup - Công ty CP"
+    },
+    {
+      "ticker": "VIX",
+      "name": "Công ty Cổ phần Chứng khoán VIX"
+    },
+    {
+      "ticker": "VJC",
+      "name": "Công ty Cổ phần Hàng không Vietjet"
+    },
+    {
+      "ticker": "VND",
+      "name": "Công ty Cổ phần Chứng khoán VNDIRECT"
+    },
+    {
+      "ticker": "VNM",
+      "name": "Công ty Cổ phần Sữa Việt Nam"
+    },
+    {
+      "ticker": "VPB",
+      "name": "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng"
+    },
+    {
+      "ticker": "VPI",
+      "name": "Công ty Cổ phần Phát triển Bất động sản Văn Phú"
+    },
+    {
+      "ticker": "VPL",
+      "name": "Công ty Cổ phần Vinpearl"
+    },
+    {
+      "ticker": "VPX",
+      "name": "Công ty Cổ phần Chứng khoán VPBank"
+    },
+    {
+      "ticker": "VRE",
+      "name": "Công ty Cổ phần Vincom Retail"
+    },
+    {
+      "ticker": "VSC",
+      "name": "Công ty Cổ phần Container Việt Nam"
+    },
+    {
+      "ticker": "VTP",
+      "name": "Tổng Công ty Cổ phần Bưu chính Viettel"
+    }
+  ]
+}

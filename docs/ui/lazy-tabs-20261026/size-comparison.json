@@ -1,0 +1,12 @@
+{
+  "encoded": {
+    "before_bytes": 344770,
+    "after_bytes": 232234,
+    "reduction_percent": 32.64
+  },
+  "decoded": {
+    "before_bytes": 1039897,
+    "after_bytes": 683280,
+    "reduction_percent": 34.29
+  }
+}

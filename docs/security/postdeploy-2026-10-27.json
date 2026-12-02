@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "runtime": {
+    "dbUser": "equifolio_app",
+    "adminDatabasePasswordAbsent": true,
+    "jwtKeyUnchanged": true,
+    "flywayDisabledInWeb": true,
+    "proSimulationEnabled": true,
+    "oldVnAppMobFallbackUnused": true
+  },
+  "browserHeaders": {
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://services.entrade.com.vn; worker-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "strict-transport-security": "max-age=31536000"
+  },
+  "httpsChecks": {
+    "/": 200,
+    "/api/v1/market/bank-rates": 200,
+    "/api/v1/market/assets": 200,
+    "/api/v1/auth/csrf": 200
+  },
+  "modelProtection": {
+    "sourceFilesUnchanged": 42,
+    "deployedJarMatchesValidatedJar": true
+  },
+  "financialCountsUnchanged": {
+    "users": "5",
+    "transactions": "543",
+    "entries": "1649"
+  },
+  "runtimeRolePrivilegesRestricted": true,
+  "validationContainersAndVolumesRemoved": true
+}

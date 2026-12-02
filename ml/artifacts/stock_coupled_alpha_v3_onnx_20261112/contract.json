@@ -1,0 +1,210 @@
+{
+  "schema": "equifolio.stock_coupled_alpha_v3.onnx.contract/v1",
+  "created_at": "2026-11-12T16:25:39.464582+00:00",
+  "asof_date": "2026-10-28",
+  "mature_training_rows": 279025,
+  "trained_tickers": 118,
+  "models": {
+    "coupled_61f": {
+      "file": "stock_coupled_topdown.onnx",
+      "sha256": "6845da2b51ce51d7f9eb2edfcb0bfbb9edb0f9b1e4ecb9972ddce33dcc91c612",
+      "size_bytes": 888533,
+      "inputs": {
+        "stock_features": [
+          "N",
+          61
+        ],
+        "vnindex_scores": [
+          "N",
+          3
+        ]
+      },
+      "outputs": [
+        "probabilities",
+        "alpha_score",
+        "coupled_rank_score"
+      ],
+      "feature_order": [
+        "ret5",
+        "ret20",
+        "ret60",
+        "vol20",
+        "drawdown60",
+        "market20",
+        "relative20",
+        "ma20",
+        "ret1",
+        "ret10",
+        "ret120",
+        "ret250",
+        "ma60",
+        "ma200",
+        "vol5",
+        "vol60",
+        "vol_ratio",
+        "rsi14",
+        "drawdown20",
+        "market60",
+        "market120",
+        "marketvol20",
+        "relative60",
+        "relative120",
+        "vn30ret20",
+        "vn30ret60",
+        "vn30vol20",
+        "relative_vn30",
+        "has120",
+        "has250",
+        "has200",
+        "vn30_available",
+        "log_dvol20",
+        "vol_surge_5_20",
+        "sharpe20",
+        "sharpe60",
+        "rebound_low60",
+        "close_loc_ma5",
+        "obv_z20",
+        "amihud_log",
+        "downside_vol_ratio",
+        "cs_rank_ret5",
+        "cs_rank_ret20",
+        "cs_rank_ret60",
+        "cs_rank_vol20",
+        "cs_rank_rsi14",
+        "cs_rank_vol_surge_5_20",
+        "cs_rank_log_dvol20",
+        "cs_rank_sharpe20",
+        "cs_rank_obv_z20",
+        "cs_rank_drawdown60",
+        "sector_rel20",
+        "sector_lead_mkt20",
+        "cs_rank_sector_lead",
+        "ctx_stocks_above_ma20",
+        "ctx_cs_mcclellan_osc",
+        "ctx_shock_downside_energy_share20",
+        "ctx_ext_vix_log_level",
+        "ctx_ext_us10y_level",
+        "ctx_ext_vnd_price_to_book",
+        "ctx_ext_usdvnd_ret20"
+      ]
+    },
+    "java32_dropin": {
+      "file": "stock_java32_dropin.onnx",
+      "sha256": "948d75f09b59617bab6d8a5c10f1573640a70aaeaf7465b4e91d7356291464de",
+      "size_bytes": 285188,
+      "inputs": {
+        "features": [
+          "N",
+          32
+        ]
+      },
+      "outputs": [
+        "probabilities"
+      ],
+      "feature_order": [
+        "ret5",
+        "ret20",
+        "ret60",
+        "vol20",
+        "drawdown60",
+        "market20",
+        "relative20",
+        "ma20",
+        "ret1",
+        "ret10",
+        "ret120",
+        "ret250",
+        "ma60",
+        "ma200",
+        "vol5",
+        "vol60",
+        "vol_ratio",
+        "rsi14",
+        "drawdown20",
+        "market60",
+        "market120",
+        "marketvol20",
+        "relative60",
+        "relative120",
+        "vn30ret20",
+        "vn30ret60",
+        "vn30vol20",
+        "relative_vn30",
+        "has120",
+        "has250",
+        "has200",
+        "vn30_available"
+      ]
+    }
+  },
+  "backtest_2022_2026_summary": {
+    "total_net_return_pct": 104.49,
+    "cagr_pct": 16.51,
+    "sharpe_ratio": 1.08,
+    "max_drawdown_pct": -14.17,
+    "period_win_rate_pct": 78.26,
+    "benchmark_vnindex_return_pct": 13.54
+  },
+  "latest_session_top10_alpha_leaders": [
+    {
+      "ticker": "KOS",
+      "alpha_score": 0.6205000281333923,
+      "prob_coupled_up": 0.40149998664855957,
+      "coupled_rank_score": 0.5437999963760376
+    },
+    {
+      "ticker": "VSH",
+      "alpha_score": 0.5974000096321106,
+      "prob_coupled_up": 0.3903000056743622,
+      "coupled_rank_score": 0.5249000191688538
+    },
+    {
+      "ticker": "DHG",
+      "alpha_score": 0.5974000096321106,
+      "prob_coupled_up": 0.3869999945163727,
+      "coupled_rank_score": 0.5238000154495239
+    },
+    {
+      "ticker": "MSB",
+      "alpha_score": 0.5828999876976013,
+      "prob_coupled_up": 0.3882000148296356,
+      "coupled_rank_score": 0.5148000121116638
+    },
+    {
+      "ticker": "CMG",
+      "alpha_score": 0.5813999772071838,
+      "prob_coupled_up": 0.3865000009536743,
+      "coupled_rank_score": 0.5131999850273132
+    },
+    {
+      "ticker": "KDC",
+      "alpha_score": 0.5788000226020813,
+      "prob_coupled_up": 0.38370001316070557,
+      "coupled_rank_score": 0.5105000138282776
+    },
+    {
+      "ticker": "PHR",
+      "alpha_score": 0.5773000121116638,
+      "prob_coupled_up": 0.3813999891281128,
+      "coupled_rank_score": 0.5087000131607056
+    },
+    {
+      "ticker": "SIP",
+      "alpha_score": 0.5723000168800354,
+      "prob_coupled_up": 0.3833000063896179,
+      "coupled_rank_score": 0.5062000155448914
+    },
+    {
+      "ticker": "PPC",
+      "alpha_score": 0.5705999732017517,
+      "prob_coupled_up": 0.382999986410141,
+      "coupled_rank_score": 0.5048999786376953
+    },
+    {
+      "ticker": "NT2",
+      "alpha_score": 0.5669000148773193,
+      "prob_coupled_up": 0.3874000012874603,
+      "coupled_rank_score": 0.5041000247001648
+    }
+  ]
+}

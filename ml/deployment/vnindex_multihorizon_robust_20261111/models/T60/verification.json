@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "sequential_sessions": 250,
+  "max_absolute_score_error": 4.555325977539937e-08,
+  "all_predicted_classes_match": true,
+  "onnxruntime_version": "1.23.2",
+  "model_sha256": "6b6e03be3329ee1fdd2576b649cb45d321eebd0c9f6aca38f4ac0dae598770e3",
+  "note": "Final graph conversion parity; historical OOF scores are from native refits, not in-sample final graph metrics.",
+  "metadata_only_recipe_name_updated_after_parity": true
+}

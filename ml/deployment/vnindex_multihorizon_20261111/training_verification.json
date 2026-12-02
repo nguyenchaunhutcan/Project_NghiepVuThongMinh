@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "horizons": {
+    "T60": {
+      "status": "PASS",
+      "outer_folds": 5,
+      "oos_rows": 1139,
+      "final_training_rows": 5068,
+      "mean_macro_f1": 0.30383870645660865,
+      "pooled_macro_f1": 0.3254902020963099,
+      "checks": [
+        "independent label recreation",
+        "no immature train labels",
+        "inner selection chronology and winner",
+        "OOS dates/targets/score argmax",
+        "recomputed annual/pooled F1",
+        "all fold ONNX parity receipts",
+        "final row count/feature target exclusion/checksum"
+      ]
+    },
+    "T120": {
+      "status": "PASS",
+      "outer_folds": 5,
+      "oos_rows": 1079,
+      "final_training_rows": 5008,
+      "mean_macro_f1": 0.1932433257299714,
+      "pooled_macro_f1": 0.22123484085199974,
+      "checks": [
+        "independent label recreation",
+        "no immature train labels",
+        "inner selection chronology and winner",
+        "OOS dates/targets/score argmax",
+        "recomputed annual/pooled F1",
+        "all fold ONNX parity receipts",
+        "final row count/feature target exclusion/checksum"
+      ]
+    }
+  }
+}

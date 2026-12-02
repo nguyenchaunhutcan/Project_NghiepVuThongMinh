@@ -1,0 +1,130 @@
+{
+  "universe": "VN30",
+  "as_of": "2026-10-26",
+  "effective_from": "2026-08-03",
+  "source_url": "https://www.ssi.com.vn/khach-hang-ca-nhan/ban-tin-etf",
+  "verification": "SOURCE_CORROBORATED",
+  "prior_review_evidence": "ml/data/research/vn30_2006_20261023/evidence/vn30_membership.json",
+  "members": [
+    {
+      "ticker": "ACB",
+      "name": "Ngân hàng Thương mại Cổ phần Á Châu"
+    },
+    {
+      "ticker": "BID",
+      "name": "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam"
+    },
+    {
+      "ticker": "BSR",
+      "name": "Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam"
+    },
+    {
+      "ticker": "CTG",
+      "name": "Ngân hàng Thương mại Cổ phần Công thương Việt Nam"
+    },
+    {
+      "ticker": "FPT",
+      "name": "Công ty Cổ phần FPT"
+    },
+    {
+      "ticker": "GAS",
+      "name": "Tổng Công ty Khí Việt Nam - Công ty Cổ phần"
+    },
+    {
+      "ticker": "GVR",
+      "name": "Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần"
+    },
+    {
+      "ticker": "HDB",
+      "name": "Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh"
+    },
+    {
+      "ticker": "HPG",
+      "name": "Công ty Cổ phần Tập đoàn Hòa Phát"
+    },
+    {
+      "ticker": "LPB",
+      "name": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam"
+    },
+    {
+      "ticker": "MBB",
+      "name": "Ngân hàng Thương mại Cổ phần Quân đội"
+    },
+    {
+      "ticker": "MCH",
+      "name": "Công ty Cổ phần Hàng Tiêu Dùng MaSan"
+    },
+    {
+      "ticker": "MSN",
+      "name": "Công ty Cổ phần Tập đoàn Masan"
+    },
+    {
+      "ticker": "MWG",
+      "name": "Tập đoàn Thế Giới Di Động"
+    },
+    {
+      "ticker": "SAB",
+      "name": "Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn"
+    },
+    {
+      "ticker": "SHB",
+      "name": "Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội"
+    },
+    {
+      "ticker": "SSB",
+      "name": "Ngân hàng Thương mại Cổ phần Đông Nam Á"
+    },
+    {
+      "ticker": "SSI",
+      "name": "Công ty Cổ phần Chứng khoán SSI"
+    },
+    {
+      "ticker": "STB",
+      "name": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc"
+    },
+    {
+      "ticker": "TCB",
+      "name": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam"
+    },
+    {
+      "ticker": "TCX",
+      "name": "Công ty Cổ phần Chứng khoán Kỹ Thương"
+    },
+    {
+      "ticker": "VCB",
+      "name": "Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam"
+    },
+    {
+      "ticker": "VHM",
+      "name": "Công ty Cổ phần Vinhomes"
+    },
+    {
+      "ticker": "VIB",
+      "name": "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam"
+    },
+    {
+      "ticker": "VIC",
+      "name": "Tập đoàn Vingroup - Công ty CP"
+    },
+    {
+      "ticker": "VJC",
+      "name": "Công ty Cổ phần Hàng không Vietjet"
+    },
+    {
+      "ticker": "VNM",
+      "name": "Công ty Cổ phần Sữa Việt Nam"
+    },
+    {
+      "ticker": "VPB",
+      "name": "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng"
+    },
+    {
+      "ticker": "VPL",
+      "name": "Công ty Cổ phần Vinpearl"
+    },
+    {
+      "ticker": "VRE",
+      "name": "Công ty Cổ phần Vincom Retail"
+    }
+  ]
+}

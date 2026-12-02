@@ -1,0 +1,19 @@
+{
+  "status": "retrospective_development_candidate",
+  "T20": "original ONNX copied unchanged; historical 6x benchmark not revalidated for this graph",
+  "T20_sha256": "b2789e006f3af880974c0b1de0acf0ab708a6e92b54937e9af8853e111d6c305",
+  "long_horizons": {
+    "60": {
+      "mean_macro_f1": 0.27601475467032205,
+      "pooled_macro_f1": 0.2980743893787372,
+      "previous_mean_macro_f1": 0.30383870645660865,
+      "previous_pooled_macro_f1": 0.3254902020963099
+    },
+    "120": {
+      "mean_macro_f1": 0.2695599619666,
+      "pooled_macro_f1": 0.2911171920880659,
+      "previous_mean_macro_f1": 0.1932433257299714,
+      "previous_pooled_macro_f1": 0.22123484085199974
+    }
+  }
+}

@@ -1,0 +1,74 @@
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright-core');
+const assert = require('node:assert/strict');
+(async () => {
+ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium', args: ['--no-sandbox', '--disable-dev-shm-usage'] });
+ const page = await browser.newPage({ viewport: { width: 1440, height: 1050 } });
+ const errors = [], calls = [];
+ page.on('pageerror', e => errors.push(e.message));
+ let failed = false, delayed = false;
+ const weights = { STOCK: .3, GOLD: .3, SAVINGS: .3, CASH: .1 };
+ const profile = { id: 1, username: 'preview', email: 'preview@example.test', riskScore: 68, riskAversionLambda: 3.88, riskProfile: 'BALANCED' };
+ const holdings = ['FPT', 'HPG', 'E1VFVN30'].map(ticker => ({ ticker, assetName: ticker, accountCode: 'STOCK', assetClass: 'STOCK', quantity: 100, marketValue: 50000000, currentPrice: 500000, allocationPercent: .05 }));
+ await page.route('**/api/**', async route => {
+  if (new URL(route.request().url()).pathname === '/api/v1/auth/csrf') return route.fulfill({ json: { data: { token: 'browser-test-csrf', headerName: 'X-XSRF-TOKEN' } } });
+  const req = route.request(), url = new URL(req.url()), path = url.pathname;
+  calls.push({ path, method: req.method(), tickers: url.searchParams.get('tickers') });
+  if (path === '/api/v1/auth/me') return route.fulfill({ json: { data: profile } });
+  if (path === '/api/v1/ledger/portfolio-valuation') return route.fulfill({ json: { data: { totalNetWorth: 1000000000, cashBalance: 100000000, stockValue: 150000000, goldValue: 0, savingsValue: 0, currentAllocations: weights, holdings } } });
+  if (path === '/api/v1/optimizer/rebalance-plan') return route.fulfill({ json: { data: { targetAllocations: weights, currentAllocations: weights, saaTargets: weights, actions: [], driftDetected: false, maxDriftPercent: 0, executiveSummary: '', mlPredictions: [] } } });
+  if (path === '/api/v1/research/optimize') {
+   if (failed) return route.fulfill({ status: 503, json: { message: 'Chưa đủ giá chung để tính.' } });
+   const tickers = url.searchParams.get('tickers').split(',');
+   const resultWeights = Object.fromEntries(tickers.map(t => [t, 1 / tickers.length]));
+   if (delayed) await new Promise(r => setTimeout(r, 1200));
+   return route.fulfill({ json: { data: { observations: 252, from: '2025-10-23', to: '2026-10-23', optimal: { weights: resultWeights, annualReturn: .1, annualVolatility: .2 } } } });
+  }
+  return route.fulfill({ status: 401, json: { message: 'Preview' } });
+ });
+ await page.addInitScript(() => localStorage.setItem('equifolio_onboarding_dismissed', 'true'));
+ for (let i = 0; i < 60; i++) { try { await page.goto(process.env.EQUITY_UI_URL || 'http://127.0.0.1:4173/'); break; } catch (e) { if (i === 59) throw e; await new Promise(r => setTimeout(r, 1000)); } }
+ await page.getByRole('button', { name: 'Tối ưu cổ phiếu', exact: true }).click();
+ await page.getByRole('checkbox', { name: 'Chọn FPT', exact: true }).waitFor();
+ assert.equal(await page.getByRole('checkbox', { checked: true }).count(), 3);
+ const calculate = page.getByRole('button', { name: 'Xem cách chia vốn', exact: true });
+ await calculate.click();
+ await page.getByRole('region', { name: 'Phương án phân bổ' }).waitFor();
+ assert.ok(await page.getByRole('region', { name: 'Phương án phân bổ' }).innerText().then(t => t.includes('100.000.000')));
+ await page.screenshot({ path: `${process.env.SCREENSHOT_DIR || '/tmp'}/equity-desktop.png`, fullPage: true });
+ await page.getByRole('button', { name: 'Bỏ FPT', exact: true }).click();
+ assert.equal(await page.getByRole('region', { name: 'Phương án phân bổ' }).count(), 0);
+ delayed = true;
+ await calculate.click();
+ await page.getByRole('button', { name: 'Bỏ HPG', exact: true }).click();
+ await page.waitForTimeout(1700);
+ assert.equal(await page.getByRole('region', { name: 'Phương án phân bổ' }).count(), 0, 'Cancelled result must not reappear');
+ await page.getByRole('combobox', { name: 'Loại tài sản' }).selectOption('ETF');
+ assert.equal(await page.getByRole('checkbox').count(), 3);
+ await page.getByRole('checkbox', { name: 'Chọn FUEVFVND', exact: true }).check();
+ delayed = false; failed = true;
+ await calculate.click();
+ await page.getByRole('alert').filter({ hasText: 'Chưa đủ giá chung' }).waitFor();
+ assert.equal(await page.getByRole('region', { name: 'Phương án phân bổ' }).count(), 0);
+ failed = false;
+ await calculate.click();
+ await page.getByRole('region', { name: 'Phương án phân bổ' }).waitFor();
+ await page.getByRole('combobox', { name: 'Loại tài sản' }).selectOption('ALL');
+ for (const ticker of ['ACB', 'BCM', 'BID', 'BVH', 'CTG', 'FPT']) await page.getByRole('checkbox', { name: `Chọn ${ticker}`, exact: true }).check();
+ assert.equal(await page.getByRole('checkbox', { checked: true }).count(), 8);
+ assert.equal(await page.getByRole('checkbox', { name: 'Chọn VNM', exact: true }).isDisabled(), true);
+ await page.setViewportSize({ width: 390, height: 844 });
+ await page.waitForTimeout(700);
+ await page.screenshot({ path: `${process.env.SCREENSHOT_DIR || '/tmp'}/equity-mobile.png`, fullPage: true });
+ assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'No mobile page overflow');
+ // A missing snapshot must never parse SPA HTML as scores.
+ await page.route('**/data/equity-ranking.json', route => route.fulfill({ contentType: 'text/html', body: '<!DOCTYPE html>' }));
+ await page.reload();
+ await page.getByRole('combobox').first().selectOption('markowitz');
+ await page.getByRole('alert').filter({ hasText: 'Chưa tải được bản điểm' }).waitFor();
+ assert.equal(await page.getByRole('checkbox').count(), 0);
+ assert.equal(await page.getByRole('button', { name: 'Xem cách chia vốn', exact: true }).isDisabled(), true);
+ assert.equal(calls.some(c => c.method !== 'GET'), false, 'No orders or writes');
+ assert.deepEqual(errors, []);
+ console.log(JSON.stringify({ success: true, pageErrors: errors, optimizationCalls: calls.filter(c => c.path.endsWith('/optimize')), checks: ['prefill holdings', 'stock budget', 'ETF', 'invalidate results', 'cancel racing request', 'backend failure', '8 symbol limit', 'mobile overflow', 'missing snapshot', 'GET only'] }));
+ await browser.close();
+})().catch(e => { console.error(e); process.exit(1); });

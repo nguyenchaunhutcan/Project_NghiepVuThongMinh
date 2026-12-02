@@ -1,0 +1,94 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: equifolio-backend
+    restart: unless-stopped
+    image: equifolio-backend:global-rate-20261027
+    environment:
+      TRUSTED_PROXY_HOST: frontend
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: equifolio
+      DB_USER: equifolio_app
+      DB_PASSWORD: ${DB_APP_PASSWORD:?Set DB_APP_PASSWORD in .env}
+      SPRING_FLYWAY_ENABLED: "false"
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_SA_KEY_PATH: ${GEMINI_SA_KEY_PATH:-}
+      GEMINI_PROJECT_ID: ${GEMINI_PROJECT_ID:-gen-lang-client-0656432358}
+      GEMINI_LOCATION: ${GEMINI_LOCATION:-us-central1}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      VNAPPMOB_API_KEY: ${VNAPPMOB_API_KEY:-}
+      EMBEDDING_URL: ${EMBEDDING_URL:-}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-}
+      EMBEDDING_API_KEY: ${EMBEDDING_API_KEY:-}
+      # Intentional no-charge Pro simulator, authorized for this website.
+      BILLING_DEMO_ENABLED: ${BILLING_DEMO_ENABLED:-true}
+      APP_CORS_ALLOWED_ORIGINS: "${APP_CORS_ALLOWED_ORIGINS:-https://caotuonghung.id.vn,http://localhost,http://localhost:5173,http://localhost:3000,http://127.0.0.1:5173}"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+
+  migrate:
+    image: equifolio-backend:global-rate-20261027
+    restart: "no"
+    entrypoint: ["java", "-Dloader.main=com.equifolio.DatabaseMigrationRunner", "-cp", "/app/backend.jar", "org.springframework.boot.loader.launch.PropertiesLauncher"]
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: equifolio
+      DB_USER: postgres
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:?Set DB_APP_PASSWORD in .env}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    image: equifolio-auth-fix-frontend:20261027
+    build:
+      context: ./frontend
+    container_name: equifolio-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: equifolio-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: equifolio
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d equifolio"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  pgweb:
+    image: sosedoff/pgweb:latest
+    container_name: equifolio-pgweb
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://postgres:${DB_PASSWORD:?Set DB_PASSWORD in .env}@postgres:5432/equifolio?sslmode=disable
+    ports:
+      - "127.0.0.1:8081:8081"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+    driver: local

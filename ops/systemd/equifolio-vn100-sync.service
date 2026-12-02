@@ -1,0 +1,21 @@
+[Unit]
+Description=Refresh compressed VN100 research archive and import DNSE market closes
+After=docker.service network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=1h
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+User=caotuonghungfb
+SupplementaryGroups=docker
+WorkingDirectory=/home/caotuonghungfb/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/python3 ml/sync_vn100_data.py --import-market-container equifolio-postgres --database equifolio
+ExecStartPost=/usr/bin/python3 ml/seed_stock_forecast_data.py --container equifolio-postgres --database equifolio
+Environment=PYTHONUNBUFFERED=1
+Nice=10
+CPUQuota=50%
+MemoryMax=384M
+TimeoutStartSec=20min
+Restart=on-failure
+RestartSec=15min

@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "checks": [
+    "registration JSON never exposes JWT",
+    "one click simulates successful payment and grants Pro without admin rights",
+    "replayed simulated checkout is idempotent",
+    "CSP and browser headers work; no CSP violations or mobile overflow",
+    "logout invalidates copied cookie and all previous sessions",
+    "fresh login works and preserves Pro",
+    "CSRF still blocks unprotected writes",
+    "invalid ticker blocked and quote burst returns 429"
+  ]
+}

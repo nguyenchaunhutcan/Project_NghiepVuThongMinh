@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "checks": [
+    "VNINDEX is the sole default main chart; no duplicate lower section or implicit FPT request",
+    "stock click replaces index with candles and its own forecast panel",
+    "return to VNINDEX removes stock-specific chart and forecast",
+    "VN30/VN100 filtering and saved-stock selection still work",
+    "mobile switches between index and stock without overflow",
+    "gold remains separate and returning to stocks defaults to VNINDEX"
+  ],
+  "errors": []
+}

@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-11-08T10:55:21.733602+00:00",
+  "onnx_version": "1.23.1",
+  "onnxruntime_version": "1.23.2",
+  "tested_historical_sessions": 5128,
+  "batch_5128_sessions_ms": 52760.3,
+  "single_session_median_ms": 2.05,
+  "single_session_p95_ms": 13.055,
+  "latest_session_date": "2026-10-28",
+  "latest_session_class_scores": [
+    0.505511,
+    0.305784,
+    0.188704
+  ],
+  "latest_session_signal": -1,
+  "latest_session_prediction": 0,
+  "status": "PASS"
+}

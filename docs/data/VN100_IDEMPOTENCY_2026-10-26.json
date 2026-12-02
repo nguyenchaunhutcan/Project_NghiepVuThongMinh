@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "before": "80048|800|1.0000|1.0000|539|1",
+  "after": "80048|800|1.0000|1.0000|539|1",
+  "symbol_metadata_unchanged": true,
+  "note": "Repeated import adds no rows; cash VND remains 1; transaction/event counts unchanged"
+}

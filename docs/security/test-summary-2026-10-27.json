@@ -1,0 +1,22 @@
+{
+  "backend": {
+    "tests": 189,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "passed": 172
+  },
+  "frontend": {
+    "security": 5,
+    "csrf": 3,
+    "ui": 31,
+    "failed": 0
+  },
+  "isolatedValidation": [
+    "database clone restored from backup",
+    "fresh database: all 20 migrations applied",
+    "least privilege grants and denied DDL tested",
+    "browser security and one click Pro flow passed",
+    "three real forecast model endpoints passed"
+  ]
+}

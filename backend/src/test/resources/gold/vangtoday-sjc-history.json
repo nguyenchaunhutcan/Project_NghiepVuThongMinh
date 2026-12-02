@@ -1,0 +1,397 @@
+{
+    "success": true,
+    "days": 30,
+    "type": "SJL1L10",
+    "history": [
+        {
+            "date": "2026-10-23",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 139000000,
+                    "sell": 142000000,
+                    "day_change_buy": -300000,
+                    "day_change_sell": -300000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-22",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 139300000,
+                    "sell": 142300000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-21",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 139300000,
+                    "sell": 142300000,
+                    "day_change_buy": -300000,
+                    "day_change_sell": -300000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-20",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 139600000,
+                    "sell": 142600000,
+                    "day_change_buy": -500000,
+                    "day_change_sell": -500000,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-10-19",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140100000,
+                    "sell": 143100000,
+                    "day_change_buy": -500000,
+                    "day_change_sell": -500000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-18",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140600000,
+                    "sell": 143600000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-17",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140600000,
+                    "sell": 143600000,
+                    "day_change_buy": -300000,
+                    "day_change_sell": -300000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-16",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140900000,
+                    "sell": 143900000,
+                    "day_change_buy": 600000,
+                    "day_change_sell": 600000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-15",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140300000,
+                    "sell": 143300000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-14",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140300000,
+                    "sell": 143300000,
+                    "day_change_buy": -1000000,
+                    "day_change_sell": -1000000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-13",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141300000,
+                    "sell": 144300000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-10-12",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141300000,
+                    "sell": 144300000,
+                    "day_change_buy": -500000,
+                    "day_change_sell": -500000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-11",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141800000,
+                    "sell": 144800000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-10",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141800000,
+                    "sell": 144800000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-09",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141800000,
+                    "sell": 144800000,
+                    "day_change_buy": 1800000,
+                    "day_change_sell": 1800000,
+                    "updates": 4
+                }
+            }
+        },
+        {
+            "date": "2026-10-08",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140000000,
+                    "sell": 143000000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-07",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140000000,
+                    "sell": 143000000,
+                    "day_change_buy": -500000,
+                    "day_change_sell": -500000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-06",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140500000,
+                    "sell": 143500000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-10-05",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140500000,
+                    "sell": 143500000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-04",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140500000,
+                    "sell": 143500000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-10-03",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 140500000,
+                    "sell": 143500000,
+                    "day_change_buy": -600000,
+                    "day_change_sell": -600000,
+                    "updates": 2
+                }
+            }
+        },
+        {
+            "date": "2026-10-02",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141100000,
+                    "sell": 144100000,
+                    "day_change_buy": -200000,
+                    "day_change_sell": -200000,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-10-01",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141300000,
+                    "sell": 144300000,
+                    "day_change_buy": 200000,
+                    "day_change_sell": 200000,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-09-30",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141100000,
+                    "sell": 144100000,
+                    "day_change_buy": 1600000,
+                    "day_change_sell": 1600000,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-09-29",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 139500000,
+                    "sell": 142500000,
+                    "day_change_buy": 100000,
+                    "day_change_sell": 100000,
+                    "updates": 5
+                }
+            }
+        },
+        {
+            "date": "2026-09-28",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 139400000,
+                    "sell": 142400000,
+                    "day_change_buy": -2000000,
+                    "day_change_sell": -2000000,
+                    "updates": 3
+                }
+            }
+        },
+        {
+            "date": "2026-09-27",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141400000,
+                    "sell": 144400000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-09-26",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141400000,
+                    "sell": 144400000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-09-25",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141400000,
+                    "sell": 144400000,
+                    "day_change_buy": 0,
+                    "day_change_sell": 0,
+                    "updates": 1
+                }
+            }
+        },
+        {
+            "date": "2026-09-24",
+            "prices": {
+                "SJL1L10": {
+                    "name": "SJC 9999",
+                    "buy": 141400000,
+                    "sell": 144400000,
+                    "day_change_buy": -1100000,
+                    "day_change_sell": -1100000,
+                    "updates": 3
+                }
+            }
+        }
+    ]
+}

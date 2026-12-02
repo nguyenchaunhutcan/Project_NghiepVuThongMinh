@@ -1,0 +1,3554 @@
+[
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+    "target": "AuthController",
+    "result": {
+      "target": {
+        "id": "Class:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController",
+        "name": "AuthController",
+        "type": "Class",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+        "bean": {
+          "framework": "spring",
+          "role": "rest-controller",
+          "annotation": "org.springframework.web.bind.annotation.RestController"
+        }
+      },
+      "direction": "upstream",
+      "impactedCount": 17,
+      "risk": "MEDIUM",
+      "riskSharedAxes": "MEDIUM",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 6,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {
+        "1": 6,
+        "2": 8,
+        "3": 3
+      },
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "File:backend/src/main/java/com/equifolio/account/AccountExceptionHandler.java",
+            "name": "AccountExceptionHandler.java",
+            "filePath": "backend/src/main/java/com/equifolio/account/AccountExceptionHandler.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "name": "AccountRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "name": "AdminStockForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "name": "ProForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "name": "MarketUniverseRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "name": "StockHistoryRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "name": "SecurityRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "name": "LedgerAuditRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "name": "LedgerOwnershipSecurityTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "name": "LedgerPostingTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "name": "LedgerSettlementTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "name": "NativeRegimeIntegrationTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "name": "TaaPolicyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "name": "TaaRebalanceRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "File:backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "name": "PortfolioOptimizerService.java",
+            "filePath": "backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "name": "AdvisorEvidenceTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "name": "CopilotForecastConsistencyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+    "target": "register",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.register#2",
+        "name": "register",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+    "target": "login",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.login#2",
+        "name": "login",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+    "target": "logout",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.logout#1",
+        "name": "logout",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+    "target": "getCurrentUser",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.getCurrentUser#0",
+        "name": "getCurrentUser",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+    "target": "AuthService",
+    "result": {
+      "target": {
+        "id": "Class:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService",
+        "name": "AuthService",
+        "type": "Class",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+        "bean": {
+          "framework": "spring",
+          "role": "service",
+          "annotation": "org.springframework.stereotype.Service"
+        }
+      },
+      "direction": "upstream",
+      "impactedCount": 19,
+      "risk": "MEDIUM",
+      "riskSharedAxes": "MEDIUM",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 8,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {
+        "1": 8,
+        "2": 8,
+        "3": 3
+      },
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Class:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest",
+            "name": "AuthLoginSecurityTest",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Constructor:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.AuthController#3",
+            "name": "AuthController",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "ACCESSES",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "name": "AccountRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "name": "AdminStockForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "name": "ProForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "name": "MarketUniverseRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "name": "StockHistoryRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:docs/SECURITY_FIX_REPORT_2026-10-23.md",
+            "name": "SECURITY_FIX_REPORT_2026-10-23.md",
+            "filePath": "docs/SECURITY_FIX_REPORT_2026-10-23.md",
+            "relationType": "IMPORTS",
+            "confidence": 0.8,
+            "processes": []
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "name": "SecurityRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "name": "LedgerAuditRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "name": "LedgerOwnershipSecurityTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "name": "LedgerPostingTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "name": "LedgerSettlementTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "name": "NativeRegimeIntegrationTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "name": "TaaPolicyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "name": "TaaRebalanceRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "File:backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "name": "PortfolioOptimizerService.java",
+            "filePath": "backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "name": "AdvisorEvidenceTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "name": "CopilotForecastConsistencyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+    "target": "register",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.register#1",
+        "name": "register",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+        "aop": {
+          "framework": "spring",
+          "proxied": "possible",
+          "behaviors": [
+            {
+              "annotation": "org.springframework.transaction.annotation.Transactional",
+              "behavior": "transactional",
+              "declaredOn": "method",
+              "activation": "unknown",
+              "evidenceId": "CodeElement:spring-aop:Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.register#1:46:org.springframework.transaction.annotation.Transactional:behavior:transactional"
+            }
+          ],
+          "advices": [],
+          "resolvedPointcuts": [],
+          "unresolvedPointcuts": []
+        }
+      },
+      "direction": "upstream",
+      "impactedCount": 1,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 1,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 1
+      },
+      "affected_processes": [
+        {
+          "name": "register",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 9,
+          "total_hits": 9,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.register#2",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_303_register",
+                "label": "Register → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_304_register",
+                "label": "Register → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_337_register",
+                "label": "Register → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_338_register",
+                "label": "Register → Rule",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_389_register",
+                "label": "Register → Secure",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+    "target": "login",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.login#1",
+        "name": "login",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+        "aop": {
+          "framework": "spring",
+          "proxied": "possible",
+          "behaviors": [
+            {
+              "annotation": "org.springframework.transaction.annotation.Transactional",
+              "behavior": "transactional",
+              "declaredOn": "method",
+              "activation": "unknown",
+              "evidenceId": "CodeElement:spring-aop:Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.login#1:80:org.springframework.transaction.annotation.Transactional:behavior:transactional"
+            }
+          ],
+          "advices": [],
+          "resolvedPointcuts": [],
+          "unresolvedPointcuts": []
+        }
+      },
+      "direction": "upstream",
+      "impactedCount": 4,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 4,
+        "processes_affected": 1,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 4
+      },
+      "affected_processes": [
+        {
+          "name": "login",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 8,
+          "total_hits": 8,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 4,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.login#2",
+            "name": "login",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_168_login",
+                "label": "Login → FindByEmailIgnoreCase",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_170_login",
+                "label": "Login → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_72_login",
+                "label": "Login → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_73_login",
+                "label": "Login → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_166_login",
+                "label": "Login → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_167_login",
+                "label": "Login → UsernameOrEmail",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_169_login",
+                "label": "Login → FindByUsernameIgnoreCase",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_171_login",
+                "label": "Login → Rule",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest.correctStoredPasswordStillWorksWithoutRewritingHash#0",
+            "name": "correctStoredPasswordStillWorksWithoutRewritingHash",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest.fixedPasswordsCannotBypassStoredHash#2",
+            "name": "fixedPasswordsCannotBypassStoredHash",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java:CsrfFlowTest.actualMaskedTokenAllowsLoginAndMissingTokenNeverReachesService#0",
+            "name": "actualMaskedTokenAllowsLoginAndMissingTokenNeverReachesService",
+            "filePath": "backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+    "target": "getCurrentUser",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.getCurrentUser#1",
+        "name": "getCurrentUser",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 1,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 1,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 1
+      },
+      "affected_processes": [
+        {
+          "name": "getCurrentUser",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 2,
+          "total_hits": 2,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.getCurrentUser#0",
+            "name": "getCurrentUser",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_505_getcurrentuser",
+                "label": "GetCurrentUser → ApiResponse",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_692_getcurrentuser",
+                "label": "GetCurrentUser → GetId",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+    "target": "initInitialAccounts",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.initInitialAccounts#1",
+        "name": "initInitialAccounts",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 2,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 1,
+        "modules_affected": 2
+      },
+      "byDepthCounts": {
+        "1": 1,
+        "2": 1
+      },
+      "affected_processes": [
+        {
+          "name": "register",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 9,
+          "total_hits": 13,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 1,
+          "impact": "indirect"
+        },
+        {
+          "name": "Dto",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.register#1",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.register#2",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_303_register",
+                "label": "Register → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_304_register",
+                "label": "Register → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_337_register",
+                "label": "Register → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_338_register",
+                "label": "Register → Rule",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_389_register",
+                "label": "Register → Secure",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+    "target": "initInitialPortfolioTargets",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.initInitialPortfolioTargets#1",
+        "name": "initInitialPortfolioTargets",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 2,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 1,
+        "modules_affected": 2
+      },
+      "byDepthCounts": {
+        "1": 1,
+        "2": 1
+      },
+      "affected_processes": [
+        {
+          "name": "register",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 9,
+          "total_hits": 13,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 1,
+          "impact": "indirect"
+        },
+        {
+          "name": "Dto",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.register#1",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.register#2",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_303_register",
+                "label": "Register → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_304_register",
+                "label": "Register → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_337_register",
+                "label": "Register → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_338_register",
+                "label": "Register → Rule",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_389_register",
+                "label": "Register → Secure",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java",
+    "target": "AuthResponse",
+    "result": {
+      "target": {
+        "id": "Record:backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java:AuthResponse",
+        "name": "AuthResponse",
+        "type": "",
+        "filePath": "backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 8,
+      "risk": "HIGH",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 2,
+        "processes_affected": 2,
+        "modules_affected": 3
+      },
+      "byDepthCounts": {
+        "1": 2,
+        "2": 2,
+        "3": 4
+      },
+      "affected_processes": [
+        {
+          "name": "register",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 9,
+          "total_hits": 13,
+          "earliest_broken_step": 1
+        },
+        {
+          "name": "login",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 8,
+          "total_hits": 12,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 6,
+          "impact": "direct"
+        },
+        {
+          "name": "Dto",
+          "hits": 1,
+          "impact": "indirect"
+        },
+        {
+          "name": "Profile",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java:AuthResponse.of#3",
+            "name": "of",
+            "filePath": "backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java:CsrfFlowTest.actualMaskedTokenAllowsLoginAndMissingTokenNeverReachesService#0",
+            "name": "actualMaskedTokenAllowsLoginAndMissingTokenNeverReachesService",
+            "filePath": "backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.login#1",
+            "name": "login",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_166_login",
+                "label": "Login → Password",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_167_login",
+                "label": "Login → UsernameOrEmail",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_169_login",
+                "label": "Login → FindByUsernameIgnoreCase",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_168_login",
+                "label": "Login → FindByEmailIgnoreCase",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.register#1",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.login#2",
+            "name": "login",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_72_login",
+                "label": "Login → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_73_login",
+                "label": "Login → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_166_login",
+                "label": "Login → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_167_login",
+                "label": "Login → UsernameOrEmail",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_169_login",
+                "label": "Login → FindByUsernameIgnoreCase",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_171_login",
+                "label": "Login → Rule",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_168_login",
+                "label": "Login → FindByEmailIgnoreCase",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_170_login",
+                "label": "Login → Hash",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.register#2",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_303_register",
+                "label": "Register → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_304_register",
+                "label": "Register → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_337_register",
+                "label": "Register → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_338_register",
+                "label": "Register → Rule",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_389_register",
+                "label": "Register → Secure",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest.correctStoredPasswordStillWorksWithoutRewritingHash#0",
+            "name": "correctStoredPasswordStillWorksWithoutRewritingHash",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest.fixedPasswordsCannotBypassStoredHash#2",
+            "name": "fixedPasswordsCannotBypassStoredHash",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java",
+    "target": "of",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java:AuthResponse.of#3",
+        "name": "of",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/auth/dto/AuthResponse.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 7,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "lower-bound",
+      "boundaries": [
+        "7 call sites invoking `of` were dropped at index time because the receiver's type could not be established (e.g. an unresolved constructor, factory or chained expression). Those callers are absent from this result — actual impact may be higher."
+      ],
+      "causes": {
+        "scopeExtractionFiles": 0,
+        "receiverTyping": 7,
+        "dispatchBoundary": 0,
+        "externalBoundary": 0,
+        "undecidedSatisfaction": 0,
+        "callableValueReferences": 0
+      },
+      "summary": {
+        "direct": 2,
+        "processes_affected": 2,
+        "modules_affected": 2
+      },
+      "byDepthCounts": {
+        "1": 2,
+        "2": 5
+      },
+      "affected_processes": [
+        {
+          "name": "register",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 9,
+          "total_hits": 13,
+          "earliest_broken_step": 1
+        },
+        {
+          "name": "login",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+          "affected_process_count": 8,
+          "total_hits": 12,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Auth",
+          "hits": 6,
+          "impact": "direct"
+        },
+        {
+          "name": "Dto",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.login#1",
+            "name": "login",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_168_login",
+                "label": "Login → FindByEmailIgnoreCase",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_166_login",
+                "label": "Login → Password",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_167_login",
+                "label": "Login → UsernameOrEmail",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_169_login",
+                "label": "Login → FindByUsernameIgnoreCase",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthService.java:AuthService.register#1",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.login#2",
+            "name": "login",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_168_login",
+                "label": "Login → FindByEmailIgnoreCase",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_170_login",
+                "label": "Login → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_72_login",
+                "label": "Login → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_73_login",
+                "label": "Login → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_166_login",
+                "label": "Login → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_167_login",
+                "label": "Login → UsernameOrEmail",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_169_login",
+                "label": "Login → FindByUsernameIgnoreCase",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_171_login",
+                "label": "Login → Rule",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/auth/AuthController.java:AuthController.register#2",
+            "name": "register",
+            "filePath": "backend/src/main/java/com/equifolio/auth/AuthController.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_174_register",
+                "label": "Register → Username",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_303_register",
+                "label": "Register → RateLimitExceededException",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_304_register",
+                "label": "Register → Window",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_337_register",
+                "label": "Register → Hash",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_338_register",
+                "label": "Register → Rule",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_389_register",
+                "label": "Register → Secure",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_172_register",
+                "label": "Register → Email",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_173_register",
+                "label": "Register → Password",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_335_register",
+                "label": "Register → ValidateNew",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest.correctStoredPasswordStillWorksWithoutRewritingHash#0",
+            "name": "correctStoredPasswordStillWorksWithoutRewritingHash",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java:AuthLoginSecurityTest.fixedPasswordsCannotBypassStoredHash#2",
+            "name": "fixedPasswordsCannotBypassStoredHash",
+            "filePath": "backend/src/test/java/com/equifolio/auth/AuthLoginSecurityTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java:CsrfFlowTest.actualMaskedTokenAllowsLoginAndMissingTokenNeverReachesService#0",
+            "name": "actualMaskedTokenAllowsLoginAndMissingTokenNeverReachesService",
+            "filePath": "backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "DnseMarketDataService",
+    "result": {
+      "target": {
+        "id": "Class:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService",
+        "name": "DnseMarketDataService",
+        "type": "Class",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+        "bean": {
+          "framework": "spring",
+          "role": "service",
+          "annotation": "org.springframework.stereotype.Service"
+        }
+      },
+      "direction": "upstream",
+      "impactedCount": 30,
+      "risk": "HIGH",
+      "riskSharedAxes": "HIGH",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 15,
+        "processes_affected": 0,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 15,
+        "2": 12,
+        "3": 3
+      },
+      "affected_processes": [],
+      "affected_modules": [
+        {
+          "name": "Market",
+          "hits": 7,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Constructor:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.DailyMarketSyncJob#3",
+            "name": "DailyMarketSyncJob",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "ACCESSES",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Constructor:backend/src/main/java/com/equifolio/market/MarketService.java:MarketService.MarketService#3",
+            "name": "MarketService",
+            "filePath": "backend/src/main/java/com/equifolio/market/MarketService.java",
+            "relationType": "ACCESSES",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "name": "SecurityRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/integration/ResearchApiTest.java",
+            "name": "ResearchApiTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/integration/ResearchApiTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "name": "LedgerAuditRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "name": "LedgerOwnershipSecurityTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "name": "LedgerPostingTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "name": "LedgerSettlementTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "name": "NativeRegimeIntegrationTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "name": "TaaPolicyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "name": "TaaRebalanceRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java:GoldCarryForwardRegressionTest.dnseSyncNeverCopiesGoldPricesIntoToday#0",
+            "name": "dnseSyncNeverCopiesGoldPricesIntoToday",
+            "filePath": "backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/market/MarketReadIsolationTest.java:MarketReadIsolationTest.readingEmptyIndexCacheDoesNotTriggerNetworkOrWrites#0",
+            "name": "readingEmptyIndexCacheDoesNotTriggerNetworkOrWrites",
+            "filePath": "backend/src/test/java/com/equifolio/market/MarketReadIsolationTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java:VNIndexSyncTest.summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync#0",
+            "name": "summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java:VNIndexWarmupTest.indexRequestIncludesWarmupBeforeOneYearVisibleRange#0",
+            "name": "indexRequestIncludesWarmupBeforeOneYearVisibleRange",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Class:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest",
+            "name": "DailyMarketSyncJobTest",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "name": "PortfolioOptimizerService.java",
+            "filePath": "backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "name": "AccountRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "name": "AdminStockForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "name": "AdvisorEvidenceTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "name": "CopilotForecastConsistencyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "name": "ProForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "name": "MarketUniverseRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "name": "StockHistoryRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/LatestMarketQuotesTest.java:LatestMarketQuotesTest.changeUsesLatestTwoClosesWithoutFetchingAllHistory#0",
+            "name": "changeUsesLatestTwoClosesWithoutFetchingAllHistory",
+            "filePath": "backend/src/test/java/com/equifolio/market/LatestMarketQuotesTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/LatestMarketQuotesTest.java:LatestMarketQuotesTest.singleObservationPreservesZeroChangeConvention#0",
+            "name": "singleObservationPreservesZeroChangeConvention",
+            "filePath": "backend/src/test/java/com/equifolio/market/LatestMarketQuotesTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java:VNIndexSyncTest.missingLiveIndexNeverReturnsTheHardcodedOctoberEighthPrice#0",
+            "name": "missingLiveIndexNeverReturnsTheHardcodedOctoberEighthPrice",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "File:backend/src/main/java/com/equifolio/copilot/CopilotService.java",
+            "name": "CopilotService.java",
+            "filePath": "backend/src/main/java/com/equifolio/copilot/CopilotService.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/main/java/com/equifolio/ledger/LedgerController.java",
+            "name": "LedgerController.java",
+            "filePath": "backend/src/main/java/com/equifolio/ledger/LedgerController.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/CopilotServiceTest.java",
+            "name": "CopilotServiceTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/CopilotServiceTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "onApplicationReady",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.onApplicationReady#0",
+        "name": "onApplicationReady",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "scheduledTradingHoursSync",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledTradingHoursSync#0",
+        "name": "scheduledTradingHoursSync",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "scheduledHourlyCatchup",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledHourlyCatchup#0",
+        "name": "scheduledHourlyCatchup",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 0,
+      "risk": "UNKNOWN",
+      "riskSharedAxes": "UNKNOWN",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "riskNote": "No callers resolved. Absence of edges is not evidence the symbol is unused: a caller reaching it through a reference class this index does not record — plain-object property access, a bare-identifier read of a module-scope const — produces no edge to find. Confirm with a text search before treating the change as safe.",
+      "epistemic": "exact",
+      "summary": {
+        "direct": 0,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {},
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {}
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "backfillStock",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.backfillStock#2",
+        "name": "backfillStock",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 16,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 2,
+        "processes_affected": 2,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 2,
+        "2": 11,
+        "3": 3
+      },
+      "affected_processes": [
+        {
+          "name": "onApplicationReady",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+          "affected_process_count": 6,
+          "total_hits": 12,
+          "earliest_broken_step": 1
+        },
+        {
+          "name": "registerOrFetchStock",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/market/MarketService.java",
+          "affected_process_count": 4,
+          "total_hits": 4,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Market",
+          "hits": 16,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.syncAll#0",
+            "name": "syncAll",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_92_onapplicationready",
+                "label": "OnApplicationReady → GetTicker",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_93_onapplicationready",
+                "label": "OnApplicationReady → SetPrice",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_96_onapplicationready",
+                "label": "OnApplicationReady → Publish",
+                "processType": "intra_community",
+                "step": 2
+              },
+              {
+                "id": "proc_355_onapplicationready",
+                "label": "OnApplicationReady → GetAssetClass",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_94_onapplicationready",
+                "label": "OnApplicationReady → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_95_onapplicationready",
+                "label": "OnApplicationReady → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          },
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/market/MarketService.java:MarketService.registerOrFetchStock#3",
+            "name": "registerOrFetchStock",
+            "filePath": "backend/src/main/java/com/equifolio/market/MarketService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_311_registerorfetchstock",
+                "label": "RegisterOrFetchStock → SetPrice",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_312_registerorfetchstock",
+                "label": "RegisterOrFetchStock → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_313_registerorfetchstock",
+                "label": "RegisterOrFetchStock → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_460_registerorfetchstock",
+                "label": "RegisterOrFetchStock → GetTicker",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.runStocks#1",
+            "name": "runStocks",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.onApplicationReady#0",
+            "name": "onApplicationReady",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_92_onapplicationready",
+                "label": "OnApplicationReady → GetTicker",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_93_onapplicationready",
+                "label": "OnApplicationReady → SetPrice",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_96_onapplicationready",
+                "label": "OnApplicationReady → Publish",
+                "processType": "intra_community",
+                "step": 1
+              },
+              {
+                "id": "proc_355_onapplicationready",
+                "label": "OnApplicationReady → GetAssetClass",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_94_onapplicationready",
+                "label": "OnApplicationReady → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_95_onapplicationready",
+                "label": "OnApplicationReady → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledHourlyCatchup#0",
+            "name": "scheduledHourlyCatchup",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledTradingHoursSync#0",
+            "name": "scheduledTradingHoursSync",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/MarketService.java:MarketService.syncMarketData#0",
+            "name": "syncMarketData",
+            "filePath": "backend/src/main/java/com/equifolio/market/MarketService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.oldPricesRemainPendingRatherThanSuccessful#0",
+            "name": "oldPricesRemainPendingRatherThanSuccessful",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.stockFailureDoesNotPreventGoldSync#0",
+            "name": "stockFailureDoesNotPreventGoldSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.valid#0",
+            "name": "valid",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java:GoldCarryForwardRegressionTest.dnseSyncNeverCopiesGoldPricesIntoToday#0",
+            "name": "dnseSyncNeverCopiesGoldPricesIntoToday",
+            "filePath": "backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java:VNIndexSyncTest.summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync#0",
+            "name": "summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java:VNIndexWarmupTest.indexRequestIncludesWarmupBeforeOneYearVisibleRange#0",
+            "name": "indexRequestIncludesWarmupBeforeOneYearVisibleRange",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.runDue#1",
+            "name": "runDue",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.backendRestartAfterTargetCatchesUp#0",
+            "name": "backendRestartAfterTargetCatchesUp",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.targetRunsBothMarketsAndPersistsSuccess#0",
+            "name": "targetRunsBothMarketsAndPersistsSuccess",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "ensureVndPrice",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.ensureVndPrice#2",
+        "name": "ensureVndPrice",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 15,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 1,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 1,
+        "2": 11,
+        "3": 3
+      },
+      "affected_processes": [
+        {
+          "name": "onApplicationReady",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+          "affected_process_count": 6,
+          "total_hits": 12,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Market",
+          "hits": 15,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.syncAll#0",
+            "name": "syncAll",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_92_onapplicationready",
+                "label": "OnApplicationReady → GetTicker",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_93_onapplicationready",
+                "label": "OnApplicationReady → SetPrice",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_96_onapplicationready",
+                "label": "OnApplicationReady → Publish",
+                "processType": "intra_community",
+                "step": 2
+              },
+              {
+                "id": "proc_355_onapplicationready",
+                "label": "OnApplicationReady → GetAssetClass",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_94_onapplicationready",
+                "label": "OnApplicationReady → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_95_onapplicationready",
+                "label": "OnApplicationReady → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.runStocks#1",
+            "name": "runStocks",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.onApplicationReady#0",
+            "name": "onApplicationReady",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_92_onapplicationready",
+                "label": "OnApplicationReady → GetTicker",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_93_onapplicationready",
+                "label": "OnApplicationReady → SetPrice",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_96_onapplicationready",
+                "label": "OnApplicationReady → Publish",
+                "processType": "intra_community",
+                "step": 1
+              },
+              {
+                "id": "proc_355_onapplicationready",
+                "label": "OnApplicationReady → GetAssetClass",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_94_onapplicationready",
+                "label": "OnApplicationReady → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_95_onapplicationready",
+                "label": "OnApplicationReady → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledHourlyCatchup#0",
+            "name": "scheduledHourlyCatchup",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledTradingHoursSync#0",
+            "name": "scheduledTradingHoursSync",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/MarketService.java:MarketService.syncMarketData#0",
+            "name": "syncMarketData",
+            "filePath": "backend/src/main/java/com/equifolio/market/MarketService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.oldPricesRemainPendingRatherThanSuccessful#0",
+            "name": "oldPricesRemainPendingRatherThanSuccessful",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.stockFailureDoesNotPreventGoldSync#0",
+            "name": "stockFailureDoesNotPreventGoldSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.valid#0",
+            "name": "valid",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java:GoldCarryForwardRegressionTest.dnseSyncNeverCopiesGoldPricesIntoToday#0",
+            "name": "dnseSyncNeverCopiesGoldPricesIntoToday",
+            "filePath": "backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java:VNIndexSyncTest.summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync#0",
+            "name": "summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java:VNIndexWarmupTest.indexRequestIncludesWarmupBeforeOneYearVisibleRange#0",
+            "name": "indexRequestIncludesWarmupBeforeOneYearVisibleRange",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.runDue#1",
+            "name": "runDue",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.backendRestartAfterTargetCatchesUp#0",
+            "name": "backendRestartAfterTargetCatchesUp",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.targetRunsBothMarketsAndPersistsSuccess#0",
+            "name": "targetRunsBothMarketsAndPersistsSuccess",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+    "target": "syncVNIndex",
+    "result": {
+      "target": {
+        "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.syncVNIndex#0",
+        "name": "syncVNIndex",
+        "type": "Method",
+        "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 15,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 1,
+        "modules_affected": 1
+      },
+      "byDepthCounts": {
+        "1": 1,
+        "2": 11,
+        "3": 3
+      },
+      "affected_processes": [
+        {
+          "name": "onApplicationReady",
+          "type": "Function",
+          "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+          "affected_process_count": 6,
+          "total_hits": 12,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Market",
+          "hits": 15,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.syncAll#0",
+            "name": "syncAll",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_92_onapplicationready",
+                "label": "OnApplicationReady → GetTicker",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_93_onapplicationready",
+                "label": "OnApplicationReady → SetPrice",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_96_onapplicationready",
+                "label": "OnApplicationReady → Publish",
+                "processType": "intra_community",
+                "step": 2
+              },
+              {
+                "id": "proc_355_onapplicationready",
+                "label": "OnApplicationReady → GetAssetClass",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_94_onapplicationready",
+                "label": "OnApplicationReady → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 2
+              },
+              {
+                "id": "proc_95_onapplicationready",
+                "label": "OnApplicationReady → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 2
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.runStocks#1",
+            "name": "runStocks",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.onApplicationReady#0",
+            "name": "onApplicationReady",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_92_onapplicationready",
+                "label": "OnApplicationReady → GetTicker",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_93_onapplicationready",
+                "label": "OnApplicationReady → SetPrice",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_96_onapplicationready",
+                "label": "OnApplicationReady → Publish",
+                "processType": "intra_community",
+                "step": 1
+              },
+              {
+                "id": "proc_355_onapplicationready",
+                "label": "OnApplicationReady → GetAssetClass",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_94_onapplicationready",
+                "label": "OnApplicationReady → FindByAsset_TickerAndTradeDate",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_95_onapplicationready",
+                "label": "OnApplicationReady → FindMaxTradeDateByTicker",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledHourlyCatchup#0",
+            "name": "scheduledHourlyCatchup",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DnseMarketDataService.java:DnseMarketDataService.scheduledTradingHoursSync#0",
+            "name": "scheduledTradingHoursSync",
+            "filePath": "backend/src/main/java/com/equifolio/market/DnseMarketDataService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/main/java/com/equifolio/market/MarketService.java:MarketService.syncMarketData#0",
+            "name": "syncMarketData",
+            "filePath": "backend/src/main/java/com/equifolio/market/MarketService.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.oldPricesRemainPendingRatherThanSuccessful#0",
+            "name": "oldPricesRemainPendingRatherThanSuccessful",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.stockFailureDoesNotPreventGoldSync#0",
+            "name": "stockFailureDoesNotPreventGoldSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.valid#0",
+            "name": "valid",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java:GoldCarryForwardRegressionTest.dnseSyncNeverCopiesGoldPricesIntoToday#0",
+            "name": "dnseSyncNeverCopiesGoldPricesIntoToday",
+            "filePath": "backend/src/test/java/com/equifolio/market/GoldCarryForwardRegressionTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java:VNIndexSyncTest.summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync#0",
+            "name": "summaryAndHistoryPublishTogetherAndFailureCannotClaimSuccessfulIndexSync",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexSyncTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "Method:backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java:VNIndexWarmupTest.indexRequestIncludesWarmupBeforeOneYearVisibleRange#0",
+            "name": "indexRequestIncludesWarmupBeforeOneYearVisibleRange",
+            "filePath": "backend/src/test/java/com/equifolio/market/VNIndexWarmupTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "Method:backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java:DailyMarketSyncJob.runDue#1",
+            "name": "runDue",
+            "filePath": "backend/src/main/java/com/equifolio/market/DailyMarketSyncJob.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.backendRestartAfterTargetCatchesUp#0",
+            "name": "backendRestartAfterTargetCatchesUp",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "Method:backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java:DailyMarketSyncJobTest.targetRunsBothMarketsAndPersistsSuccess#0",
+            "name": "targetRunsBothMarketsAndPersistsSuccess",
+            "filePath": "backend/src/test/java/com/equifolio/market/DailyMarketSyncJobTest.java",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "frontend/src/components/market/ProStockForecast.tsx",
+    "target": "AdminUsers",
+    "result": {
+      "target": {
+        "id": "Function:frontend/src/components/market/ProStockForecast.tsx:AdminUsers",
+        "name": "AdminUsers",
+        "type": "Function",
+        "filePath": "frontend/src/components/market/ProStockForecast.tsx"
+      },
+      "direction": "upstream",
+      "impactedCount": 3,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 2,
+        "modules_affected": 2
+      },
+      "byDepthCounts": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "affected_processes": [
+        {
+          "name": "ProStockForecast",
+          "type": "Function",
+          "filePath": "frontend/src/components/market/ProStockForecast.tsx",
+          "affected_process_count": 5,
+          "total_hits": 5,
+          "earliest_broken_step": 1
+        },
+        {
+          "name": "StockResearchPanel",
+          "type": "Function",
+          "filePath": "frontend/src/components/market/StockResearch.tsx",
+          "affected_process_count": 5,
+          "total_hits": 5,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Market",
+          "hits": 2,
+          "impact": "direct"
+        },
+        {
+          "name": "Tabs",
+          "hits": 1,
+          "impact": "indirect"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Function:frontend/src/components/market/ProStockForecast.tsx:ProStockForecast",
+            "name": "ProStockForecast",
+            "filePath": "frontend/src/components/market/ProStockForecast.tsx",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_1_prostockforecast",
+                "label": "ProStockForecast → Send",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_25_prostockforecast",
+                "label": "ProStockForecast → ReadAccountResponse",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_0_prostockforecast",
+                "label": "ProStockForecast → Csrf",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_2_prostockforecast",
+                "label": "ProStockForecast → ApiFetch",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_118_prostockforecast",
+                "label": "ProStockForecast → AccountDialog",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Function:frontend/src/components/market/StockResearch.tsx:StockResearchPanel",
+            "name": "StockResearchPanel",
+            "filePath": "frontend/src/components/market/StockResearch.tsx",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_322_stockresearchpanel",
+                "label": "StockResearchPanel → UseTheme",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_26_stockresearchpanel",
+                "label": "StockResearchPanel → HasOHLC",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_49_stockresearchpanel",
+                "label": "StockResearchPanel → Number",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_607_stockresearchpanel",
+                "label": "StockResearchPanel → Csrf",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_608_stockresearchpanel",
+                "label": "StockResearchPanel → Send",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "Function:frontend/src/components/market/StockResearch.tsx:StockResearch",
+            "name": "StockResearch",
+            "filePath": "frontend/src/components/market/StockResearch.tsx",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "frontend/src/components/market/ProStockForecast.tsx",
+    "target": "ProStockForecast",
+    "result": {
+      "target": {
+        "id": "Function:frontend/src/components/market/ProStockForecast.tsx:ProStockForecast",
+        "name": "ProStockForecast",
+        "type": "Function",
+        "filePath": "frontend/src/components/market/ProStockForecast.tsx"
+      },
+      "direction": "upstream",
+      "impactedCount": 3,
+      "risk": "LOW",
+      "riskSharedAxes": "LOW",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 1,
+        "processes_affected": 2,
+        "modules_affected": 2
+      },
+      "byDepthCounts": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "affected_processes": [
+        {
+          "name": "StockResearchPanel",
+          "type": "Function",
+          "filePath": "frontend/src/components/market/StockResearch.tsx",
+          "affected_process_count": 5,
+          "total_hits": 5,
+          "earliest_broken_step": 1
+        },
+        {
+          "name": "MarketTab",
+          "type": "Function",
+          "filePath": "frontend/src/components/tabs/MarketTab.tsx",
+          "affected_process_count": 5,
+          "total_hits": 5,
+          "earliest_broken_step": 1
+        }
+      ],
+      "affected_modules": [
+        {
+          "name": "Tabs",
+          "hits": 2,
+          "impact": "indirect"
+        },
+        {
+          "name": "Market",
+          "hits": 1,
+          "impact": "direct"
+        }
+      ],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "Function:frontend/src/components/market/StockResearch.tsx:StockResearchPanel",
+            "name": "StockResearchPanel",
+            "filePath": "frontend/src/components/market/StockResearch.tsx",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_26_stockresearchpanel",
+                "label": "StockResearchPanel → HasOHLC",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_49_stockresearchpanel",
+                "label": "StockResearchPanel → Number",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_607_stockresearchpanel",
+                "label": "StockResearchPanel → Csrf",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_608_stockresearchpanel",
+                "label": "StockResearchPanel → Send",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_322_stockresearchpanel",
+                "label": "StockResearchPanel → UseTheme",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "Function:frontend/src/components/market/StockResearch.tsx:StockResearch",
+            "name": "StockResearch",
+            "filePath": "frontend/src/components/market/StockResearch.tsx",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "Function:frontend/src/components/tabs/MarketTab.tsx:MarketTab",
+            "name": "MarketTab",
+            "filePath": "frontend/src/components/tabs/MarketTab.tsx",
+            "relationType": "CALLS",
+            "confidence": 0.85,
+            "processes": [
+              {
+                "id": "proc_3_markettab",
+                "label": "MarketTab → GetStockMarketPrices",
+                "processType": "intra_community",
+                "step": 1
+              },
+              {
+                "id": "proc_261_markettab",
+                "label": "MarketTab → Csrf",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_262_markettab",
+                "label": "MarketTab → Send",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_263_markettab",
+                "label": "MarketTab → ApiFetch",
+                "processType": "cross_community",
+                "step": 1
+              },
+              {
+                "id": "proc_28_markettab",
+                "label": "MarketTab → Notify",
+                "processType": "cross_community",
+                "step": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java",
+    "target": "CsrfFlowTest",
+    "result": {
+      "target": {
+        "id": "Class:backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java:CsrfFlowTest",
+        "name": "CsrfFlowTest",
+        "type": "Class",
+        "filePath": "backend/src/test/java/com/equifolio/auth/CsrfFlowTest.java"
+      },
+      "direction": "upstream",
+      "impactedCount": 16,
+      "risk": "MEDIUM",
+      "riskSharedAxes": "MEDIUM",
+      "riskScale": {
+        "comparableAcrossKinds": true,
+        "unusedAxes": []
+      },
+      "epistemic": "exact",
+      "summary": {
+        "direct": 5,
+        "processes_affected": 0,
+        "modules_affected": 0
+      },
+      "byDepthCounts": {
+        "1": 5,
+        "2": 8,
+        "3": 3
+      },
+      "affected_processes": [],
+      "affected_modules": [],
+      "byDepth": {
+        "1": [
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "name": "AccountRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/account/AccountRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "name": "AdminStockForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/adminforecast/AdminStockForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "name": "ProForecastRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/forecast/ProForecastRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "name": "MarketUniverseRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/MarketUniverseRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 1,
+            "id": "File:backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "name": "StockHistoryRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/market/StockHistoryRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ],
+        "2": [
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "name": "SecurityRoutesTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/auth/SecurityRoutesTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "name": "LedgerAuditRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerAuditRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "name": "LedgerOwnershipSecurityTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerOwnershipSecurityTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "name": "LedgerPostingTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerPostingTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "name": "LedgerSettlementTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/ledger/LedgerSettlementTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "name": "NativeRegimeIntegrationTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/NativeRegimeIntegrationTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "name": "TaaPolicyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaPolicyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 2,
+            "id": "File:backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "name": "TaaRebalanceRegressionTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/optimizer/TaaRebalanceRegressionTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ],
+        "3": [
+          {
+            "depth": 3,
+            "id": "File:backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "name": "PortfolioOptimizerService.java",
+            "filePath": "backend/src/main/java/com/equifolio/optimizer/PortfolioOptimizerService.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "name": "AdvisorEvidenceTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/AdvisorEvidenceTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          },
+          {
+            "depth": 3,
+            "id": "File:backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "name": "CopilotForecastConsistencyTest.java",
+            "filePath": "backend/src/test/java/com/equifolio/copilot/CopilotForecastConsistencyTest.java",
+            "relationType": "IMPORTS",
+            "confidence": 1,
+            "processes": []
+          }
+        ]
+      }
+    }
+  }
+]

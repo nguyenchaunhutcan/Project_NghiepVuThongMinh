@@ -1,0 +1,186 @@
+{
+  "horizon_sessions": 60,
+  "test_rows": 1139,
+  "mean_macro_f1": 0.3397971560576577,
+  "pooled_macro_f1": 0.3773861127403995,
+  "previous_mean_macro_f1": 0.30383870645660865,
+  "previous_pooled_macro_f1": 0.3254902020963099,
+  "baseline_pooled_macro_f1": 0.2717975385682094,
+  "annual_results": [
+    {
+      "year": 2022,
+      "test_rows": 249,
+      "macro_f1": 0.26875,
+      "previous_macro_f1": 0.24885844748858446,
+      "confusion_matrix": [
+        [
+          0,
+          54,
+          58
+        ],
+        [
+          0,
+          129,
+          8
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_counts": [
+        112,
+        137,
+        0
+      ]
+    },
+    {
+      "year": 2023,
+      "test_rows": 249,
+      "macro_f1": 0.4692218350754936,
+      "previous_macro_f1": 0.26922677903070064,
+      "confusion_matrix": [
+        [
+          0,
+          8,
+          20
+        ],
+        [
+          7,
+          118,
+          16
+        ],
+        [
+          12,
+          20,
+          48
+        ]
+      ],
+      "class_counts": [
+        28,
+        141,
+        80
+      ]
+    },
+    {
+      "year": 2024,
+      "test_rows": 250,
+      "macro_f1": 0.2616283569383175,
+      "previous_macro_f1": 0.24484657158426817,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          22,
+          75,
+          120
+        ],
+        [
+          6,
+          0,
+          24
+        ]
+      ],
+      "class_counts": [
+        3,
+        217,
+        30
+      ]
+    },
+    {
+      "year": 2025,
+      "test_rows": 249,
+      "macro_f1": 0.398227287116176,
+      "previous_macro_f1": 0.4817519302579214,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          125,
+          46
+        ],
+        [
+          14,
+          27,
+          33
+        ]
+      ],
+      "class_counts": [
+        3,
+        172,
+        74
+      ]
+    },
+    {
+      "year": 2026,
+      "test_rows": 142,
+      "macro_f1": 0.30115830115830117,
+      "previous_macro_f1": 0.2745098039215686,
+      "confusion_matrix": [
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          117,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "class_counts": [
+        22,
+        117,
+        3
+      ]
+    }
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 168.0
+    },
+    "1": {
+      "precision": 0.8080229226361032,
+      "recall": 0.7193877551020408,
+      "f1-score": 0.7611336032388664,
+      "support": 784.0
+    },
+    "2": {
+      "precision": 0.2770448548812665,
+      "recall": 0.5614973262032086,
+      "f1-score": 0.3710247349823322,
+      "support": 187.0
+    },
+    "accuracy": 0.5873573309920983,
+    "macro avg": {
+      "precision": 0.36168925917245653,
+      "recall": 0.4269616937684164,
+      "f1-score": 0.3773861127403995,
+      "support": 1139.0
+    },
+    "weighted avg": {
+      "precision": 0.6016658114218628,
+      "recall": 0.5873573309920983,
+      "f1-score": 0.5848203427400942,
+      "support": 1139.0
+    }
+  },
+  "weighting": "Each family receives 1/6; equal member weights within family; no EMA or tilt",
+  "evaluation_status": "retrospective development; rule designed after viewing T60 v2 results; not untouched test evidence"
+}
