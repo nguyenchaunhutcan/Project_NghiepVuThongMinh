@@ -67,7 +67,13 @@ và không xem kết quả hồi cứu là cam kết dự đoán tương lai.
 └── docker-compose.yml        # Backend, frontend, database và migration
 ```
 
+## Chạy demo dự báo trên máy
+
+Từ nhánh `main`, làm theo [hướng dẫn chạy demo localhost](frontend/demo-server/README.md) để xem biểu đồ thị trường, huấn luyện lại VNINDEX và dự báo theo kỳ hạn.
+
 ## Chạy nhanh bằng Docker
+
+Các nút **Huấn luyện lại** và **Dự báo lại** trong demo sử dụng API của Vite khi chạy theo hướng dẫn localhost ở trên.
 
 Yêu cầu Git và Docker Compose v2. Frontend build sử dụng Node.js 22; backend dùng Java 21.
 

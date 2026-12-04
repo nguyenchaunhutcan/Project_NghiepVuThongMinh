@@ -134,6 +134,7 @@ ml/artifacts/**
 # Local development and generated output for this repository
 .venv/
 .venv-*/
+/frontend/demo-server/.trained/
 venv/
 .env
 *.pem

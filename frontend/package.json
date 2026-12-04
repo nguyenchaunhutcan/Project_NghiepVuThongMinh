@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "vite --config vite.demo.config.ts",
+    "build": "tsc && vite build --config vite.demo.config.ts",
     "preview": "vite preview",
     "test:security": "node --test tests/security-api.test.mjs tests/csrf-http.test.mjs tests/logout-security.test.mjs tests/auth-state-security.test.mjs tests/knowledge-document-policy.test.mjs",
     "test:ui": "node --test tests/number-input.test.mjs tests/equity-allocation.test.mjs tests/account-security.test.mjs tests/period-performance.test.mjs tests/stock-research.test.mjs tests/candlesticks.test.mjs tests/investment-comparison.test.mjs"

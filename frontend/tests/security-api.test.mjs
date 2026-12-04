@@ -53,7 +53,7 @@ test('failed status requests cannot pretend service account authentication is co
 test('startup removes the legacy key before render and tolerates unavailable storage', () => {
   for (const blocked of [false, true]) {
     const events = [];
-    execute('../src/main.tsx', {
+    execute('../src/demo/main.tsx', {
       document: { getElementById: () => ({}) },
       localStorage: { removeItem(key) {
         events.push(key);
